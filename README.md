@@ -166,7 +166,11 @@ DINO localises them, SAM segments them). The original 2024 route
   open-vocabulary detectors, SAM, LangSAM, SSD/YOLO and the augmenter are
   ported and import-safe, but CI installs only the core and light extras.
   `[interaction]` pins a 2022-era OpenMMLab stack (mmcv-full 1.5.0) that needs
-  a matching torch and a source build.
+  a matching torch and a source build. It does not install in one command; the
+  recipe verified on a clean Ubuntu 22.04 / Python 3.10 CPU machine is
+  [`docs/pose-path.md`](docs/pose-path.md). On that CPU the pose path ran at
+  4.6 s per frame, far from real time
+  ([receipt](receipts/2026-12-22-interaction-install-cpu/README.md)).
 - **Snapshot quality is unmeasured and visibly imperfect.** See the receipt:
   missed door items, duplicates, a pantry labelled as a fridge, and cans read as
   a "dish" in auto mode. The last two are fixed on those photos (see the

@@ -1,0 +1,12 @@
+[
+ {
+  "start": 5,
+  "end": 767,
+  "closed_by": "exit"
+ },
+ {
+  "start": 781,
+  "end": 791,
+  "closed_by": "end_of_video"
+ }
+]

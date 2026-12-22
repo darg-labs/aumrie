@@ -16,6 +16,18 @@ is listed in [`CLAIMS.md`](CLAIMS.md) with its receipt.
   costs 72 to 95 s per photo
   ([`receipts/2026-12-22-auto-two-step-qwen3.5-4b-cpu/`](receipts/2026-12-22-auto-two-step-qwen3.5-4b-cpu/README.md)).
   Three photos, the ones that showed the bug: not an evaluation.
+- **A verified install recipe for the `[interaction]` pose extra** on a clean
+  Ubuntu 22.04 / Python 3.10 CPU machine: [`docs/pose-path.md`](docs/pose-path.md)
+  and [`receipts/2026-12-22-interaction-install-cpu/`](receipts/2026-12-22-interaction-install-cpu/README.md),
+  with the full `pip freeze` and one slicing run (4.6 s per frame on CPU)
+  ([#14](https://github.com/darg-labs/aumrie/issues/14)).
+
+### Changed
+
+- `[interaction]` now pins the versions verified there: `torch==1.11.0`,
+  `torchvision==0.12.0` (mmcv imports it, nothing declared it), `numpy<2` and
+  `yapf==0.40.1` (later yapf breaks mmcv 1.5's `Config`). The one-line extra
+  install still does not work; follow the recipe.
 
 ## [0.1.0.dev0] - 2026-12-22
 

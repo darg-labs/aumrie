@@ -42,13 +42,21 @@ s3 = ["boto3>=1.34"]
 video = ["opencv-python-headless>=4.8"]
 # Pose path: person detection + pose estimation + PoseC3D, from pyskl (OpenMMLab).
 # Legacy OpenMMLab 1.x stack; mmcv-full 1.5.0 ships as an sdist and builds against
-# your local torch. Pinned to what the 2024 prototype ran.
+# your local torch. Pinned to what the 2024 prototype ran. This extra does NOT
+# install in one command: mmcv-full and chumpy must be built without build
+# isolation after CPU torch is in place. Follow docs/pose-path.md, which is the
+# recipe verified on a clean Ubuntu 22.04 / Python 3.10 machine (#14). The torch,
+# torchvision, numpy and yapf pins are the versions verified there; others are
+# untested (yapf >= 0.40.2 breaks mmcv 1.5's Config).
 interaction = [
   "pyskl @ git+https://github.com/kennymckormick/pyskl@f2bf3a6b08e2e8dec744692d64efdb187fd6719a",
   "mmcv-full==1.5.0",
   "mmdet==2.23.0",
   "mmpose==0.24.0",
-  "torch>=1.5",
+  "torch==1.11.0",
+  "torchvision==0.12.0",
+  "numpy<2",
+  "yapf==0.40.1",
   "opencv-python-headless>=4.8",
 ]
 # Modern annotation/detection path: open-vocabulary detector (OWLv2 or Grounding DINO)
