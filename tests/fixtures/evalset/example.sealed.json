@@ -1,0 +1,37 @@
+{
+  "format": "aumrie-evalset/1",
+  "split": "sealed",
+  "version": "0.0.1",
+  "sessions": [
+    {
+      "session_id": "example-hh02-pantry-0001",
+      "kind": "interaction",
+      "sha256": "b783162ef5691b2b87cdabdfda234a6d096a3f139f3861337b925f93d3ba741f",
+      "bytes": 2000,
+      "location": "custodian://example/hh02/0001.mp4",
+      "duration_s": 45.0,
+      "storage_unit": "pantry",
+      "camera": {
+        "model": "generic USB 720p",
+        "fps": 24,
+        "width": 1280,
+        "height": 720,
+        "rotation": 0,
+        "mount": "door-top"
+      },
+      "household": "hh02",
+      "participants": [
+        "p02"
+      ],
+      "consent_ids": [
+        "c-example-2"
+      ],
+      "licence": "sealed-no-redistribution",
+      "faces": "none-in-frame",
+      "labelled_by": [
+        "l03",
+        "l04"
+      ]
+    }
+  ]
+}

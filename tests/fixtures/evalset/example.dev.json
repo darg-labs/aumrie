@@ -1,0 +1,115 @@
+{
+  "format": "aumrie-evalset/1",
+  "split": "dev",
+  "version": "0.0.1",
+  "sessions": [
+    {
+      "session_id": "example-hh01-fridge-0001",
+      "kind": "scripted",
+      "sha256": "6ef0cdfe4f37c4d54094a5c49b8d115670066c1d0f3333c36ac15add75afdc8c",
+      "bytes": 1000,
+      "location": "local://example/hh01/0001.mp4",
+      "duration_s": 30.0,
+      "storage_unit": "fridge",
+      "camera": {
+        "model": "generic USB 720p",
+        "fps": 24,
+        "width": 1280,
+        "height": 720,
+        "rotation": 0,
+        "mount": "door-top"
+      },
+      "household": "hh01",
+      "participants": [
+        "p01"
+      ],
+      "consent_ids": [
+        "c-example-1"
+      ],
+      "licence": "CC-BY-4.0",
+      "faces": "none-in-frame",
+      "labelled_by": [
+        "l01",
+        "l02"
+      ],
+      "events": [
+        {
+          "action": "take",
+          "item": "milk",
+          "aliases": [
+            "semi-skimmed milk"
+          ],
+          "quantity": 1,
+          "shelf": "door",
+          "start_s": 3.0,
+          "end_s": 6.5,
+          "evidence_frame": 120,
+          "bbox": {
+            "x0": 600,
+            "y0": 300,
+            "x1": 700,
+            "y1": 520
+          }
+        },
+        {
+          "action": "put",
+          "item": "jam",
+          "shelf": "top shelf",
+          "start_s": 12.0,
+          "end_s": 15.0
+        }
+      ],
+      "inventory_before": [
+        {
+          "item": "milk",
+          "quantity": 2,
+          "shelf": "door"
+        }
+      ],
+      "inventory_after": [
+        {
+          "item": "milk",
+          "quantity": 1,
+          "shelf": "door"
+        },
+        {
+          "item": "jam",
+          "quantity": 1,
+          "shelf": "top shelf"
+        }
+      ]
+    },
+    {
+      "session_id": "example-hh01-fridge-0002",
+      "kind": "control",
+      "control": "empty-fridge",
+      "sha256": "f62a4f2836e1504f3951413140cb28b7ccfada1931405183862c314d79cfc44a",
+      "bytes": 1000,
+      "location": "local://example/hh01/0002.mp4",
+      "duration_s": 20.0,
+      "storage_unit": "fridge",
+      "camera": {
+        "model": "generic USB 720p",
+        "fps": 24,
+        "width": 1280,
+        "height": 720,
+        "rotation": 0,
+        "mount": "door-top"
+      },
+      "household": "hh01",
+      "participants": [
+        "p01"
+      ],
+      "consent_ids": [
+        "c-example-1"
+      ],
+      "licence": "contributor-only",
+      "faces": "blurred",
+      "labelled_by": [
+        "l01",
+        "l02"
+      ],
+      "events": []
+    }
+  ]
+}

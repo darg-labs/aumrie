@@ -7,7 +7,7 @@ Nothing goes on this page without an issue. To pick something up, comment on the
 
 ## Now
 
-- Write the consent, licensing and split protocol for a sealed door-interaction evaluation set ([#1](https://github.com/darg-labs/aumrie/issues/1)).
+- Write the consent, licensing and split protocol for a sealed door-interaction evaluation set ([#1](https://github.com/darg-labs/aumrie/issues/1)). Written: [`docs/eval-protocol.md`](docs/eval-protocol.md).
 - Benchmark the pinned small open VLMs for snapshot reads on CPU: speed and schema validity, not accuracy ([#5](https://github.com/darg-labs/aumrie/issues/5)).
 - Benchmark OWLv2 and Grounding DINO item localisation on CPU ([#6](https://github.com/darg-labs/aumrie/issues/6)).
 - Fix auto mode reading storage photos as dishes and pantries as fridges, as seen in the CPU receipt ([#7](https://github.com/darg-labs/aumrie/issues/7)).

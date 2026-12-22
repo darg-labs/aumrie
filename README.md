@@ -177,6 +177,10 @@ measured **on CPU**. The plan:
 
 1. Write the data protocol (consent, licence, what is filmed) and record a first
    dev split and a sealed test split of door clips ([#1](https://github.com/darg-labs/aumrie/issues/1), [#2](https://github.com/darg-labs/aumrie/issues/2)).
+   The protocol is written: [`docs/eval-protocol.md`](docs/eval-protocol.md)
+   (what is recorded, consent and privacy, labels, sealed/dev split rules, the
+   metrics and controls, and how to donate clips safely). No data has been
+   collected yet.
 2. Compare pose-only, VLM-only and combined take/put judgements on the same
    clips, with confidence intervals and latency per clip on CPU ([#3](https://github.com/darg-labs/aumrie/issues/3), [#4](https://github.com/darg-labs/aumrie/issues/4)).
 3. Benchmark open-vocabulary detectors and small VLMs for item identification on
@@ -200,6 +204,7 @@ See [`ROADMAP.md`](ROADMAP.md) for the tickets.
 | `aumrie/interaction/slicing.py` | Take/put slicing state machine on COCO-17 keypoints (2024 logic; `legacy=True` reproduces it exactly) |
 | `aumrie/interaction/tracking.py`, `frames.py`, `pose.py` | Skeleton tracking, frame I/O and the lazy pyskl/mmdet/mmpose backend (OpenMMLab-derived) |
 | `aumrie/interaction/clips.py`, `judgement.py`, `vlm_clip.py`, `pipeline.py` | Shared clip format, judgement rows (pose / vlm / combined), the VLM clip reader, orchestration |
+| `aumrie/interaction/manifest.py` | Evaluation-set manifest format and validator (`aumrie manifest-check`), per [`docs/eval-protocol.md`](docs/eval-protocol.md) |
 | `aumrie/detect/` | Open-vocabulary detection (OWLv2, Grounding DINO), SSD (torchvision), YOLO / YOLO-World (Ultralytics, AGPL extra), sharpest-crop selection, YOLO label helpers |
 | `aumrie/annotate/` | Auto-labelling: `openvocab` (VLM, then detector, then SAM) and `langsam` (legacy 2024 LangSAM + IoU propagation) |
 | `aumrie/augment/inpaint.py` | Stable Diffusion in-painting augmenter (GPU-only) |

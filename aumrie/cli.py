@@ -134,6 +134,18 @@ def cmd_inventory(args) -> int:
     return 0
 
 
+def cmd_manifest_check(args) -> int:
+    """Validate evaluation-set manifests (docs/eval-protocol.md) and the split rules."""
+    from .interaction.manifest import check_manifests
+
+    problems = check_manifests(args.manifests)
+    for line in problems:
+        print(line, file=sys.stderr)
+    if not problems:
+        print(f"OK: {len(args.manifests)} manifest(s)")
+    return 1 if problems else 0
+
+
 def _slice_config(args):
     from .interaction import LegacyZone, RectZone, SliceConfig
 
@@ -247,6 +259,12 @@ def build_parser() -> argparse.ArgumentParser:
     s.add_argument("--mode", choices=["auto", "storage", "dish"], default="auto")
     s.add_argument("--currency", default="GBP")
     s.set_defaults(func=cmd_repair)
+
+    s = sub.add_parser(
+        "manifest-check", help="validate evaluation-set manifests (docs/eval-protocol.md)"
+    )
+    s.add_argument("manifests", nargs="+", help="dev and/or sealed manifest JSON files")
+    s.set_defaults(func=cmd_manifest_check)
 
     s = sub.add_parser("inventory", help="apply a take/put event log to a snapshot")
     s.add_argument("--snapshot", required=True, help="snapshot.json or inventory JSON")
