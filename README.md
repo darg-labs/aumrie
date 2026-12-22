@@ -218,7 +218,7 @@ See [`ROADMAP.md`](ROADMAP.md) for the tickets.
 | `aumrie/inventory/repair.py` | Validate-and-repair fallback: fences, `<think>`, truncated JSON, the 2024 free-form YAML, "7 days", "$3.50", 0-1 boxes |
 | `aumrie/inventory/events.py` | Take/put event log (JSONL) and its application to an inventory, with warnings for mismatches |
 | `aumrie/vlm/client.py` | Provider-agnostic OpenAI-compatible client (`AUMRIE_VLM_BASE_URL`, `_API_KEY`, `_MODEL`), `response_format` json_schema with fallback, plus `FakeVLMClient` |
-| `aumrie/interaction/slicing.py` | Take/put slicing state machine on COCO-17 keypoints (2024 logic; `legacy=True` reproduces it exactly) |
+| `aumrie/interaction/slicing.py` | Take/put slicing state machine on COCO-17 keypoints (2024 logic; `legacy=True` reproduces it exactly) — see [`docs/camera-setup.md`](docs/camera-setup.md) |
 | `aumrie/interaction/tracking.py`, `frames.py`, `pose.py` | Skeleton tracking, frame I/O and the lazy pyskl/mmdet/mmpose backend (OpenMMLab-derived) |
 | `aumrie/interaction/clips.py`, `judgement.py`, `vlm_clip.py`, `pipeline.py` | Shared clip format, judgement rows (pose / vlm / combined), the VLM clip reader, orchestration |
 | `aumrie/interaction/manifest.py` | Evaluation-set manifest format and validator (`aumrie manifest-check`), per [`docs/eval-protocol.md`](docs/eval-protocol.md) |
