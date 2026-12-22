@@ -1,0 +1,165 @@
+{
+  "kind": "storage",
+  "inventory": {
+    "location": "pantry",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 3,
+            "cost": {"amount": 1.5, "currency": "GBP"},
+            "bbox": {"x0": 53, "y0": 590, "x1": 100, "y1": 640}
+          },
+          {
+            "name": "bread",
+            "quantity": 1,
+            "shelf_life_days": 3,
+            "cost": {"amount": 1.5, "currency": "GBP"},
+            "bbox": {"x0": 180, "y0": 480, "x1": 230, "y1": 590}
+          },
+          {
+            "name": "bread",
+            "quantity": 1,
+            "shelf_life_days": 3,
+            "cost": {"amount": 1.5, "currency": "GBP"},
+            "bbox": {"x0": 290, "y0": 480, "x1": 340, "y1": 590}
+          },
+          {
+            "name": "Nutella",
+            "quantity": 2,
+            "shelf_life_days": 180,
+            "cost": {"amount": 3.0, "currency": "GBP"},
+            "bbox": {"x0": 300, "y0": 500, "x1": 370, "y1": 640}
+          },
+          {
+            "name": "Pringles",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 2.0, "currency": "GBP"},
+            "bbox": {"x0": 360, "y0": 460, "x1": 420, "y1": 640}
+          },
+          {
+            "name": "bread",
+            "quantity": 1,
+            "shelf_life_days": 3,
+            "cost": {"amount": 1.5, "currency": "GBP"},
+            "bbox": {"x0": 430, "y0": 480, "x1": 480, "y1": 590}
+          },
+          {
+            "name": "bread",
+            "quantity": 1,
+            "shelf_life_days": 3,
+            "cost": {"amount": 1.5, "currency": "GBP"},
+            "bbox": {"x0": 490, "y0": 480, "x1": 540, "y1": 590}
+          },
+          {
+            "name": "bread",
+            "quantity": 1,
+            "shelf_life_days": 3,
+            "cost": {"amount": 1.5, "currency": "GBP"},
+            "bbox": {"x0": 550, "y0": 480, "x1": 600, "y1": 590}
+          },
+          {
+            "name": "bread",
+            "quantity": 1,
+            "shelf_life_days": 3,
+            "cost": {"amount": 1.5, "currency": "GBP"},
+            "bbox": {"x0": 610, "y0": 480, "x1": 660, "y1": 590}
+          },
+          {
+            "name": "bread",
+            "quantity": 1,
+            "shelf_life_days": 3,
+            "cost": {"amount": 1.5, "currency": "GBP"},
+            "bbox": {"x0": 670, "y0": 480, "x1": 720, "y1": 590}
+          },
+          {
+            "name": "bread",
+            "quantity": 1,
+            "shelf_life_days": 3,
+            "cost": {"amount": 1.5, "currency": "GBP"},
+            "bbox": {"x0": 730, "y0": 480, "x1": 780, "y1": 590}
+          },
+          {
+            "name": "bread",
+            "quantity": 1,
+            "shelf_life_days": 3,
+            "cost": {"amount": 1.5, "currency": "GBP"},
+            "bbox": {"x0": 790, "y0": 480, "x1": 840, "y1": 590}
+          },
+          {
+            "name": "bread",
+            "quantity": 1,
+            "shelf_life_days": 3,
+            "cost": {"amount": 1.5, "currency": "GBP"},
+            "bbox": {"x0": 850, "y0": 480, "x1": 900, "y1": 590}
+          },
+          {
+            "name": "bread",
+            "quantity": 1,
+            "shelf_life_days": 3,
+            "cost": {"amount": 1.5, "currency": "GBP"},
+            "bbox": {"x0": 910, "y0": 480, "x1": 960, "y1": 590}
+          },
+          {
+            "name": "bread",
+            "quantity": 1,
+            "shelf_life_days": 3,
+            "cost": {"amount": 1.5, "currency": "GBP"},
+            "bbox": {"x0": 970, "y0": 480, "x1": 102, "y1": 590}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "bread",
+            "quantity": 1,
+            "shelf_life_days": 3,
+            "cost": {"amount": 1.5, "currency": "GBP"},
+            "bbox": {"x0": 53, "y0": 640, "x1": 100, "y1": 690}
+          },
+          {
+            "name": "bread",
+            "quantity": 1,
+            "shelf_life_days": 3,
+            "cost": {"amount": 1.5, "currency": "GBP"},
+            "bbox": {"x0": 180, "y0": 640, "x1": 230, "y1": 690}
+          },
+          {
+            "name": "bread",
+            "quantity": 1,
+            "shelf_life_days": 3,
+            "cost": {"amount": 1.5, "currency": "GBP"},
+            "bbox": {"x0": 290, "y0": 640, "x1": 340, "y1": 690}
+          },
+          {
+            "name": "bread",
+            "quantity": 1,
+            "shelf_life_days": 3,
+            "cost": {"amount": 1.5, "currency": "GBP"},
+            "bbox": {"x0": 430, "y0": 640, "x1": 480, "y1": 690}
+          },
+          {
+            "name": "bread",
+            "quantity": 1,
+            "shelf_life_days": 3,
+            "cost": {"amount": 1.5, "currency": "GBP"},
+            "bbox": {"x0": 490, "y0": 640, "x1": 540, "y1": 690}
+          },
+          {
+            "name": "bread",
+            "quantity": 1,
+            "shelf_life_days": 3,
+            "cost": {"amount": 1.5, "currency": "GBP"},
+            "bbox": {"x0": 550, "y0": 640, "x1": 600, "y1": 690}
+          },
+          {
+            "name": "bread",
+            "quantity": 1,
+            "shelf_life_days": 3,
+            "cost": {"amount": 

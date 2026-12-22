@@ -1,0 +1,118 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "soda can",
+              "quantity": 1.0,
+              "unit": "can",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 0.8,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 355,
+                "y0": 65,
+                "x1": 665,
+                "y1": 420
+              },
+              "confidence": null
+            },
+            {
+              "name": "soda can",
+              "quantity": 1.0,
+              "unit": "can",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 0.8,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 105,
+                "y0": 320,
+                "x1": 415,
+                "y1": 675
+              },
+              "confidence": null
+            },
+            {
+              "name": "soda can",
+              "quantity": 1.0,
+              "unit": "can",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 0.8,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 585,
+                "y0": 320,
+                "x1": 895,
+                "y1": 675
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"soda can\",\n            \"quantity\": 1,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\"amount\": 0.80, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 355, \"y0\": 65, \"x1\": 665, \"y1\": 420}\n          },\n          {\n            \"name\": \"soda can\",\n            \"quantity\": 1,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\"amount\": 0.80, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 105, \"y0\": 320, \"x1\": 415, \"y1\": 675}\n          },\n          {\n            \"name\": \"soda can\",\n            \"quantity\": 1,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\"amount\": 0.80, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 585, \"y0\": 320, \"x1\": 895, \"y1\": 675}\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "qwen3.5-4b-q4_k_m",
+  "structured": "json_schema",
+  "elapsed_s": 227.149,
+  "usage": {
+    "completion_tokens": 409,
+    "prompt_tokens": 1823,
+    "total_tokens": 2232
+  },
+  "mode": "auto",
+  "image": "fridge-cans.jpg",
+  "scene": {
+    "seen": "Three aluminum beverage cans are resting on a wire shelf.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"Three aluminum beverage cans are resting on a wire shelf.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 71.758,
+      "usage": {
+        "completion_tokens": 38,
+        "prompt_tokens": 863,
+        "total_tokens": 901,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"soda can\",\n            \"quantity\": 1,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\"amount\": 0.80, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 355, \"y0\": 65, \"x1\": 665, \"y1\": 420}\n          },\n          {\n            \"name\": \"soda can\",\n            \"quantity\": 1,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\"amount\": 0.80, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 105, \"y0\": 320, \"x1\": 415, \"y1\": 675}\n          },\n          {\n            \"name\": \"soda can\",\n            \"quantity\": 1,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\"amount\": 0.80, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 585, \"y0\": 320, \"x1\": 895, \"y1\": 675}\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 155.391,
+      "usage": {
+        "completion_tokens": 371,
+        "prompt_tokens": 960,
+        "total_tokens": 1331,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T09:30:03.311425Z"
+}

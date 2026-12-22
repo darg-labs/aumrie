@@ -1,0 +1,147 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "yogurt",
+            "quantity": 2,
+            "unit": "cup",
+            "shelf_life_days": 7,
+            "cost": {"amount": 2.50, "currency": "GBP"},
+            "bbox": {"x0": 80, "y0": 220, "x1": 120, "y1": 260}
+          },
+          {
+            "name": "yogurt",
+            "quantity": 2,
+            "unit": "cup",
+            "shelf_life_days": 7,
+            "cost": {"amount": 2.50, "currency": "GBP"},
+            "bbox": {"x0": 140, "y0": 220, "x1": 180, "y1": 260}
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "block",
+            "shelf_life_days": 14,
+            "cost": {"amount": 3.00, "currency": "GBP"},
+            "bbox": {"x0": 280, "y0": 260, "x1": 320, "y1": 290}
+          },
+          {
+            "name": "bread",
+            "quantity": 1,
+            "unit": "loaf",
+            "shelf_life_days": 3,
+            "cost": {"amount": 1.50, "currency": "GBP"},
+            "bbox": {"x0": 330, "y0": 220, "x1": 370, "y1": 260}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "meat",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 2,
+            "cost": {"amount": 5.00, "currency": "GBP"},
+            "bbox": {"x0": 100, "y0": 380, "x1": 140, "y1": 420}
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "block",
+            "shelf_life_days": 14,
+            "cost": {"amount": 3.00, "currency": "GBP"},
+            "bbox": {"x0": 330, "y0": 380, "x1": 370, "y1": 420}
+          },
+          {
+            "name": "bread",
+            "quantity": 1,
+            "unit": "loaf",
+            "shelf_life_days": 3,
+            "cost": {"amount": 1.50, "currency": "GBP"},
+            "bbox": {"x0": 380, "y0": 380, "x1": 420, "y1": 420}
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "soup",
+            "quantity": 1,
+            "unit": "can",
+            "shelf_life_days": 5,
+            "cost": {"amount": 1.00, "currency": "GBP"},
+            "bbox": {"x0": 70, "y0": 540, "x1": 110, "y1": 580}
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "block",
+            "shelf_life_days": 14,
+            "cost": {"amount": 3.00, "currency": "GBP"},
+            "bbox": {"x0": 280, "y0": 540, "x1": 320, "y1": 580}
+          },
+          {
+            "name": "yogurt",
+            "quantity": 2,
+            "unit": "cup",
+            "shelf_life_days": 7,
+            "cost": {"amount": 2.50, "currency": "GBP"},
+            "bbox": {"x0": 330, "y0": 540, "x1": 370, "y1": 580}
+          }
+        ]
+      },
+      {
+        "name": "door",
+        "items": [
+          {
+            "name": "juice",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.50, "currency": "GBP"},
+            "bbox": {"x0": 490, "y0": 440, "x1": 530, "y1": 580}
+          },
+          {
+            "name": "juice",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.50, "currency": "GBP"},
+            "bbox": {"x0": 580, "y0": 440, "x1": 620, "y1": 580}
+          },
+          {
+            "name": "juice",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.50, "currency": "GBP"},
+            "bbox": {"x0": 670, "y0": 440, "x1": 710, "y1": 580}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 21,
+            "cost": {"amount": 1.00, "currency": "GBP"},
+            "bbox": {"x0": 760, "y0": 440, "x1": 800, "y1": 580}
+          },
+          {
+            "name": "eggs",
+            "quantity": 3,
+            "unit": "dozen",
+            "shelf_life_days": 30,
+            "cost": {"amount": 2.00, "currency": "GBP"},
+            "bbox": {"x0": 580, "y0": 180, "x1": 740, "y1": 220}
+          }
+        ]
+      }
+    ]
+  }
+}

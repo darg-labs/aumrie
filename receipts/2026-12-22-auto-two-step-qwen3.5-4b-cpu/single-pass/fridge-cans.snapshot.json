@@ -1,0 +1,52 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "soda can",
+              "quantity": 3.0,
+              "unit": null,
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 0.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 100,
+                "y0": 100,
+                "x1": 900,
+                "y1": 900
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"kind\": \"storage\",\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"soda can\",\n            \"quantity\": 3,\n            \"shelf_life_days\": 180,\n            \"cost\": {\"amount\": 0.50, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 100, \"y0\": 100, \"x1\": 900, \"y1\": 900}\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [],
+  "model": "qwen3.5-4b-q4_k_m",
+  "structured": "json_schema",
+  "elapsed_s": 93.69,
+  "usage": {
+    "completion_tokens": 162,
+    "prompt_tokens": 997,
+    "total_tokens": 1159,
+    "prompt_tokens_details": {
+      "cached_tokens": 37
+    }
+  },
+  "mode": "auto",
+  "image": "fridge-cans.jpg",
+  "scene": null,
+  "routed_to": "auto",
+  "steps": [],
+  "created_at": "2026-12-22T09:43:20.232453Z"
+}

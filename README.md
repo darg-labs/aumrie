@@ -90,6 +90,18 @@ evaluation; every quoted number is listed in [`CLAIMS.md`](CLAIMS.md).
 Per-image results, wall times, token counts and the full list of what the model
 got wrong are in the receipt's own README.
 
+A second receipt, after the fix for the kind and location errors
+([#7](https://github.com/darg-labs/aumrie/issues/7)), re-ran auto mode on the same
+three photos with 4 threads: the fridge of cans is now read as storage in a
+fridge, and the pantry as a pantry. The root cause was in the schema, not the
+model: `location` had a default, so under constrained decoding the model never
+wrote it and every inventory became a "fridge"; and the single-request auto
+schema made the model commit to storage or dish before anything else. Auto mode
+now runs a short scene check first (the single-request route is kept as
+`--single-pass`). On these three photos the single-request route with the new
+schema was also right, and the scene check costs 72 to 95 s per photo on this
+CPU. Receipt: [`receipts/2026-12-22-auto-two-step-qwen3.5-4b-cpu/`](receipts/2026-12-22-auto-two-step-qwen3.5-4b-cpu/README.md).
+
 ## Why this is physical AI
 
 - **Perception of human-object interaction in a real space.** The question isn't
@@ -157,16 +169,19 @@ DINO localises them, SAM segments them). The original 2024 route
   a matching torch and a source build.
 - **Snapshot quality is unmeasured and visibly imperfect.** See the receipt:
   missed door items, duplicates, a pantry labelled as a fridge, and cans read as
-  a "dish" in auto mode. Shelf-life and cost figures are the model's guesses.
+  a "dish" in auto mode. The last two are fixed on those photos (see the
+  2026-12-22 receipt); duplicates and repetition loops remain. Shelf-life and
+  cost figures are the model's guesses.
 - **CPU latency is high.** One snapshot took roughly 3 to 9 minutes (171 to 545 s) on
   a shared laptop CPU with a 4B model; the slowest was a pantry read that looped
   until the 2048-token cap. That is tolerable for an occasional snapshot, not for
   live use. A smaller model (Qwen3.5-0.8B) is listed but unmeasured
   ([#5](https://github.com/darg-labs/aumrie/issues/5)).
-- **Auto mode is unreliable at choosing storage vs dish and at finding the
-  door.** Storage mode, whose prompt names the door shelves, found the eggs,
-  juice and milk on the door that auto mode missed
-  ([#7](https://github.com/darg-labs/aumrie/issues/7), [#8](https://github.com/darg-labs/aumrie/issues/8)).
+- **Auto mode's choice of storage vs dish and of location is only checked on
+  three photos.** After [#7](https://github.com/darg-labs/aumrie/issues/7) it
+  got all three right, but those are the photos that showed the bug. Finding
+  the door shelves is still unreliable
+  ([#8](https://github.com/darg-labs/aumrie/issues/8)).
 - **Constrained decoding does not stop repetition.** The JSON stays valid, but
   a model can still loop on one item until the token cap.
 - **The web app has no authentication.** Keep it on localhost (see `SECURITY.md`).

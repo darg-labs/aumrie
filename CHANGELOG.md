@@ -7,7 +7,15 @@ is listed in [`CLAIMS.md`](CLAIMS.md) with its receipt.
 
 ## [Unreleased]
 
-Nothing yet.
+### Added
+
+- **Receipt for the #7 fix**: auto mode re-run on the three sample photos with
+  the same Qwen3.5-4B files, 4 CPU threads. Two-step auto now reads the fridge
+  of cans as storage/fridge and the pantry as storage/pantry; the single-request
+  route with the new schema was also right on all three, and the scene check
+  costs 72 to 95 s per photo
+  ([`receipts/2026-12-22-auto-two-step-qwen3.5-4b-cpu/`](receipts/2026-12-22-auto-two-step-qwen3.5-4b-cpu/README.md)).
+  Three photos, the ones that showed the bug: not an evaluation.
 
 ## [0.1.0.dev0] - 2026-12-22
 

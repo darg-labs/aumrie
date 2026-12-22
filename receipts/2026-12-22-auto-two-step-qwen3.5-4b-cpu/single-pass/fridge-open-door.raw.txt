@@ -1,0 +1,112 @@
+{
+  "kind": "storage",
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "yogurt",
+            "quantity": 2,
+            "shelf_life_days": 5,
+            "cost": {"amount": 2.50, "currency": "GBP"},
+            "bbox": {"x0": 85, "y0": 220, "x1": 145, "y1": 290}
+          },
+          {
+            "name": "yogurt",
+            "quantity": 2,
+            "shelf_life_days": 5,
+            "cost": {"amount": 2.50, "currency": "GBP"},
+            "bbox": {"x0": 150, "y0": 220, "x1": 210, "y1": 290}
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "shelf_life_days": 7,
+            "cost": {"amount": 3.00, "currency": "GBP"},
+            "bbox": {"x0": 250, "y0": 260, "x1": 350, "y1": 300}
+          },
+          {
+            "name": "bread",
+            "quantity": 1,
+            "shelf_life_days": 3,
+            "cost": {"amount": 1.50, "currency": "GBP"},
+            "bbox": {"x0": 350, "y0": 220, "x1": 450, "y1": 290}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "meat",
+            "quantity": 1,
+            "shelf_life_days": 2,
+            "cost": {"amount": 5.00, "currency": "GBP"},
+            "bbox": {"x0": 50, "y0": 380, "x1": 150, "y1": 450}
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "shelf_life_days": 7,
+            "cost": {"amount": 3.00, "currency": "GBP"},
+            "bbox": {"x0": 320, "y0": 380, "x1": 380, "y1": 420}
+          },
+          {
+            "name": "meat",
+            "quantity": 1,
+            "shelf_life_days": 2,
+            "cost": {"amount": 5.00, "currency": "GBP"},
+            "bbox": {"x0": 150, "y0": 380, "x1": 250, "y1": 450}
+          }
+        ]
+      },
+      {
+        "name": "lower shelf",
+        "items": [
+          {
+            "name": "salad",
+            "quantity": 1,
+            "shelf_life_days": 3,
+            "cost": {"amount": 2.00, "currency": "GBP"},
+            "bbox": {"x0": 70, "y0": 520, "x1": 170, "y1": 600}
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "shelf_life_days": 7,
+            "cost": {"amount": 3.00, "currency": "GBP"},
+            "bbox": {"x0": 320, "y0": 520, "x1": 380, "y1": 560}
+          },
+          {
+            "name": "bread",
+            "quantity": 1,
+            "shelf_life_days": 3,
+            "cost": {"amount": 1.50, "currency": "GBP"},
+            "bbox": {"x0": 250, "y0": 520, "x1": 350, "y1": 560}
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "juice",
+            "quantity": 1,
+            "shelf_life_days": 7,
+            "cost": {"amount": 1.50, "currency": "GBP"},
+            "bbox": {"x0": 120, "y0": 650, "x1": 240, "y1": 720}
+          },
+          {
+            "name": "juice",
+            "quantity": 1,
+            "shelf_life_days": 7,
+            "cost": {"amount": 1.50, "currency": "GBP"},
+            "bbox": {"x0": 250, "y0": 650, "x1": 370, "y1": 720}
+          }
+        ]
+      }
+    ]
+  }
+}
