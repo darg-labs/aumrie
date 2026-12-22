@@ -466,7 +466,7 @@ def _norm_shelves(raw: Any, currency: str, notes: list[str]) -> list[dict]:
     return shelves
 
 
-def _guess_location(text: str) -> str:
+def _location_from_text(text: str) -> str | None:
     t = text.lower()
     for word, loc in (
         ("freezer", "freezer"),
@@ -477,7 +477,11 @@ def _guess_location(text: str) -> str:
     ):
         if word in t:
             return loc
-    return "fridge"
+    return None
+
+
+def _guess_location(text: str) -> str:
+    return _location_from_text(text) or "fridge"
 
 
 def _norm_inventory(raw: Any, currency: str, notes: list[str], hint: str = "") -> dict:
@@ -494,8 +498,19 @@ def _norm_inventory(raw: Any, currency: str, notes: list[str], hint: str = "") -
             location = _guess_location(str(loc or hint))
             if loc is not None:
                 notes.append(f"location {loc!r} -> {location}")
+            else:
+                notes.append(_missing_location_note(location, hint))
         return {"location": location, "shelves": shelves}
-    return {"location": _guess_location(hint), "shelves": _norm_shelves(raw, currency, notes)}
+    location = _guess_location(hint)
+    notes.append(_missing_location_note(location, hint))
+    return {"location": location, "shelves": _norm_shelves(raw, currency, notes)}
+
+
+def _missing_location_note(location: str, hint: str = "") -> str:
+    """A reply without `location` must not silently become a fridge: say what was filled in."""
+    if hint and _location_from_text(hint) == location:
+        return f"location missing -> {location} (from key {hint!r})"
+    return f"location missing -> {location} (default, not read from the photo)"
 
 
 def _norm_dish(raw: Any, currency: str, notes: list[str]) -> dict | None:
@@ -603,6 +618,9 @@ def parse_snapshot(text: str, mode: SnapshotMode = "auto", currency: str = "GBP"
         snap = Snapshot.model_validate(obj)
         if mode in ("storage", "dish") and snap.kind != mode:
             raise ValueError("kind mismatch")
+        inv = obj.get("inventory") if isinstance(obj, dict) else None
+        if snap.inventory is not None and isinstance(inv, dict) and "location" not in inv:
+            notes.append(_missing_location_note(snap.inventory.location))
         return RepairResult(snapshot=snap, repairs=notes, parsed=obj)
     except (ValidationError, ValueError):
         pass

@@ -12,20 +12,28 @@ def _client(args):
     from .vlm import FakeVLMClient, client_from_env
 
     if getattr(args, "fake", False):
-        from ._fake import FAKE_CLIP_REPLY, FAKE_STORAGE_REPLY
+        from ._fake import FAKE_CLIP_REPLY, FAKE_SCENE_REPLY, FAKE_STORAGE_REPLY
 
-        return FakeVLMClient(
-            lambda p, imgs, schema: (
-                FAKE_CLIP_REPLY if "frames are in time order" in p else FAKE_STORAGE_REPLY
-            )
-        )
+        def canned(p, imgs, schema):
+            if "frames are in time order" in p:
+                return FAKE_CLIP_REPLY
+            if (schema or {}).get("title") == "SceneCheck":
+                return FAKE_SCENE_REPLY
+            return FAKE_STORAGE_REPLY
+
+        return FakeVLMClient(canned)
     return client_from_env()
 
 
 def cmd_snapshot(args) -> int:
     from .inventory import SnapshotError, SnapshotReader
 
-    reader = SnapshotReader(_client(args), currency=args.currency, grounding=not args.no_grounding)
+    reader = SnapshotReader(
+        _client(args),
+        currency=args.currency,
+        grounding=not args.no_grounding,
+        two_step=not args.single_pass,
+    )
     out = Path(args.out) if args.out else None
     if out:
         out.mkdir(parents=True, exist_ok=True)
@@ -53,6 +61,8 @@ def cmd_snapshot(args) -> int:
             )
         else:
             summary = f"dish: {snap.dish.name if snap.dish else '?'}"
+        if rec.scene is not None:
+            summary = f"scene {rec.scene.kind}/{rec.scene.location} -> {summary}"
         print(f"{img}: {summary}; {rec.elapsed_s}s; repairs={len(rec.repairs)}")
         if not out:
             print(snap.model_dump_json(indent=2, exclude_none=True))
@@ -213,6 +223,12 @@ def build_parser() -> argparse.ArgumentParser:
     s.add_argument("--no-grounding", action="store_true", help="do not ask for bounding boxes")
     s.add_argument("--out", help="directory for <image>.raw.txt and <image>.snapshot.json")
     s.add_argument("--fake", action="store_true", help="use a canned reply instead of a VLM")
+    s.add_argument(
+        "--single-pass",
+        action="store_true",
+        help="auto mode: one request that picks storage/dish and reads items together, "
+        "instead of a scene check followed by a storage or dish read",
+    )
     s.set_defaults(func=cmd_snapshot)
 
     s = sub.add_parser("overlay", help="draw a snapshot's boxes on its image")

@@ -90,8 +90,19 @@ class Shelf(_Strict):
     items: list[Item] = Field(default_factory=list)
 
 
+_LOCATION_HELP = (
+    "Where the food is kept, judged from the photo: 'fridge' (refrigerated: a door "
+    "with shelves or bottle racks, a light, glass or wire shelves, crisper drawers), "
+    "'freezer' (frosted, frozen packs), 'pantry' or 'cupboard' (room-temperature "
+    "shelves or a cabinet with no fridge features), 'other' if unclear."
+)
+
+
 class Inventory(_Strict):
-    location: Location = "fridge"
+    # The pydantic default keeps old replies and event logs loadable. It is *not* a
+    # guess about the photo: the decoding schema marks `location` as required (see
+    # snapshot_json_schema) and the repair step records when a reply leaves it out.
+    location: Location = Field(default="fridge", description=_LOCATION_HELP)
     shelves: list[Shelf] = Field(default_factory=list)
 
     def items(self) -> list[tuple[str, Item]]:
@@ -127,10 +138,17 @@ class Dish(_Strict):
     bbox: BBox | None = None
 
 
+_KIND_HELP = (
+    "'storage' for a fridge, freezer, pantry, cupboard or shelf holding food, including "
+    "packaged goods (cans, bottles, jars, boxes) even if they are all the same product; "
+    "'dish' only for prepared or cooked food served or plated, ready to eat."
+)
+
+
 class Snapshot(_Strict):
     """What the snapshot reader returns for one photo."""
 
-    kind: SnapshotKind
+    kind: SnapshotKind = Field(description=_KIND_HELP)
     inventory: Inventory | None = None
     dish: Dish | None = None
 
@@ -155,6 +173,28 @@ class DishSnapshot(_Strict):
 
     kind: Literal["dish"] = "dish"
     dish: Dish
+
+
+class SceneCheck(_Strict):
+    """First step of auto mode: decide storage vs dish, and where, before reading items.
+
+    ``seen`` comes first so that, under constrained decoding, the model describes the
+    photo before it commits to a kind (JSON properties are generated in order).
+    """
+
+    seen: str = Field(
+        min_length=1,
+        max_length=200,
+        description="One short sentence on what the photo shows, e.g. 'open fridge with "
+        "jars on glass shelves and bottles in the door'.",
+    )
+    kind: SnapshotKind = Field(description=_KIND_HELP)
+    location: Location = Field(description=_LOCATION_HELP)
+
+
+def scene_json_schema() -> dict:
+    """JSON schema for the auto-mode scene check (every field required)."""
+    return SceneCheck.model_json_schema()
 
 
 def normalise_name(name: str) -> str:
@@ -184,7 +224,24 @@ def snapshot_json_schema(mode: SnapshotMode = "auto", grounding: bool = True) ->
     schema = snapshot_model(mode).model_json_schema()
     if not grounding:
         _drop_property(schema, "bbox")
+    _require_property(schema, "Inventory", "location")
     return schema
+
+
+def _require_property(schema: dict, definition: str, prop: str) -> None:
+    """Mark ``prop`` required in ``$defs[definition]``.
+
+    A property with a pydantic default is optional in the generated schema, and a
+    grammar-constrained model is then free to skip it. The 2026-12-21 CPU receipt
+    shows Qwen3.5-4B omitting `location` in all six replies, so every inventory,
+    pantry included, silently became the default 'fridge'. Requiring it in the
+    decoding schema makes the model choose.
+    """
+    node = schema.get("$defs", {}).get(definition)
+    if isinstance(node, dict) and prop in node.get("properties", {}):
+        req = node.setdefault("required", [])
+        if prop not in req:
+            req.append(prop)
 
 
 def _drop_property(node: object, prop: str) -> None:

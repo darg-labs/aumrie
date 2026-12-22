@@ -12,6 +12,8 @@
 ``AUMRIE_S3_KEEP_LOCAL``       ``1`` to keep the local copy after upload (s3)
 ``AUMRIE_CURRENCY``            ISO 4217 code for cost estimates (default ``GBP``)
 ``AUMRIE_GROUNDING``           ``0`` to stop asking the VLM for boxes (default ``1``)
+``AUMRIE_AUTO_TWO_STEP``       ``0`` for the single-request auto read (default ``1``: scene
+                               check, then a storage or dish read)
 ``AUMRIE_MAX_UPLOAD_MB``       default 16
 =============================  ===========================================================
 
@@ -40,6 +42,7 @@ class AppConfig:
     s3_keep_local: bool = False
     currency: str = "GBP"
     grounding: bool = True
+    auto_two_step: bool = True
     max_upload_mb: int = 16
 
     @classmethod
@@ -57,6 +60,7 @@ class AppConfig:
             s3_keep_local=e.get("AUMRIE_S3_KEEP_LOCAL", "0") == "1",
             currency=e.get("AUMRIE_CURRENCY", "GBP").upper(),
             grounding=e.get("AUMRIE_GROUNDING", "1") != "0",
+            auto_two_step=e.get("AUMRIE_AUTO_TWO_STEP", "1") != "0",
             max_upload_mb=int(e.get("AUMRIE_MAX_UPLOAD_MB", 16)),
         )
         cfg.validate()

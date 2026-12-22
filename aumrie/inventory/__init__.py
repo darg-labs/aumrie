@@ -10,12 +10,21 @@ from .schema import (
     Inventory,
     Item,
     Money,
+    SceneCheck,
     Shelf,
     Snapshot,
     StorageSnapshot,
+    scene_json_schema,
     snapshot_json_schema,
 )
-from .snapshot import SnapshotError, SnapshotReader, SnapshotRecord, build_prompt
+from .snapshot import (
+    SnapshotError,
+    SnapshotReader,
+    SnapshotRecord,
+    build_prompt,
+    build_scene_prompt,
+    parse_scene,
+)
 
 __all__ = [
     "ApplyResult",
@@ -30,6 +39,7 @@ __all__ = [
     "Money",
     "RepairError",
     "RepairResult",
+    "SceneCheck",
     "Shelf",
     "Snapshot",
     "SnapshotError",
@@ -39,7 +49,10 @@ __all__ = [
     "apply_event",
     "apply_events",
     "build_prompt",
+    "build_scene_prompt",
     "extract_payload",
+    "parse_scene",
     "parse_snapshot",
+    "scene_json_schema",
     "snapshot_json_schema",
 ]

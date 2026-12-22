@@ -75,6 +75,7 @@ def create_app(
             broker=broker,
             currency=cfg.currency,
             grounding=cfg.grounding,
+            two_step=cfg.auto_two_step,
         )
 
     dispatcher = Dispatcher(cfg.task_mode, run)

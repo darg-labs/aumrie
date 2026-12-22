@@ -23,3 +23,6 @@ FAKE_STORAGE_REPLY = """{
 
 FAKE_CLIP_REPLY = """{"action": "take", "item": "orange juice", "shelf": "door",
 "quantity": 1, "confidence": 0.7, "evidence_frame": 1}"""
+
+FAKE_SCENE_REPLY = """{"seen": "an open fridge: yoghurt on a shelf, eggs and juice in the door",
+"kind": "storage", "location": "fridge"}"""

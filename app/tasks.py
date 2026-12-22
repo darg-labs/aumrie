@@ -66,15 +66,15 @@ def process_upload(
     broker,
     currency: str = "GBP",
     grounding: bool = True,
+    two_step: bool = True,
 ) -> dict:
     """Run the snapshot reader on a stored image and record the outcome."""
     results.update(rid, status="processing")
     broker.publish("update", {"id": rid, "status": "processing"})
     try:
         image = storage.read(key)
-        rec = SnapshotReader(client, currency=currency, grounding=grounding).read(
-            image, mode=mode, note=note, image_label=key
-        )
+        reader = SnapshotReader(client, currency=currency, grounding=grounding, two_step=two_step)
+        rec = reader.read(image, mode=mode, note=note, image_label=key)
         out = results.update(
             rid,
             status="done",
@@ -85,6 +85,8 @@ def process_upload(
             model=rec.model,
             structured=rec.structured,
             elapsed_s=rec.elapsed_s,
+            scene=rec.scene.model_dump(mode="json") if rec.scene else None,
+            routed_to=rec.routed_to,
         )
     except SnapshotError as exc:
         out = results.update(
