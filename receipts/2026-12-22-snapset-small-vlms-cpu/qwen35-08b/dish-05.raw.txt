@@ -1,0 +1,8 @@
+{
+  "dish": {
+    "name": "Rancher",
+    "shelf_life_days": 5,
+    "cooking_cost": {"amount": 12.5, "currency": "GBP"}
+  },
+  "kind": "dish"
+}

@@ -1,0 +1,245 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "watermelon",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "papaya",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "papaya",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency

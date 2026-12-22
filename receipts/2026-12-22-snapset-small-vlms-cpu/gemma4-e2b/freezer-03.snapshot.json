@@ -1,0 +1,179 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "vegetables (peas)",
+              "quantity": 1.0,
+              "unit": "bunch",
+              "shelf_life_days": 5.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 110,
+                "y0": 350,
+                "x1": 340,
+                "y1": 510
+              },
+              "confidence": null
+            },
+            {
+              "name": "bottles",
+              "quantity": 3.0,
+              "unit": "count",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 2.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 140,
+                "y0": 270,
+                "x1": 300,
+                "y1": 380
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "canned goods",
+              "quantity": 2.0,
+              "unit": "can",
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 1.2,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 110,
+                "y0": 400,
+                "x1": 340,
+                "y1": 510
+              },
+              "confidence": null
+            },
+            {
+              "name": "frozen food (meat/product)",
+              "quantity": 3.0,
+              "unit": "pack",
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 4.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 360,
+                "y0": 380,
+                "x1": 580,
+                "y1": 510
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "bottom shelf",
+          "items": [
+            {
+              "name": "prepared food",
+              "quantity": 2.0,
+              "unit": "dish",
+              "shelf_life_days": 3.0,
+              "cost": {
+                "amount": 3.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 110,
+                "y0": 520,
+                "x1": 340,
+                "y1": 630
+              },
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "block",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 5.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 110,
+                "y0": 630,
+                "x1": 340,
+                "y1": 740
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"vegetables (peas)\",\n            \"quantity\": 1,\n            \"unit\": \"bunch\",\n            \"shelf_life_days\": 5,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 110,\n              \"y0\": 350,\n              \"x1\": 340,\n              \"y1\": 510\n            }\n          },\n          {\n            \"name\": \"bottles\",\n            \"quantity\": 3,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 140,\n              \"y0\": 270,\n              \"x1\": 300,\n              \"y1\": 380\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"canned goods\",\n            \"quantity\": 2,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 1.20,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 110,\n              \"y0\": 400,\n              \"x1\": 340,\n              \"y1\": 510\n            }\n          },\n          {\n            \"name\": \"frozen food (meat/product)\",\n            \"quantity\": 3,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 4.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 360,\n              \"y0\": 380,\n              \"x1\": 580,\n              \"y1\": 510\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"prepared food\",\n            \"quantity\": 2,\n            \"unit\": \"dish\",\n            \"shelf_life_days\": 3,\n            \"cost\": {\n              \"amount\": 3.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 110,\n              \"y0\": 520,\n              \"x1\": 340,\n              \"y1\": 630\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"block\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 5.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 110,\n              \"y0\": 630,\n              \"x1\": 340,\n              \"y1\": 740\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "gemma4-e2b",
+  "structured": "json_schema",
+  "elapsed_s": 88.766,
+  "usage": {
+    "completion_tokens": 914,
+    "prompt_tokens": 1075,
+    "total_tokens": 1989
+  },
+  "mode": "auto",
+  "image": "freezer-03.jpg",
+  "scene": {
+    "seen": "Various packaged goods, including bread rolls, vegetables, and dairy products, are stored in a refrigerator.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"Various packaged goods, including bread rolls, vegetables, and dairy products, are stored in a refrigerator.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 13.286,
+      "usage": {
+        "completion_tokens": 52,
+        "prompt_tokens": 484,
+        "total_tokens": 536,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"vegetables (peas)\",\n            \"quantity\": 1,\n            \"unit\": \"bunch\",\n            \"shelf_life_days\": 5,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 110,\n              \"y0\": 350,\n              \"x1\": 340,\n              \"y1\": 510\n            }\n          },\n          {\n            \"name\": \"bottles\",\n            \"quantity\": 3,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 140,\n              \"y0\": 270,\n              \"x1\": 300,\n              \"y1\": 380\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"canned goods\",\n            \"quantity\": 2,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 1.20,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 110,\n              \"y0\": 400,\n              \"x1\": 340,\n              \"y1\": 510\n            }\n          },\n          {\n            \"name\": \"frozen food (meat/product)\",\n            \"quantity\": 3,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 4.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 360,\n              \"y0\": 380,\n              \"x1\": 580,\n              \"y1\": 510\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"prepared food\",\n            \"quantity\": 2,\n            \"unit\": \"dish\",\n            \"shelf_life_days\": 3,\n            \"cost\": {\n              \"amount\": 3.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 110,\n              \"y0\": 520,\n              \"x1\": 340,\n              \"y1\": 630\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"block\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 5.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 110,\n              \"y0\": 630,\n              \"x1\": 340,\n              \"y1\": 740\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 75.48,
+      "usage": {
+        "completion_tokens": 862,
+        "prompt_tokens": 591,
+        "total_tokens": 1453,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T11:41:44.282237Z"
+}

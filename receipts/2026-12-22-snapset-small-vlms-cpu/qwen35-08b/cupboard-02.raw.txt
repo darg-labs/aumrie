@@ -1,0 +1,232 @@
+{
+  "inventory": {
+    "location": "pantry",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "butter",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "oil",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "vinegar",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "salt",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "pepper",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "canned food",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "canned food",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "canned food",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "canned food",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "canned food",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "canned food",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "canned food",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "canned food",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "canned food",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "canned food",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "canned food",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "canned food",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "canned food",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "canned food",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "canned food",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "canned food",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "canned food",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "canned food",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "canned food",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "canned food",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "canned food",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "canned food",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "canned food",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "canned food",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "canned food",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "canned food",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "canned food",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "canned food",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "canned food",
+            "quantity": 1

@@ -1,0 +1,166 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "canned goods",
+              "quantity": 3.0,
+              "unit": "cans",
+              "shelf_life_days": 365.0,
+              "cost": null,
+              "bbox": {
+                "x0": 350,
+                "y0": 100,
+                "x1": 650,
+                "y1": 200
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "canned food",
+              "quantity": 4.0,
+              "unit": "cans",
+              "shelf_life_days": 365.0,
+              "cost": null,
+              "bbox": {
+                "x0": 350,
+                "y0": 220,
+                "x1": 650,
+                "y1": 350
+              },
+              "confidence": null
+            },
+            {
+              "name": "pot",
+              "quantity": 1.0,
+              "unit": "item",
+              "shelf_life_days": 30.0,
+              "cost": null,
+              "bbox": {
+                "x0": 430,
+                "y0": 350,
+                "x1": 570,
+                "y1": 450
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "bottom shelf",
+          "items": [
+            {
+              "name": "frozen food",
+              "quantity": 1.0,
+              "unit": "item",
+              "shelf_life_days": 365.0,
+              "cost": null,
+              "bbox": {
+                "x0": 350,
+                "y0": 450,
+                "x1": 650,
+                "y1": 550
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "door",
+          "items": [
+            {
+              "name": "plastic bags",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 365.0,
+              "cost": null,
+              "bbox": {
+                "x0": 100,
+                "y0": 100,
+                "x1": 350,
+                "y1": 200
+              },
+              "confidence": null
+            },
+            {
+              "name": "plastic bags",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 365.0,
+              "cost": null,
+              "bbox": {
+                "x0": 100,
+                "y0": 200,
+                "x1": 350,
+                "y1": 300
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"canned goods\",\n            \"quantity\": 3,\n            \"unit\": \"cans\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 350, \"y0\": 100, \"x1\": 650, \"y1\": 200}\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"canned food\",\n            \"quantity\": 4,\n            \"unit\": \"cans\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 350, \"y0\": 220, \"x1\": 650, \"y1\": 350}\n          },\n          {\n            \"name\": \"pot\",\n            \"quantity\": 1,\n            \"unit\": \"item\",\n            \"shelf_life_days\": 30,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 430, \"y0\": 350, \"x1\": 570, \"y1\": 450}\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"frozen food\",\n            \"quantity\": 1,\n            \"unit\": \"item\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 350, \"y0\": 450, \"x1\": 650, \"y1\": 550}\n          }\n        ]\n      },\n      {\n        \"name\": \"door\",\n        \"items\": [\n          {\n            \"name\": \"plastic bags\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 100, \"y0\": 100, \"x1\": 350, \"y1\": 200}\n          },\n          {\n            \"name\": \"plastic bags\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 100, \"y0\": 200, \"x1\": 350, \"y1\": 300}\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "gemma4-e2b",
+  "structured": "json_schema",
+  "elapsed_s": 85.65,
+  "usage": {
+    "completion_tokens": 740,
+    "prompt_tokens": 1075,
+    "total_tokens": 1815
+  },
+  "mode": "auto",
+  "image": "fridge-01.jpg",
+  "scene": {
+    "seen": "The photo shows the interior of a refrigerator with various shelves and compartments.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"The photo shows the interior of a refrigerator with various shelves and compartments.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 18.94,
+      "usage": {
+        "completion_tokens": 46,
+        "prompt_tokens": 484,
+        "total_tokens": 530,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"canned goods\",\n            \"quantity\": 3,\n            \"unit\": \"cans\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 350, \"y0\": 100, \"x1\": 650, \"y1\": 200}\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"canned food\",\n            \"quantity\": 4,\n            \"unit\": \"cans\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 350, \"y0\": 220, \"x1\": 650, \"y1\": 350}\n          },\n          {\n            \"name\": \"pot\",\n            \"quantity\": 1,\n            \"unit\": \"item\",\n            \"shelf_life_days\": 30,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 430, \"y0\": 350, \"x1\": 570, \"y1\": 450}\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"frozen food\",\n            \"quantity\": 1,\n            \"unit\": \"item\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 350, \"y0\": 450, \"x1\": 650, \"y1\": 550}\n          }\n        ]\n      },\n      {\n        \"name\": \"door\",\n        \"items\": [\n          {\n            \"name\": \"plastic bags\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 100, \"y0\": 100, \"x1\": 350, \"y1\": 200}\n          },\n          {\n            \"name\": \"plastic bags\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 100, \"y0\": 200, \"x1\": 350, \"y1\": 300}\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 66.71,
+      "usage": {
+        "completion_tokens": 694,
+        "prompt_tokens": 591,
+        "total_tokens": 1285,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T11:43:10.193354Z"
+}

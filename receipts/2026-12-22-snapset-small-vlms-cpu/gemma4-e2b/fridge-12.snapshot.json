@@ -1,0 +1,185 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "jarred goods",
+              "quantity": 4.0,
+              "unit": "units",
+              "shelf_life_days": 365.0,
+              "cost": null,
+              "bbox": {
+                "x0": 10,
+                "y0": 10,
+                "x1": 230,
+                "y1": 150
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "bottled drinks",
+              "quantity": 4.0,
+              "unit": "units",
+              "shelf_life_days": 14.0,
+              "cost": null,
+              "bbox": {
+                "x0": 240,
+                "y0": 160,
+                "x1": 400,
+                "y1": 350
+              },
+              "confidence": null
+            },
+            {
+              "name": "canned goods",
+              "quantity": 3.0,
+              "unit": "cans",
+              "shelf_life_days": 365.0,
+              "cost": null,
+              "bbox": {
+                "x0": 350,
+                "y0": 350,
+                "x1": 650,
+                "y1": 550
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "bottom shelf",
+          "items": [
+            {
+              "name": "milk",
+              "quantity": 1.0,
+              "unit": "carton",
+              "shelf_life_days": 7.0,
+              "cost": null,
+              "bbox": {
+                "x0": 0,
+                "y0": 650,
+                "x1": 230,
+                "y1": 850
+              },
+              "confidence": null
+            },
+            {
+              "name": "yogurt",
+              "quantity": 1.0,
+              "unit": "tub",
+              "shelf_life_days": 7.0,
+              "cost": null,
+              "bbox": {
+                "x0": 10,
+                "y0": 850,
+                "x1": 230,
+                "y1": 990
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "door",
+          "items": [
+            {
+              "name": "bottled liquids",
+              "quantity": 3.0,
+              "unit": "bottles",
+              "shelf_life_days": 14.0,
+              "cost": null,
+              "bbox": {
+                "x0": 0,
+                "y0": 350,
+                "x1": 230,
+                "y1": 550
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "drawer",
+          "items": [
+            {
+              "name": "frozen food",
+              "quantity": 1.0,
+              "unit": "bag",
+              "shelf_life_days": 180.0,
+              "cost": null,
+              "bbox": {
+                "x0": 240,
+                "y0": 550,
+                "x1": 650,
+                "y1": 750
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"jarred goods\",\n            \"quantity\": 4,\n            \"unit\": \"units\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\n              \"x0\": 10,\n              \"y0\": 10,\n              \"x1\": 230,\n              \"y1\": 150\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"bottled drinks\",\n            \"quantity\": 4,\n            \"unit\": \"units\",\n            \"shelf_life_days\": 14,\n            \"cost\": null,\n            \"bbox\": {\n              \"x0\": 240,\n              \"y0\": 160,\n              \"x1\": 400,\n              \"y1\": 350\n            }\n          },\n          {\n            \"name\": \"canned goods\",\n            \"quantity\": 3,\n            \"unit\": \"cans\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\n              \"x0\": 350,\n              \"y0\": 350,\n              \"x1\": 650,\n              \"y1\": 550\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"milk\",\n            \"quantity\": 1,\n            \"unit\": \"carton\",\n            \"shelf_life_days\": 7,\n            \"cost\": null,\n            \"bbox\": {\n              \"x0\": 0,\n              \"y0\": 650,\n              \"x1\": 230,\n              \"y1\": 850\n            }\n          },\n          {\n            \"name\": \"yogurt\",\n            \"quantity\": 1,\n            \"unit\": \"tub\",\n            \"shelf_life_days\": 7,\n            \"cost\": null,\n            \"bbox\": {\n              \"x0\": 10,\n              \"y0\": 850,\n              \"x1\": 230,\n              \"y1\": 990\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"door\",\n        \"items\": [\n          {\n            \"name\": \"bottled liquids\",\n            \"quantity\": 3,\n            \"unit\": \"bottles\",\n            \"shelf_life_days\": 14,\n            \"cost\": null,\n            \"bbox\": {\n              \"x0\": 0,\n              \"y0\": 350,\n              \"x1\": 230,\n              \"y1\": 550\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"drawer\",\n        \"items\": [\n          {\n            \"name\": \"frozen food\",\n            \"quantity\": 1,\n            \"unit\": \"bag\",\n            \"shelf_life_days\": 180,\n            \"cost\": null,\n            \"bbox\": {\n              \"x0\": 240,\n              \"y0\": 550,\n              \"x1\": 650,\n              \"y1\": 750\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "gemma4-e2b",
+  "structured": "json_schema",
+  "elapsed_s": 94.326,
+  "usage": {
+    "completion_tokens": 926,
+    "prompt_tokens": 1075,
+    "total_tokens": 2001
+  },
+  "mode": "auto",
+  "image": "fridge-12.jpg",
+  "scene": {
+    "seen": "Shelves in a refrigerator are stocked with various jars, bottles, and packaged goods.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"Shelves in a refrigerator are stocked with various jars, bottles, and packaged goods.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 14.04,
+      "usage": {
+        "completion_tokens": 49,
+        "prompt_tokens": 484,
+        "total_tokens": 533,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"jarred goods\",\n            \"quantity\": 4,\n            \"unit\": \"units\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\n              \"x0\": 10,\n              \"y0\": 10,\n              \"x1\": 230,\n              \"y1\": 150\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"bottled drinks\",\n            \"quantity\": 4,\n            \"unit\": \"units\",\n            \"shelf_life_days\": 14,\n            \"cost\": null,\n            \"bbox\": {\n              \"x0\": 240,\n              \"y0\": 160,\n              \"x1\": 400,\n              \"y1\": 350\n            }\n          },\n          {\n            \"name\": \"canned goods\",\n            \"quantity\": 3,\n            \"unit\": \"cans\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\n              \"x0\": 350,\n              \"y0\": 350,\n              \"x1\": 650,\n              \"y1\": 550\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"milk\",\n            \"quantity\": 1,\n            \"unit\": \"carton\",\n            \"shelf_life_days\": 7,\n            \"cost\": null,\n            \"bbox\": {\n              \"x0\": 0,\n              \"y0\": 650,\n              \"x1\": 230,\n              \"y1\": 850\n            }\n          },\n          {\n            \"name\": \"yogurt\",\n            \"quantity\": 1,\n            \"unit\": \"tub\",\n            \"shelf_life_days\": 7,\n            \"cost\": null,\n            \"bbox\": {\n              \"x0\": 10,\n              \"y0\": 850,\n              \"x1\": 230,\n              \"y1\": 990\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"door\",\n        \"items\": [\n          {\n            \"name\": \"bottled liquids\",\n            \"quantity\": 3,\n            \"unit\": \"bottles\",\n            \"shelf_life_days\": 14,\n            \"cost\": null,\n            \"bbox\": {\n              \"x0\": 0,\n              \"y0\": 350,\n              \"x1\": 230,\n              \"y1\": 550\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"drawer\",\n        \"items\": [\n          {\n            \"name\": \"frozen food\",\n            \"quantity\": 1,\n            \"unit\": \"bag\",\n            \"shelf_life_days\": 180,\n            \"cost\": null,\n            \"bbox\": {\n              \"x0\": 240,\n              \"y0\": 550,\n              \"x1\": 650,\n              \"y1\": 750\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 80.286,
+      "usage": {
+        "completion_tokens": 877,
+        "prompt_tokens": 591,
+        "total_tokens": 1468,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T12:02:07.619910Z"
+}

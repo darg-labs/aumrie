@@ -1,0 +1,203 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "pantry",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "oregano",
+              "quantity": 1.0,
+              "unit": "bottle",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 244,
+                "y0": 287,
+                "x1": 307,
+                "y1": 498
+              },
+              "confidence": null
+            },
+            {
+              "name": "parsley",
+              "quantity": 1.0,
+              "unit": "bottle",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 310,
+                "y0": 287,
+                "x1": 373,
+                "y1": 498
+              },
+              "confidence": null
+            },
+            {
+              "name": "sesame seeds",
+              "quantity": 1.0,
+              "unit": "bottle",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 376,
+                "y0": 287,
+                "x1": 439,
+                "y1": 498
+              },
+              "confidence": null
+            },
+            {
+              "name": "paprika",
+              "quantity": 1.0,
+              "unit": "bottle",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 442,
+                "y0": 287,
+                "x1": 505,
+                "y1": 498
+              },
+              "confidence": null
+            },
+            {
+              "name": "nutmeg",
+              "quantity": 1.0,
+              "unit": "bottle",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 508,
+                "y0": 287,
+                "x1": 571,
+                "y1": 498
+              },
+              "confidence": null
+            },
+            {
+              "name": "ground ginger",
+              "quantity": 1.0,
+              "unit": "bottle",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 574,
+                "y0": 287,
+                "x1": 637,
+                "y1": 498
+              },
+              "confidence": null
+            },
+            {
+              "name": "allspice",
+              "quantity": 1.0,
+              "unit": "bottle",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 640,
+                "y0": 287,
+                "x1": 703,
+                "y1": 498
+              },
+              "confidence": null
+            },
+            {
+              "name": "thyme",
+              "quantity": 1.0,
+              "unit": "bottle",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 706,
+                "y0": 287,
+                "x1": 769,
+                "y1": 498
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"pantry\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"oregano\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 1.50, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 244, \"y0\": 287, \"x1\": 307, \"y1\": 498}\n          },\n          {\n            \"name\": \"parsley\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 1.50, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 310,\n              \"y0\": 287,\n              \"x1\": 373,\n              \"y1\": 498\n            }\n          },\n          {\n            \"name\": \"sesame seeds\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 1.50, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 376,\n              \"y0\": 287,\n              \"x1\": 439,\n              \"y1\": 498\n            }\n          },\n          {\n            \"name\": \"paprika\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 1.50, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 442,\n              \"y0\": 287,\n              \"x1\": 505,\n              \"y1\": 498\n            }\n          },\n          {\n            \"name\": \"nutmeg\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 1.50, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 508,\n              \"y0\": 287,\n              \"x1\": 571,\n              \"y1\": 498\n            }\n          },\n          {\n            \"name\": \"ground ginger\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 1.50, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 574,\n              \"y0\": 287,\n              \"x1\": 637,\n              \"y1\": 498\n            }\n          },\n          {\n            \"name\": \"allspice\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 1.50, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 640,\n              \"y0\": 287,\n              \"x1\": 703,\n              \"y1\": 498\n            }\n          },\n          {\n            \"name\": \"thyme\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 1.50, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 706,\n              \"y0\": 287,\n              \"x1\": 769,\n              \"y1\": 498\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "qwen35-2b",
+  "structured": "json_schema",
+  "elapsed_s": 119.004,
+  "usage": {
+    "completion_tokens": 1014,
+    "prompt_tokens": 1887,
+    "total_tokens": 2901
+  },
+  "mode": "auto",
+  "image": "cupboard-04.jpg",
+  "scene": {
+    "seen": "A white wire spice rack holding various spice jars is mounted under white kitchen cabinets.",
+    "kind": "storage",
+    "location": "pantry"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"A white wire spice rack holding various spice jars is mounted under white kitchen cabinets.\",\n  \"kind\": \"storage\",\n  \"location\": \"pantry\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 35.287,
+      "usage": {
+        "completion_tokens": 43,
+        "prompt_tokens": 895,
+        "total_tokens": 938,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"pantry\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"oregano\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 1.50, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 244, \"y0\": 287, \"x1\": 307, \"y1\": 498}\n          },\n          {\n            \"name\": \"parsley\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 1.50, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 310,\n              \"y0\": 287,\n              \"x1\": 373,\n              \"y1\": 498\n            }\n          },\n          {\n            \"name\": \"sesame seeds\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 1.50, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 376,\n              \"y0\": 287,\n              \"x1\": 439,\n              \"y1\": 498\n            }\n          },\n          {\n            \"name\": \"paprika\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 1.50, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 442,\n              \"y0\": 287,\n              \"x1\": 505,\n              \"y1\": 498\n            }\n          },\n          {\n            \"name\": \"nutmeg\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 1.50, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 508,\n              \"y0\": 287,\n              \"x1\": 571,\n              \"y1\": 498\n            }\n          },\n          {\n            \"name\": \"ground ginger\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 1.50, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 574,\n              \"y0\": 287,\n              \"x1\": 637,\n              \"y1\": 498\n            }\n          },\n          {\n            \"name\": \"allspice\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 1.50, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 640,\n              \"y0\": 287,\n              \"x1\": 703,\n              \"y1\": 498\n            }\n          },\n          {\n            \"name\": \"thyme\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 1.50, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 706,\n              \"y0\": 287,\n              \"x1\": 769,\n              \"y1\": 498\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 83.717,
+      "usage": {
+        "completion_tokens": 971,
+        "prompt_tokens": 992,
+        "total_tokens": 1963,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T12:38:46.907246Z"
+}

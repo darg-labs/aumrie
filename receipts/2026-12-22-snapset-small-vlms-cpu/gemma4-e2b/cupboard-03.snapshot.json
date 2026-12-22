@@ -1,0 +1,157 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "pantry",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "wine bottle",
+              "quantity": 1.0,
+              "unit": "bottle",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 15.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 430,
+                "y0": 100,
+                "x1": 560,
+                "y1": 710
+              },
+              "confidence": null
+            },
+            {
+              "name": "jar",
+              "quantity": 1.0,
+              "unit": "jar",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 5.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 240,
+                "y0": 450,
+                "x1": 430,
+                "y1": 660
+              },
+              "confidence": null
+            },
+            {
+              "name": "jar",
+              "quantity": 1.0,
+              "unit": "jar",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 5.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 560,
+                "y0": 440,
+                "x1": 750,
+                "y1": 660
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "bottom shelf",
+          "items": [
+            {
+              "name": "jar",
+              "quantity": 1.0,
+              "unit": "jar",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 5.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 150,
+                "y0": 660,
+                "x1": 350,
+                "y1": 850
+              },
+              "confidence": null
+            },
+            {
+              "name": "bag",
+              "quantity": 1.0,
+              "unit": "bag",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 3.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 240,
+                "y0": 710,
+                "x1": 430,
+                "y1": 850
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"pantry\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"wine bottle\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 15.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 430,\n              \"y0\": 100,\n              \"x1\": 560,\n              \"y1\": 710\n            }\n          },\n          {\n            \"name\": \"jar\",\n            \"quantity\": 1,\n            \"unit\": \"jar\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 5.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 240,\n              \"y0\": 450,\n              \"x1\": 430,\n              \"y1\": 660\n            }\n          },\n          {\n            \"name\": \"jar\",\n            \"quantity\": 1,\n            \"unit\": \"jar\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 5.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 560,\n              \"y0\": 440,\n              \"x1\": 750,\n              \"y1\": 660\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"jar\",\n            \"quantity\": 1,\n            \"unit\": \"jar\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 5.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 150,\n              \"y0\": 660,\n              \"x1\": 350,\n              \"y1\": 850\n            }\n          },\n          {\n            \"name\": \"bag\",\n            \"quantity\": 1,\n            \"unit\": \"bag\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 3.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 240,\n              \"y0\": 710,\n              \"x1\": 430,\n              \"y1\": 850\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "gemma4-e2b",
+  "structured": "json_schema",
+  "elapsed_s": 72.438,
+  "usage": {
+    "completion_tokens": 759,
+    "prompt_tokens": 1075,
+    "total_tokens": 1834
+  },
+  "mode": "auto",
+  "image": "cupboard-03.jpg",
+  "scene": {
+    "seen": "Several jars of preserved goods and a bottle of wine are visible on a shelf.",
+    "kind": "storage",
+    "location": "pantry"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"Several jars of preserved goods and a bottle of wine are visible on a shelf.\",\n  \"kind\": \"storage\",\n  \"location\": \"pantry\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 13.953,
+      "usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 484,
+        "total_tokens": 532,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"pantry\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"wine bottle\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 15.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 430,\n              \"y0\": 100,\n              \"x1\": 560,\n              \"y1\": 710\n            }\n          },\n          {\n            \"name\": \"jar\",\n            \"quantity\": 1,\n            \"unit\": \"jar\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 5.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 240,\n              \"y0\": 450,\n              \"x1\": 430,\n              \"y1\": 660\n            }\n          },\n          {\n            \"name\": \"jar\",\n            \"quantity\": 1,\n            \"unit\": \"jar\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 5.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 560,\n              \"y0\": 440,\n              \"x1\": 750,\n              \"y1\": 660\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"jar\",\n            \"quantity\": 1,\n            \"unit\": \"jar\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 5.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 150,\n              \"y0\": 660,\n              \"x1\": 350,\n              \"y1\": 850\n            }\n          },\n          {\n            \"name\": \"bag\",\n            \"quantity\": 1,\n            \"unit\": \"bag\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 3.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 240,\n              \"y0\": 710,\n              \"x1\": 430,\n              \"y1\": 850\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 58.485,
+      "usage": {
+        "completion_tokens": 711,
+        "prompt_tokens": 591,
+        "total_tokens": 1302,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T11:30:27.854592Z"
+}

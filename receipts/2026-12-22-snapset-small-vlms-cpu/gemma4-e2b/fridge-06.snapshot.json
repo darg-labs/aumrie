@@ -1,0 +1,196 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "papaya",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 5.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 145,
+                "y0": 110,
+                "x1": 470,
+                "y1": 330
+              },
+              "confidence": null
+            },
+            {
+              "name": "lime",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 5.0,
+              "cost": {
+                "amount": 0.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 460,
+                "y0": 230,
+                "x1": 650,
+                "y1": 330
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "cucumber",
+              "quantity": 2.0,
+              "unit": null,
+              "shelf_life_days": 7.0,
+              "cost": {
+                "amount": 1.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 110,
+                "y0": 360,
+                "x1": 480,
+                "y1": 460
+              },
+              "confidence": null
+            },
+            {
+              "name": "lime",
+              "quantity": 3.0,
+              "unit": null,
+              "shelf_life_days": 5.0,
+              "cost": {
+                "amount": 0.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 450,
+                "y0": 350,
+                "x1": 650,
+                "y1": 460
+              },
+              "confidence": null
+            },
+            {
+              "name": "bottle",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 130,
+                "y0": 470,
+                "x1": 650,
+                "y1": 570
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "bottom shelf",
+          "items": [
+            {
+              "name": "herbs",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 3.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 110,
+                "y0": 580,
+                "x1": 650,
+                "y1": 780
+              },
+              "confidence": null
+            },
+            {
+              "name": "tomatoes",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 14.0,
+              "cost": {
+                "amount": 4.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 110,
+                "y0": 780,
+                "x1": 650,
+                "y1": 980
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"papaya\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 5,\n            \"cost\": {\"amount\": 1.50, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 145,\n              \"y0\": 110,\n              \"x1\": 470,\n              \"y1\": 330\n            }\n          },\n          {\n            \"name\": \"lime\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 5,\n            \"cost\": {\"amount\": 0.50, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 460,\n              \"y0\": 230,\n              \"x1\": 650,\n              \"y1\": 330\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"cucumber\",\n            \"quantity\": 2,\n            \"shelf_life_days\": 7,\n            \"cost\": {\"amount\": 1.00, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 110,\n              \"y0\": 360,\n              \"x1\": 480,\n              \"y1\": 460\n            }\n          },\n          {\n            \"name\": \"lime\",\n            \"quantity\": 3,\n            \"shelf_life_days\": 5,\n            \"cost\": {\"amount\": 0.50, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 450,\n              \"y0\": 350,\n              \"x1\": 650,\n              \"y1\": 460\n            }\n          },\n          {\n            \"name\": \"bottle\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 2.50, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 130,\n              \"y0\": 470,\n              \"x1\": 650,\n              \"y1\": 570\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"herbs\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 3.00, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 110,\n              \"y0\": 580,\n              \"x1\": 650,\n              \"y1\": 780\n            }\n          },\n          {\n            \"name\": \"tomatoes\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 14,\n            \"cost\": {\"amount\": 4.00, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 110,\n              \"y0\": 780,\n              \"x1\": 650,\n              \"y1\": 980\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "gemma4-e2b",
+  "structured": "json_schema",
+  "elapsed_s": 88.999,
+  "usage": {
+    "completion_tokens": 902,
+    "prompt_tokens": 1075,
+    "total_tokens": 1977
+  },
+  "mode": "auto",
+  "image": "fridge-06.jpg",
+  "scene": {
+    "seen": "The photo shows various fruits stored on shelves inside a refrigerator.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"The photo shows various fruits stored on shelves inside a refrigerator.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 15.431,
+      "usage": {
+        "completion_tokens": 44,
+        "prompt_tokens": 484,
+        "total_tokens": 528,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"papaya\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 5,\n            \"cost\": {\"amount\": 1.50, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 145,\n              \"y0\": 110,\n              \"x1\": 470,\n              \"y1\": 330\n            }\n          },\n          {\n            \"name\": \"lime\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 5,\n            \"cost\": {\"amount\": 0.50, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 460,\n              \"y0\": 230,\n              \"x1\": 650,\n              \"y1\": 330\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"cucumber\",\n            \"quantity\": 2,\n            \"shelf_life_days\": 7,\n            \"cost\": {\"amount\": 1.00, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 110,\n              \"y0\": 360,\n              \"x1\": 480,\n              \"y1\": 460\n            }\n          },\n          {\n            \"name\": \"lime\",\n            \"quantity\": 3,\n            \"shelf_life_days\": 5,\n            \"cost\": {\"amount\": 0.50, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 450,\n              \"y0\": 350,\n              \"x1\": 650,\n              \"y1\": 460\n            }\n          },\n          {\n            \"name\": \"bottle\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 2.50, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 130,\n              \"y0\": 470,\n              \"x1\": 650,\n              \"y1\": 570\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"herbs\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 3.00, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 110,\n              \"y0\": 580,\n              \"x1\": 650,\n              \"y1\": 780\n            }\n          },\n          {\n            \"name\": \"tomatoes\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 14,\n            \"cost\": {\"amount\": 4.00, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 110,\n              \"y0\": 780,\n              \"x1\": 650,\n              \"y1\": 980\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 73.568,
+      "usage": {
+        "completion_tokens": 858,
+        "prompt_tokens": 591,
+        "total_tokens": 1449,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T11:51:29.019522Z"
+}

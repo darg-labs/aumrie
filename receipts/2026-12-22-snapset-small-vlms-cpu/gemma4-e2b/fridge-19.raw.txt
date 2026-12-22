@@ -1,0 +1,53 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "water",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 365,
+            "cost": null,
+            "bbox": {"x0": 190, "y0": 270, "x1": 330, "y1": 840}
+          },
+          {
+            "name": "beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 30,
+            "cost": {
+              "amount": 2.50,
+              "currency": "GBP"
+            },
+            "bbox": {"x0": 340, "y0": 270, "x1": 470, "y1": 840}
+          },
+          {
+            "name": "beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 30,
+            "cost": {
+              "amount": 2.50,
+              "currency": "GBP"
+            },
+            "bbox": {"x0": 480, "y0": 270, "x1": 610, "y1": 840}
+          },
+          {
+            "name": "beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 30,
+            "cost": {
+              "amount": 2.50,
+              "currency": "GBP"
+            },
+            "bbox": {"x0": 620, "y0": 270, "x1": 750, "y1": 840}
+          }
+        ]
+      }
+    ]
+  }
+}

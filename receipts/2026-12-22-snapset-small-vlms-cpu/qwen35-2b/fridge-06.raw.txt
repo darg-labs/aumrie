@@ -1,0 +1,109 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "watermelon",
+            "quantity": 1,
+            "unit": "whole",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "avocado",
+            "quantity": 1,
+            "unit": "whole",
+            "shelf_life_days": 14,
+            "cost": {"amount": 0.5, "currency": "GBP"}
+          },
+          {
+            "name": "avocado",
+            "quantity": 1,
+            "unit": "whole",
+            "shelf_life_days": 14,
+            "cost": {"amount": 0.5, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "cucumber",
+            "quantity": 2,
+            "unit": "whole",
+            "shelf_life_days": 14,
+            "cost": {"amount": 0.75, "currency": "GBP"}
+          },
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "unit": "whole",
+            "shelf_life_days": 14,
+            "cost": {"amount": 0.5, "currency": "GBP"}
+          },
+          {
+            "name": "avocado",
+            "quantity": 1,
+            "unit": "whole",
+            "shelf_life_days": 14,
+            "cost": {"amount": 0.5, "currency": "GBP"}
+          },
+          {
+            "name": "lime",
+            "quantity": 1,
+            "unit": "whole",
+            "shelf_life_days": 14,
+            "cost": {"amount": 0.5, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "water bottle",
+            "quantity": 1,
+            "unit": "whole",
+            "shelf_life_days": 7,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "water bottle",
+            "quantity": 1,
+            "unit": "whole",
+            "shelf_life_days": 7,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "vegetable",
+            "quantity": 1,
+            "unit": "whole",
+            "shelf_life_days": 14,
+            "cost": {"amount": 0.5, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "bottom drawer",
+        "items": [
+          {
+            "name": "tomato",
+            "quantity": 1,
+            "unit": "whole",
+            "shelf_life_days": 14,
+            "cost": {"amount": 0.5, "currency": "GBP"}
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "inventory": {
+    "location": "pantry",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "rice",
+            "quantity": 1,
+            "unit": "kg",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.99, "currency": "GBP"},
+            "bbox": {"x0": 257, "y0": 137, "x1": 355, "y1": 341}
+          },
+          {
+            "name": "rice",
+            "quantity": 1,
+            "unit": "kg",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.99, "currency": "GBP"},
+            "bbox": {"x0": 110, "y0": 137, "x1": 267, "y1": 341}
+          },
+          {
+            "name": "rice",
+            "quantity": 1,
+            "unit": "kg",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.99, "currency": "GBP"},
+            "bbox": {"x0": 110, "y0": 300, "x1": 267, "y1": 341}
+          },
+          {
+            "name": "rice",
+            "quantity": 1,
+            "unit": "kg",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.99, "currency": "GBP"},
+            "bbox": {"x0": 257, "y0": 300, "x1": 355, "y1": 341}
+          },
+          {
+            "name": "rice",
+            "quantity": 1,
+            "unit": "kg",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.99, "currency": "GBP"},
+            "bbox": {"x0": 355, "y0": 300, "x1": 453, "y1": 341}
+          },
+          {
+            "name": "rice",
+            "quantity": 1,
+            "unit": "kg",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.99, "currency": "GBP"},
+            "bbox": {"x0": 453, "y0": 300, "x1": 551, "y1": 341}
+          },
+          {
+            "name": "rice",
+            "quantity": 1,
+            "unit": "kg",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.99, "currency": "GBP"},
+            "bbox": {"x0": 551, "y0": 300, "x1": 649, "y1": 341}
+          },
+          {
+            "name": "rice",
+            "quantity": 1,
+            "unit": "kg",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.99, "currency": "GBP"},
+            "bbox": {"x0": 649, "y0": 300, "x1": 747, "y1": 341}
+          },
+          {
+            "name": "rice",
+            "quantity": 1,
+            "unit": "kg",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.99, "currency": "GBP"},
+            "bbox": {"x0": 747, "y0": 300, "x1": 845, "y1": 341}
+          },
+          {
+            "name": "rice",
+            "quantity": 1,
+            "unit": "kg",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.99, "currency": "GBP"},
+            "bbox": {"x0": 845, "y0": 300, "x1": 943, "y1": 341}
+          },
+          {
+            "name": "rice",
+            "quantity": 1,
+            "unit": "kg",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.99, "currency": "GBP"},
+            "bbox": {"x0": 943, "y0": 300, "x1": 104, "y1": 341}
+          },
+          {
+            "name": "rice",
+            "quantity": 1,
+            "unit": "kg",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.99, "currency": "GBP"},
+            "bbox": {"x0": 104, "y0": 300, "x1": 267, "y1": 341}
+          },
+          {
+            "name": "rice",
+            "quantity": 1,
+            "unit": "kg",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.99, "currency": "GBP"},
+            "bbox": {"x0": 267, "y0": 300, "x1": 355, "y1": 341}
+          },
+          {
+            "name": "rice",
+            "quantity": 1,
+            "unit": "kg",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.99, "currency": "GBP"},
+            "bbox": {"x0": 355, "y0": 300, "x1": 453, "y1": 341}
+          },
+          {
+            "name": "rice",
+            "quantity": 1,
+            "unit": "kg",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.99, "currency": "GBP"},
+            "bbox": {"x0": 453, "y0": 300, "x1": 551, "y1": 341}
+          },
+          {
+            "name": "rice",
+            "quantity": 1,
+            "unit": "kg",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.99, "currency": "GBP"},
+            "bbox": {"x0": 551, "y0": 300, "x1": 649, "y1": 341}
+          },
+          {
+            "name": "rice",
+            "quantity": 1,
+            "unit": "kg",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.99, "currency": "GBP"},
+            "bbox": {"x0": 649, "y0": 300, "x1": 747, "y1": 341}
+          },
+          {
+            "name": "rice",
+            "quantity": 1,
+            "unit": "kg",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.99, "currency": "GBP"},
+            "bbox": {"x0": 747, "y0": 300, "x1": 845, "y1": 341}
+          },
+          {
+            "name": "rice",
+            "quantity": 1,
+            "unit": "kg",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.99, "currency": "GBP"},
+            "bbox": {"x0": 845, "y0": 300, "x1": 943, "y1": 341}
+          },
+          {
+            "name": "rice",
+            "quantity": 1,
+            "unit": "kg",
+            "shelf

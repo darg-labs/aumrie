@@ -1,0 +1,541 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "Superfood",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Green",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Red",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Egg",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"Superfood\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Green\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Red\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"",
+  "repairs": [
+    "closed truncated JSON",
+    "inferred kind=storage"
+  ],
+  "model": "qwen35-08b",
+  "structured": "json_schema",
+  "elapsed_s": 72.718,
+  "usage": {
+    "completion_tokens": 2089,
+    "prompt_tokens": 1325,
+    "total_tokens": 3414
+  },
+  "mode": "auto",
+  "image": "fridge-21.jpg",
+  "scene": {
+    "seen": "A refrigerator with its doors open, revealing various food items stored inside.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"A refrigerator with its doors open, revealing various food items stored inside.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 7.626,
+      "usage": {
+        "completion_tokens": 41,
+        "prompt_tokens": 614,
+        "total_tokens": 655,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"Superfood\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Green\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Red\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Egg\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"",
+      "structured": "json_schema",
+      "elapsed_s": 65.092,
+      "usage": {
+        "completion_tokens": 2048,
+        "prompt_tokens": 711,
+        "total_tokens": 2759,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T11:14:33.060377Z"
+}

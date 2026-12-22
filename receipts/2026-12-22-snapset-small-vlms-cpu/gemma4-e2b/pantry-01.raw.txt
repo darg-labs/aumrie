@@ -1,0 +1,134 @@
+{
+  "inventory": {
+    "location": "pantry",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "coconut flour",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 180,
+            "cost": {
+              "amount": 2.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 10,
+              "y0": 250,
+              "x1": 220,
+              "y1": 540
+            }
+          },
+          {
+            "name": "chia seeds",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 3.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 230,
+              "y0": 250,
+              "x1": 360,
+              "y1": 540
+            }
+          },
+          {
+            "name": "seeds (dark)",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 3.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 370,
+              "y0": 250,
+              "x1": 500,
+              "y1": 540
+            }
+          },
+          {
+            "name": "glass jar (large)",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 4.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 510,
+              "y0": 250,
+              "x1": 650,
+              "y1": 540
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "glass jar (large)",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 4.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 660,
+              "y0": 100,
+              "x1": 800,
+              "y1": 330
+            }
+          },
+          {
+            "name": "glass jar (large)",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 4.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 810,
+              "y0": 100,
+              "x1": 950,
+              "y1": 330
+            }
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "large grain/seed",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 5.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 950,
+              "y0": 100,
+              "x1": 1000,
+              "y1": 330
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

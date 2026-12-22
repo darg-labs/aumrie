@@ -1,0 +1,247 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "dried beans",
+              "quantity": 1.0,
+              "unit": "bag",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 100,
+                "y0": 100,
+                "x1": 310,
+                "y1": 230
+              },
+              "confidence": null
+            },
+            {
+              "name": "flour",
+              "quantity": 1.0,
+              "unit": "bag",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 3.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 320,
+                "y0": 100,
+                "x1": 450,
+                "y1": 230
+              },
+              "confidence": null
+            },
+            {
+              "name": "stock cubes",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 460,
+                "y0": 100,
+                "x1": 580,
+                "y1": 230
+              },
+              "confidence": null
+            },
+            {
+              "name": "various dry goods",
+              "quantity": 1.0,
+              "unit": "mixed",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 5.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 590,
+                "y0": 100,
+                "x1": 900,
+                "y1": 230
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "canned goods (tomato)",
+              "quantity": 2.0,
+              "unit": "can",
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 1.2,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 100,
+                "y0": 240,
+                "x1": 330,
+                "y1": 370
+              },
+              "confidence": null
+            },
+            {
+              "name": "canned goods (pulses)",
+              "quantity": 2.0,
+              "unit": "can",
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 1.2,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 340,
+                "y0": 240,
+                "x1": 570,
+                "y1": 370
+              },
+              "confidence": null
+            },
+            {
+              "name": "canned goods (beans)",
+              "quantity": 1.0,
+              "unit": "can",
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 1.2,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 580,
+                "y0": 240,
+                "x1": 710,
+                "y1": 370
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "bottom shelf",
+          "items": [
+            {
+              "name": "dried goods (lentils/grains)",
+              "quantity": 1.0,
+              "unit": "can",
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 100,
+                "y0": 380,
+                "x1": 330,
+                "y1": 510
+              },
+              "confidence": null
+            },
+            {
+              "name": "canned goods (vegetables)",
+              "quantity": 1.0,
+              "unit": "can",
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 1.2,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 340,
+                "y0": 380,
+                "x1": 570,
+                "y1": 510
+              },
+              "confidence": null
+            },
+            {
+              "name": "cereal/snacks",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 90.0,
+              "cost": {
+                "amount": 2.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 580,
+                "y0": 380,
+                "x1": 710,
+                "y1": 510
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"dried beans\",\n            \"quantity\": 1,\n            \"unit\": \"bag\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 100,\n              \"y0\": 100,\n              \"x1\": 310,\n              \"y1\": 230\n            }\n          },\n          {\n            \"name\": \"flour\",\n            \"quantity\": 1,\n            \"unit\": \"bag\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 3.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 320,\n              \"y0\": 100,\n              \"x1\": 450,\n              \"y1\": 230\n            }\n          },\n          {\n            \"name\": \"stock cubes\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 460,\n              \"y0\": 100,\n              \"x1\": 580,\n              \"y1\": 230\n            }\n          },\n          {\n            \"name\": \"various dry goods\",\n            \"quantity\": 1,\n            \"unit\": \"mixed\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\n              \"amount\": 5.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 590,\n              \"y0\": 100,\n              \"x1\": 900,\n              \"y1\": 230\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"canned goods (tomato)\",\n            \"quantity\": 2,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 1.20,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 100,\n              \"y0\": 240,\n              \"x1\": 330,\n              \"y1\": 370\n            }\n          },\n          {\n            \"name\": \"canned goods (pulses)\",\n            \"quantity\": 2,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 1.20,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 340,\n              \"y0\": 240,\n              \"x1\": 570,\n              \"y1\": 370\n            }\n          },\n          {\n            \"name\": \"canned goods (beans)\",\n            \"quantity\": 1,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 1.20,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 580,\n              \"y0\": 240,\n              \"x1\": 710,\n              \"y1\": 370\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"dried goods (lentils/grains)\",\n            \"quantity\": 1,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 100,\n              \"y0\": 380,\n              \"x1\": 330,\n              \"y1\": 510\n            }\n          },\n          {\n            \"name\": \"canned goods (vegetables)\",\n            \"quantity\": 1,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 1.20,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 340,\n              \"y0\": 380,\n              \"x1\": 570,\n              \"y1\": 510\n            }\n          },\n          {\n            \"name\": \"cereal/snacks\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 90,\n            \"cost\": {\n              \"amount\": 2.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 580,\n              \"y0\": 380,\n              \"x1\": 710,\n              \"y1\": 510\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "gemma4-e2b",
+  "structured": "json_schema",
+  "elapsed_s": 116.831,
+  "usage": {
+    "completion_tokens": 1430,
+    "prompt_tokens": 1075,
+    "total_tokens": 2505
+  },
+  "mode": "auto",
+  "image": "cupboard-05.jpg",
+  "scene": {
+    "seen": "Shelves in a refrigerator are stocked with various canned goods, dry goods, and jars.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"Shelves in a refrigerator are stocked with various canned goods, dry goods, and jars.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 14.869,
+      "usage": {
+        "completion_tokens": 50,
+        "prompt_tokens": 484,
+        "total_tokens": 534,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"dried beans\",\n            \"quantity\": 1,\n            \"unit\": \"bag\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 100,\n              \"y0\": 100,\n              \"x1\": 310,\n              \"y1\": 230\n            }\n          },\n          {\n            \"name\": \"flour\",\n            \"quantity\": 1,\n            \"unit\": \"bag\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 3.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 320,\n              \"y0\": 100,\n              \"x1\": 450,\n              \"y1\": 230\n            }\n          },\n          {\n            \"name\": \"stock cubes\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 460,\n              \"y0\": 100,\n              \"x1\": 580,\n              \"y1\": 230\n            }\n          },\n          {\n            \"name\": \"various dry goods\",\n            \"quantity\": 1,\n            \"unit\": \"mixed\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\n              \"amount\": 5.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 590,\n              \"y0\": 100,\n              \"x1\": 900,\n              \"y1\": 230\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"canned goods (tomato)\",\n            \"quantity\": 2,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 1.20,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 100,\n              \"y0\": 240,\n              \"x1\": 330,\n              \"y1\": 370\n            }\n          },\n          {\n            \"name\": \"canned goods (pulses)\",\n            \"quantity\": 2,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 1.20,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 340,\n              \"y0\": 240,\n              \"x1\": 570,\n              \"y1\": 370\n            }\n          },\n          {\n            \"name\": \"canned goods (beans)\",\n            \"quantity\": 1,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 1.20,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 580,\n              \"y0\": 240,\n              \"x1\": 710,\n              \"y1\": 370\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"dried goods (lentils/grains)\",\n            \"quantity\": 1,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 100,\n              \"y0\": 380,\n              \"x1\": 330,\n              \"y1\": 510\n            }\n          },\n          {\n            \"name\": \"canned goods (vegetables)\",\n            \"quantity\": 1,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 1.20,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 340,\n              \"y0\": 380,\n              \"x1\": 570,\n              \"y1\": 510\n            }\n          },\n          {\n            \"name\": \"cereal/snacks\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 90,\n            \"cost\": {\n              \"amount\": 2.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 580,\n              \"y0\": 380,\n              \"x1\": 710,\n              \"y1\": 510\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 101.962,
+      "usage": {
+        "completion_tokens": 1380,
+        "prompt_tokens": 591,
+        "total_tokens": 1971,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T11:34:00.157504Z"
+}

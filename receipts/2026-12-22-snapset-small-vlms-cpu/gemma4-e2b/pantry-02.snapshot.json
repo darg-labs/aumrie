@@ -1,0 +1,218 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "spice jar",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 500,
+                "y0": 100,
+                "x1": 650,
+                "y1": 170
+              },
+              "confidence": null
+            },
+            {
+              "name": "spice jar",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 660,
+                "y0": 100,
+                "x1": 750,
+                "y1": 170
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "canned goods",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 3.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 300,
+                "y0": 200,
+                "x1": 400,
+                "y1": 280
+              },
+              "confidence": null
+            },
+            {
+              "name": "canned goods",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 3.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 400,
+                "y0": 200,
+                "x1": 500,
+                "y1": 280
+              },
+              "confidence": null
+            },
+            {
+              "name": "canned goods",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 3.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 500,
+                "y0": 200,
+                "x1": 600,
+                "y1": 280
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "bottom shelf",
+          "items": [
+            {
+              "name": "jars",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 4.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 300,
+                "y0": 380,
+                "x1": 400,
+                "y1": 460
+              },
+              "confidence": null
+            },
+            {
+              "name": "jars",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 4.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 400,
+                "y0": 380,
+                "x1": 500,
+                "y1": 460
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "door",
+          "items": [
+            {
+              "name": "plastic containers",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 100,
+                "y0": 460,
+                "x1": 300,
+                "y1": 550
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"spice jar\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 500,\n              \"y0\": 100,\n              \"x1\": 650,\n              \"y1\": 170\n            }\n          },\n          {\n            \"name\": \"spice jar\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 660,\n              \"y0\": 100,\n              \"x1\": 750,\n              \"y1\": 170\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"canned goods\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 3.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 300,\n              \"y0\": 200,\n              \"x1\": 400,\n              \"y1\": 280\n            }\n          },\n          {\n            \"name\": \"canned goods\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 3.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 400,\n              \"y0\": 200,\n              \"x1\": 500,\n              \"y1\": 280\n            }\n          },\n          {\n            \"name\": \"canned goods\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 3.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 500,\n              \"y0\": 200,\n              \"x1\": 600,\n              \"y1\": 280\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"jars\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 4.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 300,\n              \"y0\": 380,\n              \"x1\": 400,\n              \"y1\": 460\n            }\n          },\n          {\n            \"name\": \"jars\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 4.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 400,\n              \"y0\": 380,\n              \"x1\": 500,\n              \"y1\": 460\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"door\",\n        \"items\": [\n          {\n            \"name\": \"plastic containers\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 100,\n              \"y0\": 460,\n              \"x1\": 300,\n              \"y1\": 550\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "gemma4-e2b",
+  "structured": "json_schema",
+  "elapsed_s": 102.163,
+  "usage": {
+    "completion_tokens": 1119,
+    "prompt_tokens": 1075,
+    "total_tokens": 2194
+  },
+  "mode": "auto",
+  "image": "pantry-02.jpg",
+  "scene": {
+    "seen": "Shelves in a refrigerator are filled with various canned goods, jars, and bottles.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"Shelves in a refrigerator are filled with various canned goods, jars, and bottles.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 15.276,
+      "usage": {
+        "completion_tokens": 49,
+        "prompt_tokens": 484,
+        "total_tokens": 533,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"spice jar\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 500,\n              \"y0\": 100,\n              \"x1\": 650,\n              \"y1\": 170\n            }\n          },\n          {\n            \"name\": \"spice jar\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 660,\n              \"y0\": 100,\n              \"x1\": 750,\n              \"y1\": 170\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"canned goods\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 3.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 300,\n              \"y0\": 200,\n              \"x1\": 400,\n              \"y1\": 280\n            }\n          },\n          {\n            \"name\": \"canned goods\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 3.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 400,\n              \"y0\": 200,\n              \"x1\": 500,\n              \"y1\": 280\n            }\n          },\n          {\n            \"name\": \"canned goods\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 3.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 500,\n              \"y0\": 200,\n              \"x1\": 600,\n              \"y1\": 280\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"jars\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 4.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 300,\n              \"y0\": 380,\n              \"x1\": 400,\n              \"y1\": 460\n            }\n          },\n          {\n            \"name\": \"jars\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 4.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 400,\n              \"y0\": 380,\n              \"x1\": 500,\n              \"y1\": 460\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"door\",\n        \"items\": [\n          {\n            \"name\": \"plastic containers\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 100,\n              \"y0\": 460,\n              \"x1\": 300,\n              \"y1\": 550\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 86.887,
+      "usage": {
+        "completion_tokens": 1070,
+        "prompt_tokens": 591,
+        "total_tokens": 1661,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T12:24:16.362126Z"
+}

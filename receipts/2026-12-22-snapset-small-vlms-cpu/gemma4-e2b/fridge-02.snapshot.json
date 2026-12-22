@@ -1,0 +1,101 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "fish",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 2.0,
+              "cost": {
+                "amount": 5.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 285,
+                "y0": 150,
+                "x1": 680,
+                "y1": 810
+              },
+              "confidence": null
+            },
+            {
+              "name": "frozen food bag",
+              "quantity": 1.0,
+              "unit": "bag",
+              "shelf_life_days": 90.0,
+              "cost": {
+                "amount": 3.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 510,
+                "y0": 100,
+                "x1": 750,
+                "y1": 350
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"fish\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 2,\n            \"cost\": {\n              \"amount\": 5.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 285,\n              \"y0\": 150,\n              \"x1\": 680,\n              \"y1\": 810\n            }\n          },\n          {\n            \"name\": \"frozen food bag\",\n            \"quantity\": 1,\n            \"unit\": \"bag\",\n            \"shelf_life_days\": 90,\n            \"cost\": {\n              \"amount\": 3.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 510,\n              \"y0\": 100,\n              \"x1\": 750,\n              \"y1\": 350\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "gemma4-e2b",
+  "structured": "json_schema",
+  "elapsed_s": 65.474,
+  "usage": {
+    "completion_tokens": 353,
+    "prompt_tokens": 1063,
+    "total_tokens": 1416
+  },
+  "mode": "auto",
+  "image": "fridge-02.jpg",
+  "scene": {
+    "seen": "A whole fish is resting on a plate in a refrigerator.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"A whole fish is resting on a plate in a refrigerator.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 19.401,
+      "usage": {
+        "completion_tokens": 44,
+        "prompt_tokens": 478,
+        "total_tokens": 522,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"fish\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 2,\n            \"cost\": {\n              \"amount\": 5.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 285,\n              \"y0\": 150,\n              \"x1\": 680,\n              \"y1\": 810\n            }\n          },\n          {\n            \"name\": \"frozen food bag\",\n            \"quantity\": 1,\n            \"unit\": \"bag\",\n            \"shelf_life_days\": 90,\n            \"cost\": {\n              \"amount\": 3.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 510,\n              \"y0\": 100,\n              \"x1\": 750,\n              \"y1\": 350\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 46.073,
+      "usage": {
+        "completion_tokens": 309,
+        "prompt_tokens": 585,
+        "total_tokens": 894,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T11:44:16.015403Z"
+}

@@ -1,0 +1,49 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "maple syrup",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 30,
+            "cost": {"amount": 10.0, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "lemons",
+            "quantity": 10,
+            "unit": "each",
+            "shelf_life_days": 14,
+            "cost": {
+              "amount": 10.0,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "limes",
+            "quantity": 6,
+            "unit": "each",
+            "shelf_life_days": 14,
+            "cost": {
+              "amount": 10.0,
+              "currency": "GBP"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

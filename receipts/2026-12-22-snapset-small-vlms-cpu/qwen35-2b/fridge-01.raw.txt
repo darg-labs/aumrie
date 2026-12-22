@@ -1,0 +1,327 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "pepsi",
+            "quantity": 3,
+            "unit": "box",
+            "shelf_life_days": 0,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "carton",
+            "shelf_life_days": 0,
+            "cost": {
+              "amount": 1.0,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "carton",
+            "shelf_life_days": 0,
+            "cost": {
+              "amount": 1.0,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "carton",
+            "shelf_life_days": 0,
+            "cost": {
+              "amount": 1.0,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "carton",
+            "shelf_life_days": 0,
+            "cost": {
+              "amount": 1.0,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "carton",
+            "shelf_life_days": 0,
+            "cost": {
+              "amount": 1.0,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "carton",
+            "shelf_life_days": 0,
+            "cost": {
+              "amount": 1.0,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "carton",
+            "shelf_life_days": 0,
+            "cost": {
+              "amount": 1.0,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "carton",
+            "shelf_life_days": 0,
+            "cost": {
+              "amount": 1.0,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "carton",
+            "shelf_life_days": 0,
+            "cost": {
+              "amount": 1.0,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "carton",
+            "shelf_life_days": 0,
+            "cost": {
+              "amount": 1.0,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "carton",
+            "shelf_life_days": 0,
+            "cost": {
+              "amount": 1.0,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "carton",
+            "shelf_life_days": 0,
+            "cost": {
+              "amount": 1.0,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "carton",
+            "shelf_life_days": 0,
+            "cost": {
+              "amount": 1.0,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "carton",
+            "shelf_life_days": 0,
+            "cost": {
+              "amount": 1.0,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "carton",
+            "shelf_life_days": 0,
+            "cost": {
+              "amount": 1.0,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "carton",
+            "shelf_life_days": 0,
+            "cost": {
+              "amount": 1.0,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "carton",
+            "shelf_life_days": 0,
+            "cost": {
+              "amount": 1.0,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "carton",
+            "shelf_life_days": 0,
+            "cost": {
+              "amount": 1.0,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "carton",
+            "shelf_life_days": 0,
+            "cost": {
+              "amount": 1.0,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "carton",
+            "shelf_life_days": 0,
+            "cost": {
+              "amount": 1.0,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "carton",
+            "shelf_life_days": 0,
+            "cost": {
+              "amount": 1.0,
+              "currency": "

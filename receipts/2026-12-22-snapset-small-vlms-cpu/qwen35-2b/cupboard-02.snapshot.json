@@ -1,0 +1,409 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "pantry",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "hamilton beach",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 0.0,
+              "cost": {
+                "amount": 0.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 198,
+                "y0": 248,
+                "x1": 658,
+                "y1": 466
+              },
+              "confidence": null
+            },
+            {
+              "name": "hot sauce",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 0.0,
+              "cost": {
+                "amount": 0.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 658,
+                "y0": 127,
+                "x1": 744,
+                "y1": 473
+              },
+              "confidence": null
+            },
+            {
+              "name": "sugar",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 0.0,
+              "cost": {
+                "amount": 0.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 744,
+                "y0": 188,
+                "x1": 812,
+                "y1": 478
+              },
+              "confidence": null
+            },
+            {
+              "name": "water",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 0.0,
+              "cost": {
+                "amount": 0.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 812,
+                "y0": 188,
+                "x1": 866,
+                "y1": 478
+              },
+              "confidence": null
+            },
+            {
+              "name": "soy sauce",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 0.0,
+              "cost": {
+                "amount": 0.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 866,
+                "y0": 179,
+                "x1": 941,
+                "y1": 487
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "bottom shelf",
+          "items": [
+            {
+              "name": "soy sauce",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 0.0,
+              "cost": {
+                "amount": 0.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 188,
+                "y0": 567,
+                "x1": 267,
+                "y1": 912
+              },
+              "confidence": null
+            },
+            {
+              "name": "chili flakes",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 0.0,
+              "cost": {
+                "amount": 0.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 267,
+                "y0": 584,
+                "x1": 351,
+                "y1": 925
+              },
+              "confidence": null
+            },
+            {
+              "name": "soy sauce",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 0.0,
+              "cost": {
+                "amount": 0.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 351,
+                "y0": 631,
+                "x1": 400,
+                "y1": 905
+              },
+              "confidence": null
+            },
+            {
+              "name": "soy sauce",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 0.0,
+              "cost": {
+                "amount": 0.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 400,
+                "y0": 631,
+                "x1": 450,
+                "y1": 905
+              },
+              "confidence": null
+            },
+            {
+              "name": "soy sauce",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 0.0,
+              "cost": {
+                "amount": 0.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 450,
+                "y0": 631,
+                "x1": 500,
+                "y1": 905
+              },
+              "confidence": null
+            },
+            {
+              "name": "soy sauce",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 0.0,
+              "cost": {
+                "amount": 0.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 500,
+                "y0": 631,
+                "x1": 550,
+                "y1": 905
+              },
+              "confidence": null
+            },
+            {
+              "name": "soy sauce",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 0.0,
+              "cost": {
+                "amount": 0.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 550,
+                "y0": 631,
+                "x1": 600,
+                "y1": 905
+              },
+              "confidence": null
+            },
+            {
+              "name": "soy sauce",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 0.0,
+              "cost": {
+                "amount": 0.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 600,
+                "y0": 631,
+                "x1": 650,
+                "y1": 905
+              },
+              "confidence": null
+            },
+            {
+              "name": "soy sauce",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 0.0,
+              "cost": {
+                "amount": 0.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 650,
+                "y0": 631,
+                "x1": 700,
+                "y1": 905
+              },
+              "confidence": null
+            },
+            {
+              "name": "soy sauce",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 0.0,
+              "cost": {
+                "amount": 0.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 700,
+                "y0": 631,
+                "x1": 750,
+                "y1": 905
+              },
+              "confidence": null
+            },
+            {
+              "name": "soy sauce",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 0.0,
+              "cost": {
+                "amount": 0.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 750,
+                "y0": 631,
+                "x1": 800,
+                "y1": 905
+              },
+              "confidence": null
+            },
+            {
+              "name": "soy sauce",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 0.0,
+              "cost": {
+                "amount": 0.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 800,
+                "y0": 631,
+                "x1": 850,
+                "y1": 905
+              },
+              "confidence": null
+            },
+            {
+              "name": "soy sauce",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 0.0,
+              "cost": {
+                "amount": 0.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 850,
+                "y0": 631,
+                "x1": 900,
+                "y1": 905
+              },
+              "confidence": null
+            },
+            {
+              "name": "soy sauce",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 0.0,
+              "cost": {
+                "amount": 0.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 900,
+                "y0": 631,
+                "x1": 950,
+                "y1": 905
+              },
+              "confidence": null
+            },
+            {
+              "name": "soy sauce",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 0.0,
+              "cost": {
+                "amount": 0.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"pantry\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"hamilton beach\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 198, \"y0\": 248, \"x1\": 658, \"y1\": 466}\n          },\n          {\n            \"name\": \"hot sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 658, \"y0\": 127, \"x1\": 744, \"y1\": 473}\n          },\n          {\n            \"name\": \"sugar\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 744, \"y0\": 188, \"x1\": 812, \"y1\": 478}\n          },\n          {\n            \"name\": \"water\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 812, \"y0\": 188, \"x1\": 866, \"y1\": 478}\n          },\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 866, \"y0\": 179, \"x1\": 941, \"y1\": 487}\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 188, \"y0\": 567, \"x1\": 267, \"y1\": 912}\n          },\n          {\n            \"name\": \"chili flakes\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 267, \"y0\": 584, \"x1\": 351, \"y1\": 925}\n          },\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 351, \"y0\": 631, \"x1\": 400, \"y1\": 905}\n          },\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 400, \"y0\": 631, \"x1\": 450, \"y1\": 905}\n          },\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 450, \"y0\": 631, \"x1\": 500, \"y1\": 905}\n          },\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 500, \"y0\": 631, \"x1\": 550, \"y1\": 905}\n          },\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 550, \"y0\": 631, \"x1\": 600, \"y1\": 905}\n          },\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 600, \"y0\": 631, \"x1\": 650, \"y1\": 905}\n          },\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 650, \"y0\": 631, \"x1\": 700, \"y1\": 905}\n          },\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 700, \"y0\": 631, \"x1\": 750, \"y1\": 905}\n          },\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 750, \"y0\": 631, \"x1\": 800, \"y1\": 905}\n          },\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 800, \"y0\": 631, \"x1\": 850, \"y1\": 905}\n          },\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 850, \"y0\": 631, \"x1\": 900, \"y1\": 905}\n          },\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 900, \"y0\": 631, \"x1\": 950, \"y1\": 905}\n          },\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 950,",
+  "repairs": [
+    "closed truncated JSON",
+    "inferred kind=storage",
+    "bottom shelf/soy sauce: dropped invalid bbox {'x0': 950}"
+  ],
+  "model": "qwen35-2b",
+  "structured": "json_schema",
+  "elapsed_s": 175.707,
+  "usage": {
+    "completion_tokens": 2091,
+    "prompt_tokens": 1887,
+    "total_tokens": 3978
+  },
+  "mode": "auto",
+  "image": "cupboard-02.jpg",
+  "scene": {
+    "seen": "A wooden cabinet shelf holding various packaged goods including bottles, jars, and containers.",
+    "kind": "storage",
+    "location": "pantry"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"A wooden cabinet shelf holding various packaged goods including bottles, jars, and containers.\",\n  \"kind\": \"storage\",\n  \"location\": \"pantry\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 34.217,
+      "usage": {
+        "completion_tokens": 43,
+        "prompt_tokens": 895,
+        "total_tokens": 938,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"pantry\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"hamilton beach\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 198, \"y0\": 248, \"x1\": 658, \"y1\": 466}\n          },\n          {\n            \"name\": \"hot sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 658, \"y0\": 127, \"x1\": 744, \"y1\": 473}\n          },\n          {\n            \"name\": \"sugar\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 744, \"y0\": 188, \"x1\": 812, \"y1\": 478}\n          },\n          {\n            \"name\": \"water\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 812, \"y0\": 188, \"x1\": 866, \"y1\": 478}\n          },\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 866, \"y0\": 179, \"x1\": 941, \"y1\": 487}\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 188, \"y0\": 567, \"x1\": 267, \"y1\": 912}\n          },\n          {\n            \"name\": \"chili flakes\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 267, \"y0\": 584, \"x1\": 351, \"y1\": 925}\n          },\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 351, \"y0\": 631, \"x1\": 400, \"y1\": 905}\n          },\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 400, \"y0\": 631, \"x1\": 450, \"y1\": 905}\n          },\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 450, \"y0\": 631, \"x1\": 500, \"y1\": 905}\n          },\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 500, \"y0\": 631, \"x1\": 550, \"y1\": 905}\n          },\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 550, \"y0\": 631, \"x1\": 600, \"y1\": 905}\n          },\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 600, \"y0\": 631, \"x1\": 650, \"y1\": 905}\n          },\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 650, \"y0\": 631, \"x1\": 700, \"y1\": 905}\n          },\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 700, \"y0\": 631, \"x1\": 750, \"y1\": 905}\n          },\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 750, \"y0\": 631, \"x1\": 800, \"y1\": 905}\n          },\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 800, \"y0\": 631, \"x1\": 850, \"y1\": 905}\n          },\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 850, \"y0\": 631, \"x1\": 900, \"y1\": 905}\n          },\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 900, \"y0\": 631, \"x1\": 950, \"y1\": 905}\n          },\n          {\n            \"name\": \"soy sauce\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 0,\n            \"cost\": {\"amount\": 0, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 950,",
+      "structured": "json_schema",
+      "elapsed_s": 141.49,
+      "usage": {
+        "completion_tokens": 2048,
+        "prompt_tokens": 992,
+        "total_tokens": 3040,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T12:35:15.594344Z"
+}

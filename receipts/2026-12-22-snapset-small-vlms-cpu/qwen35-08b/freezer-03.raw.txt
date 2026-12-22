@@ -1,0 +1,234 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency": "GBP"}
+          },
+          {
+            "name": "muffin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.0, "currency":

@@ -1,0 +1,29 @@
+{
+  "dish": {
+    "name": "Breaded cutlet with potatoes and green beans",
+    "shelf_life_days": 2,
+    "cooking_cost": {
+      "amount": 3.50,
+      "currency": "GBP"
+    },
+    "ingredients": [
+      {
+        "name": "chicken",
+        "amount": ">{100, 350, 650, 600}"
+      },
+      {
+        "name": "potatoes",
+        "amount": "2"
+      },
+      {
+        "name": "green beans",
+        "amount": "1"
+      },
+      {
+        "name": "bread crumbs",
+        "amount": "1"
+      }
+    ]
+  },
+  "kind": "dish"
+}

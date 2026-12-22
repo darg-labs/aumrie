@@ -1,0 +1,234 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "egg carton",
+            "quantity": 1,
+            "unit": "carton",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "carton",
+            "shelf_life_days": 21,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "margarine",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "mushroom",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 

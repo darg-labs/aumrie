@@ -1,0 +1,49 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "gallon",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "gallon",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "gallon",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

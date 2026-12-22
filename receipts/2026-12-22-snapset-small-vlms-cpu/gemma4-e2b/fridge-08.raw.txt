@@ -1,0 +1,65 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "eggplant",
+            "quantity": 1,
+            "shelf_life_days": 7,
+            "cost": {"amount": 1.50, "currency": "GBP"},
+            "bbox": {
+              "x0": 65,
+              "y0": 100,
+              "x1": 370,
+              "y1": 680
+            }
+          },
+          {
+            "name": "broccoli",
+            "quantity": 1,
+            "shelf_life_days": 4,
+            "cost": {"amount": 1.00, "currency": "GBP"},
+            "bbox": {
+              "x0": 370,
+              "y0": 0,
+              "x1": 700,
+              "y1": 450
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "cucumber",
+            "quantity": 1,
+            "shelf_life_days": 5,
+            "cost": {"amount": 1.20, "currency": "GBP"},
+            "bbox": {
+              "x0": 70,
+              "y0": 280,
+              "x1": 680,
+              "y1": 990
+            }
+          },
+          {
+            "name": "tomato",
+            "quantity": 5,
+            "shelf_life_days": 10,
+            "cost": {"amount": 0.80, "currency": "GBP"},
+            "bbox": {
+              "x0": 530,
+              "y0": 140,
+              "x1": 850,
+              "y1": 500
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

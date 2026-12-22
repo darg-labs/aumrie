@@ -1,0 +1,29 @@
+{
+  "dish": {
+    "name": "hawaiian steak bowl",
+    "shelf_life_days": 5,
+    "cooking_cost": {"amount": 12.5, "currency": "GBP"},
+    "ingredients": [
+      {
+        "name": "steak",
+        "amount": "{\"bbox\": [91, 297, 791, 736]},"
+      },
+      {
+        "name": "rice",
+        "amount": "{\"bbox\": [113, 658, 890, 951]},"
+      },
+      {
+        "name": "eggs",
+        "amount": "{\"bbox\": [130, 208, 862, 686]},"
+      },
+      {
+        "name": "chicken noodle",
+        "amount": "{\"bbox\": [163, 17, 580, 309]},"
+      },
+      {
+        "name": "macaroni salad",
+        "amount": "{\"bbox\": [529, 42, 818, 345]},"
+      }
+    ]
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "jar",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 210,
+                "y0": 250,
+                "x1": 310,
+                "y1": 340
+              },
+              "confidence": null
+            },
+            {
+              "name": "bottle",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 14.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 290,
+                "y0": 250,
+                "x1": 330,
+                "y1": 340
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "butter",
+              "quantity": 1.0,
+              "unit": "block",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 4.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 520,
+                "y0": 410,
+                "x1": 630,
+                "y1": 500
+              },
+              "confidence": null
+            },
+            {
+              "name": "kase",
+              "quantity": 1.0,
+              "unit": "block",
+              "shelf_life_days": 14.0,
+              "cost": {
+                "amount": 3.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 650,
+                "y0": 410,
+                "x1": 770,
+                "y1": 500
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "bottom shelf",
+          "items": [
+            {
+              "name": "bottle",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 14.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 520,
+                "y0": 650,
+                "x1": 630,
+                "y1": 740
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "door",
+          "items": [
+            {
+              "name": "bottle",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 14.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 210,
+                "y0": 340,
+                "x1": 310,
+                "y1": 430
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"jar\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 210,\n              \"y0\": 250,\n              \"x1\": 310,\n              \"y1\": 340\n            }\n          },\n          {\n            \"name\": \"bottle\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 290,\n              \"y0\": 250,\n              \"x1\": 330,\n              \"y1\": 340\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"butter\",\n            \"quantity\": 1,\n            \"unit\": \"block\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 4.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 520,\n              \"y0\": 410,\n              \"x1\": 630,\n              \"y1\": 500\n            }\n          },\n          {\n            \"name\": \"kase\",\n            \"quantity\": 1,\n            \"unit\": \"block\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 3.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 650,\n              \"y0\": 410,\n              \"x1\": 770,\n              \"y1\": 500\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"bottle\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 520,\n              \"y0\": 650,\n              \"x1\": 630,\n              \"y1\": 740\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"door\",\n        \"items\": [\n          {\n            \"name\": \"bottle\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 210,\n              \"y0\": 340,\n              \"x1\": 310,\n              \"y1\": 430\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "gemma4-e2b",
+  "structured": "json_schema",
+  "elapsed_s": 106.294,
+  "usage": {
+    "completion_tokens": 920,
+    "prompt_tokens": 1075,
+    "total_tokens": 1995
+  },
+  "mode": "auto",
+  "image": "fridge-13.jpg",
+  "scene": {
+    "seen": "The image shows the interior shelves of a refrigerator stocked with various condiments and jars.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"The image shows the interior shelves of a refrigerator stocked with various condiments and jars.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 17.055,
+      "usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 484,
+        "total_tokens": 532,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"jar\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 210,\n              \"y0\": 250,\n              \"x1\": 310,\n              \"y1\": 340\n            }\n          },\n          {\n            \"name\": \"bottle\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 290,\n              \"y0\": 250,\n              \"x1\": 330,\n              \"y1\": 340\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"butter\",\n            \"quantity\": 1,\n            \"unit\": \"block\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 4.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 520,\n              \"y0\": 410,\n              \"x1\": 630,\n              \"y1\": 500\n            }\n          },\n          {\n            \"name\": \"kase\",\n            \"quantity\": 1,\n            \"unit\": \"block\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 3.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 650,\n              \"y0\": 410,\n              \"x1\": 770,\n              \"y1\": 500\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"bottle\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 520,\n              \"y0\": 650,\n              \"x1\": 630,\n              \"y1\": 740\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"door\",\n        \"items\": [\n          {\n            \"name\": \"bottle\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 210,\n              \"y0\": 340,\n              \"x1\": 310,\n              \"y1\": 430\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 89.239,
+      "usage": {
+        "completion_tokens": 872,
+        "prompt_tokens": 591,
+        "total_tokens": 1463,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T12:03:54.275487Z"
+}

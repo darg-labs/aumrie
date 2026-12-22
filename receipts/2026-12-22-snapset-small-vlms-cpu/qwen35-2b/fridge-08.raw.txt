@@ -1,0 +1,49 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "broccoli",
+            "quantity": 1,
+            "unit": "piece",
+            "shelf_life_days": 10,
+            "cost": {"amount": 0.5, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "eggplant",
+            "quantity": 2,
+            "unit": "piece",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "zucchini",
+            "quantity": 2,
+            "unit": "piece",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.0,
+              "currency": "GBP"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

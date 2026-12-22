@@ -1,0 +1,166 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "bag",
+            "quantity": 1,
+            "unit": "1",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0.0, "currency": "GBP"},
+            "bbox": {"x0": 10, "y0": 10, "x1": 350, "y1": 200}
+          },
+          {
+            "name": "bag",
+            "quantity": 1,
+            "unit": "1",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0.0, "currency": "GBP"},
+            "bbox": {"x0": 350, "y0": 100, "x1": 520, "y1": 220}
+          },
+          {
+            "name": "bag",
+            "quantity": 1,
+            "unit": "1",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0.0, "currency": "GBP"},
+            "bbox": {"x0": 520, "y0": 100, "x1": 540, "y1": 220}
+          },
+          {
+            "name": "bag",
+            "quantity": 1,
+            "unit": "1",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0.0, "currency": "GBP"},
+            "bbox": {"x0": 540, "y0": 100, "x1": 560, "y1": 220}
+          },
+          {
+            "name": "bag",
+            "quantity": 1,
+            "unit": "1",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0.0, "currency": "GBP"},
+            "bbox": {"x0": 560, "y0": 100, "x1": 580, "y1": 220}
+          },
+          {
+            "name": "bag",
+            "quantity": 1,
+            "unit": "1",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0.0, "currency": "GBP"},
+            "bbox": {"x0": 580, "y0": 100, "x1": 600, "y1": 220}
+          },
+          {
+            "name": "bag",
+            "quantity": 1,
+            "unit": "1",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0.0, "currency": "GBP"},
+            "bbox": {"x0": 600, "y0": 100, "x1": 620, "y1": 220}
+          },
+          {
+            "name": "bag",
+            "quantity": 1,
+            "unit": "1",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0.0, "currency": "GBP"},
+            "bbox": {"x0": 620, "y0": 100, "x1": 640, "y1": 220}
+          },
+          {
+            "name": "bag",
+            "quantity": 1,
+            "unit": "1",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0.0, "currency": "GBP"},
+            "bbox": {"x0": 640, "y0": 100, "x1": 660, "y1": 220}
+          },
+          {
+            "name": "bag",
+            "quantity": 1,
+            "unit": "1",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0.0, "currency": "GBP"},
+            "bbox": {"x0": 660, "y0": 100, "x1": 680, "y1": 220}
+          },
+          {
+            "name": "bag",
+            "quantity": 1,
+            "unit": "1",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0.0, "currency": "GBP"},
+            "bbox": {"x0": 680, "y0": 100, "x1": 700, "y1": 220}
+          },
+          {
+            "name": "bag",
+            "quantity": 1,
+            "unit": "1",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0.0, "currency": "GBP"},
+            "bbox": {"x0": 700, "y0": 100, "x1": 720, "y1": 220}
+          },
+          {
+            "name": "bag",
+            "quantity": 1,
+            "unit": "1",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0.0, "currency": "GBP"},
+            "bbox": {"x0": 720, "y0": 100, "x1": 740, "y1": 220}
+          },
+          {
+            "name": "bag",
+            "quantity": 1,
+            "unit": "1",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0.0, "currency": "GBP"},
+            "bbox": {"x0": 740, "y0": 100, "x1": 760, "y1": 220}
+          },
+          {
+            "name": "bag",
+            "quantity": 1,
+            "unit": "1",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0.0, "currency": "GBP"},
+            "bbox": {"x0": 760, "y0": 100, "x1": 780, "y1": 220}
+          },
+          {
+            "name": "bag",
+            "quantity": 1,
+            "unit": "1",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0.0, "currency": "GBP"},
+            "bbox": {"x0": 780, "y0": 100, "x1": 800, "y1": 220}
+          },
+          {
+            "name": "bag",
+            "quantity": 1,
+            "unit": "1",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0.0, "currency": "GBP"},
+            "bbox": {"x0": 800, "y0": 100, "x1": 820, "y1": 220}
+          },
+          {
+            "name": "bag",
+            "quantity": 1,
+            "unit": "1",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0.0, "currency": "GBP"},
+            "bbox": {"x0": 820, "y0": 100, "x1": 840, "y1": 220}
+          },
+          {
+            "name": "bag",
+            "quantity": 1,
+            "unit": "1",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0.0, "currency": "GBP"},
+            "bbox": {"x0": 840, "y0": 100, "x1": 860, "y1": 220}
+          },
+          {
+            "name": "bag",
+            "quantity": 1,
+            "unit": "1",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0.0, "currency": "GBP"},
+            "bbox": {"x0": 860

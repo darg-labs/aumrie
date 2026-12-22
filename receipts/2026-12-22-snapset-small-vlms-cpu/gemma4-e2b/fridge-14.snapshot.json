@@ -1,0 +1,288 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "oil",
+              "quantity": 1.0,
+              "unit": "bottle",
+              "shelf_life_days": 365.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "wine",
+              "quantity": 3.0,
+              "unit": "bottle",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 15.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "second shelf",
+          "items": [
+            {
+              "name": "canned vegetables",
+              "quantity": 3.0,
+              "unit": "can",
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "coke",
+              "quantity": 3.0,
+              "unit": "can",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 1.2,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "beer",
+              "quantity": 3.0,
+              "unit": "can",
+              "shelf_life_days": 14.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "beer",
+              "quantity": 3.0,
+              "unit": "can",
+              "shelf_life_days": 14.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "beer",
+              "quantity": 3.0,
+              "unit": "can",
+              "shelf_life_days": 14.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "orange juice",
+              "quantity": 1.0,
+              "unit": "carton",
+              "shelf_life_days": 7.0,
+              "cost": {
+                "amount": 1.8,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "third shelf",
+          "items": [
+            {
+              "name": "canned goods",
+              "quantity": 6.0,
+              "unit": "can",
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "canned goods",
+              "quantity": 6.0,
+              "unit": "can",
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "canned goods",
+              "quantity": 6.0,
+              "unit": "can",
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "fourth shelf",
+          "items": [
+            {
+              "name": "canned goods",
+              "quantity": 6.0,
+              "unit": "can",
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "canned goods",
+              "quantity": 6.0,
+              "unit": "can",
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "canned goods",
+              "quantity": 6.0,
+              "unit": "can",
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "bottom shelf",
+          "items": [
+            {
+              "name": "beer",
+              "quantity": 6.0,
+              "unit": "can",
+              "shelf_life_days": 14.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "beer",
+              "quantity": 6.0,
+              "unit": "can",
+              "shelf_life_days": 14.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "beer",
+              "quantity": 6.0,
+              "unit": "can",
+              "shelf_life_days": 14.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"oil\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": null\n          },\n          {\n            \"name\": \"wine\",\n            \"quantity\": 3,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 15.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          }\n        ]\n      },\n      {\n        \"name\": \"second shelf\",\n        \"items\": [\n          {\n            \"name\": \"canned vegetables\",\n            \"quantity\": 3,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          },\n          {\n            \"name\": \"coke\",\n            \"quantity\": 3,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\n              \"amount\": 1.20,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          },\n          {\n            \"name\": \"beer\",\n            \"quantity\": 3,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          },\n          {\n            \"name\": \"beer\",\n            \"quantity\": 3,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          },\n          {\n            \"name\": \"beer\",\n            \"quantity\": 3,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          },\n          {\n            \"name\": \"orange juice\",\n            \"quantity\": 1,\n            \"unit\": \"carton\",\n            \"shelf_life_days\": 7,\n            \"cost\": {\n              \"amount\": 1.80,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          }\n        ]\n      },\n      {\n        \"name\": \"third shelf\",\n        \"items\": [\n          {\n            \"name\": \"canned goods\",\n            \"quantity\": 6,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          },\n          {\n            \"name\": \"canned goods\",\n            \"quantity\": 6,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          },\n          {\n            \"name\": \"canned goods\",\n            \"quantity\": 6,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          }\n        ]\n      },\n      {\n        \"name\": \"fourth shelf\",\n        \"items\": [\n          {\n            \"name\": \"canned goods\",\n            \"quantity\": 6,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          },\n          {\n            \"name\": \"canned goods\",\n            \"quantity\": 6,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          },\n          {\n            \"name\": \"canned goods\",\n            \"quantity\": 6,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"beer\",\n            \"quantity\": 6,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          },\n          {\n            \"name\": \"beer\",\n            \"quantity\": 6,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          },\n          {\n            \"name\": \"beer\",\n            \"quantity\": 6,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "gemma4-e2b",
+  "structured": "json_schema",
+  "elapsed_s": 142.168,
+  "usage": {
+    "completion_tokens": 1521,
+    "prompt_tokens": 1047,
+    "total_tokens": 2568
+  },
+  "mode": "auto",
+  "image": "fridge-14.jpg",
+  "scene": {
+    "seen": "A refrigerator shelf is stocked with various canned and bottled beverages and some packaged goods.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"A refrigerator shelf is stocked with various canned and bottled beverages and some packaged goods.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 15.166,
+      "usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 470,
+        "total_tokens": 518,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"oil\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": null\n          },\n          {\n            \"name\": \"wine\",\n            \"quantity\": 3,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 15.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          }\n        ]\n      },\n      {\n        \"name\": \"second shelf\",\n        \"items\": [\n          {\n            \"name\": \"canned vegetables\",\n            \"quantity\": 3,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          },\n          {\n            \"name\": \"coke\",\n            \"quantity\": 3,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\n              \"amount\": 1.20,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          },\n          {\n            \"name\": \"beer\",\n            \"quantity\": 3,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          },\n          {\n            \"name\": \"beer\",\n            \"quantity\": 3,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          },\n          {\n            \"name\": \"beer\",\n            \"quantity\": 3,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          },\n          {\n            \"name\": \"orange juice\",\n            \"quantity\": 1,\n            \"unit\": \"carton\",\n            \"shelf_life_days\": 7,\n            \"cost\": {\n              \"amount\": 1.80,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          }\n        ]\n      },\n      {\n        \"name\": \"third shelf\",\n        \"items\": [\n          {\n            \"name\": \"canned goods\",\n            \"quantity\": 6,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          },\n          {\n            \"name\": \"canned goods\",\n            \"quantity\": 6,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          },\n          {\n            \"name\": \"canned goods\",\n            \"quantity\": 6,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          }\n        ]\n      },\n      {\n        \"name\": \"fourth shelf\",\n        \"items\": [\n          {\n            \"name\": \"canned goods\",\n            \"quantity\": 6,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          },\n          {\n            \"name\": \"canned goods\",\n            \"quantity\": 6,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          },\n          {\n            \"name\": \"canned goods\",\n            \"quantity\": 6,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"beer\",\n            \"quantity\": 6,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          },\n          {\n            \"name\": \"beer\",\n            \"quantity\": 6,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          },\n          {\n            \"name\": \"beer\",\n            \"quantity\": 6,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": null\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 127.002,
+      "usage": {
+        "completion_tokens": 1473,
+        "prompt_tokens": 577,
+        "total_tokens": 2050,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T12:06:17.207997Z"
+}

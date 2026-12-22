@@ -1,0 +1,39 @@
+{
+  "dish": {
+    "name": "fried rice with bacon and egg",
+    "shelf_life_days": 2,
+    "cooking_cost": {
+      "amount": 3.50,
+      "currency": "GBP"
+    },
+    "ingredients": [
+      {
+        "name": "rice",
+        "amount": ">{estimated_amount}"
+      },
+      {
+        "name": "bacon",
+        "amount": "1-2 slices"
+      },
+      {
+        "name": "egg",
+        "amount": "2"
+      },
+      {
+        "name": "sauce",
+        "amount": "soy/brown sauce"
+      },
+      {
+        "name": "green onion",
+        "amount": "small amount"
+      }
+    ],
+    "bbox": {
+      "x0": 100,
+      "y0": 150,
+      "x1": 900,
+      "y1": 900
+    }
+  },
+  "kind": "dish"
+}

@@ -1,0 +1,249 @@
+{
+  "inventory": {
+    "location": "pantry",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 2,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "

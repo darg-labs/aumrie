@@ -1,0 +1,236 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "litre",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "chocolate",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "litre",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "chocolate",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "litre",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "chocolate",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "litre",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "chocolate",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "litre",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "chocolate",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "litre",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "chocolate",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "litre",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "chocolate",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "litre",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "chocolate",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "litre",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "chocolate",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "litre",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "chocolate",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "litre",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "chocolate",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "litre",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "chocolate",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "litre",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "chocolate",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "litre",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "chocolate",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "litre",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "chocolate",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "litre",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "chocolate",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "litre",
+            "shelf_life_days": 1

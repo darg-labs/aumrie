@@ -1,0 +1,179 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "pantry",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "chocolate chips",
+              "quantity": 1.0,
+              "unit": "cup",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 512,
+                "y0": 268,
+                "x1": 697,
+                "y1": 746
+              },
+              "confidence": null
+            },
+            {
+              "name": "chocolate chips",
+              "quantity": 1.0,
+              "unit": "cup",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 512,
+                "y0": 268,
+                "x1": 697,
+                "y1": 746
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "chocolate chips",
+              "quantity": 1.0,
+              "unit": "cup",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 512,
+                "y0": 268,
+                "x1": 697,
+                "y1": 746
+              },
+              "confidence": null
+            },
+            {
+              "name": "chocolate chips",
+              "quantity": 1.0,
+              "unit": "cup",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 512,
+                "y0": 268,
+                "x1": 697,
+                "y1": 746
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "bottom shelf",
+          "items": [
+            {
+              "name": "chocolate chips",
+              "quantity": 1.0,
+              "unit": "cup",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 512,
+                "y0": 268,
+                "x1": 697,
+                "y1": 746
+              },
+              "confidence": null
+            },
+            {
+              "name": "chocolate chips",
+              "quantity": 1.0,
+              "unit": "cup",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 512,
+                "y0": 268,
+                "x1": 697,
+                "y1": 746
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"pantry\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"chocolate chips\",\n            \"quantity\": 1,\n            \"unit\": \"cup\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 512,\n              \"y0\": 268,\n              \"x1\": 697,\n              \"y1\": 746\n            }\n          },\n          {\n            \"name\": \"chocolate chips\",\n            \"quantity\": 1,\n            \"unit\": \"cup\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 512,\n              \"y0\": 268,\n              \"x1\": 697,\n              \"y1\": 746\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"chocolate chips\",\n            \"quantity\": 1,\n            \"unit\": \"cup\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 512,\n              \"y0\": 268,\n              \"x1\": 697,\n              \"y1\": 746\n            }\n          },\n          {\n            \"name\": \"chocolate chips\",\n            \"quantity\": 1,\n            \"unit\": \"cup\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 512,\n              \"y0\": 268,\n              \"x1\": 697,\n              \"y1\": 746\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"chocolate chips\",\n            \"quantity\": 1,\n            \"unit\": \"cup\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 512,\n              \"y0\": 268,\n              \"x1\": 697,\n              \"y1\": 746\n            }\n          },\n          {\n            \"name\": \"chocolate chips\",\n            \"quantity\": 1,\n            \"unit\": \"cup\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 512,\n              \"y0\": 268,\n              \"x1\": 697,\n              \"y1\": 746\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "qwen35-2b",
+  "structured": "json_schema",
+  "elapsed_s": 110.005,
+  "usage": {
+    "completion_tokens": 876,
+    "prompt_tokens": 1887,
+    "total_tokens": 2763
+  },
+  "mode": "auto",
+  "image": "pantry-01.jpg",
+  "scene": {
+    "seen": "Glass jars with labels and lids are arranged on wooden shelves, containing dry goods like flour and seeds.",
+    "kind": "storage",
+    "location": "pantry"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"Glass jars with labels and lids are arranged on wooden shelves, containing dry goods like flour and seeds.\",\n  \"kind\": \"storage\",\n  \"location\": \"pantry\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 33.327,
+      "usage": {
+        "completion_tokens": 47,
+        "prompt_tokens": 895,
+        "total_tokens": 942,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"pantry\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"chocolate chips\",\n            \"quantity\": 1,\n            \"unit\": \"cup\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 512,\n              \"y0\": 268,\n              \"x1\": 697,\n              \"y1\": 746\n            }\n          },\n          {\n            \"name\": \"chocolate chips\",\n            \"quantity\": 1,\n            \"unit\": \"cup\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 512,\n              \"y0\": 268,\n              \"x1\": 697,\n              \"y1\": 746\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"chocolate chips\",\n            \"quantity\": 1,\n            \"unit\": \"cup\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 512,\n              \"y0\": 268,\n              \"x1\": 697,\n              \"y1\": 746\n            }\n          },\n          {\n            \"name\": \"chocolate chips\",\n            \"quantity\": 1,\n            \"unit\": \"cup\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 512,\n              \"y0\": 268,\n              \"x1\": 697,\n              \"y1\": 746\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"chocolate chips\",\n            \"quantity\": 1,\n            \"unit\": \"cup\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 512,\n              \"y0\": 268,\n              \"x1\": 697,\n              \"y1\": 746\n            }\n          },\n          {\n            \"name\": \"chocolate chips\",\n            \"quantity\": 1,\n            \"unit\": \"cup\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 512,\n              \"y0\": 268,\n              \"x1\": 697,\n              \"y1\": 746\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 76.678,
+      "usage": {
+        "completion_tokens": 829,
+        "prompt_tokens": 992,
+        "total_tokens": 1821,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T14:16:37.055645Z"
+}

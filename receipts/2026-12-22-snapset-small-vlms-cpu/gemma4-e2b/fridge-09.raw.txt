@@ -1,0 +1,166 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "juice",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 2.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 250,
+              "y0": 100,
+              "x1": 400,
+              "y1": 350
+            }
+          },
+          {
+            "name": "oil",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 90,
+            "cost": {
+              "amount": 5.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 360,
+              "y0": 150,
+              "x1": 450,
+              "y1": 350
+            }
+          },
+          {
+            "name": "sauce",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 30,
+            "cost": {
+              "amount": 3.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 370,
+              "y0": 150,
+              "x1": 450,
+              "y1": 350
+            }
+          },
+          {
+            "name": "bagged item",
+            "quantity": 1,
+            "unit": "bag",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 4.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 450,
+              "y0": 100,
+              "x1": 650,
+              "y1": 350
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "oil",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 90,
+            "cost": {
+              "amount": 5.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 130,
+              "y0": 450,
+              "x1": 250,
+              "y1": 750
+            }
+          },
+          {
+            "name": "jar",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 6.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 250,
+              "y0": 450,
+              "x1": 450,
+              "y1": 750
+            }
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "oil",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 90,
+            "cost": {
+              "amount": 5.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 120,
+              "y0": 750,
+              "x1": 250,
+              "y1": 1000
+            }
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "carton",
+            "shelf_life_days": 7,
+            "cost": {
+              "amount": 2.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 250,
+              "y0": 750,
+              "x1": 450,
+              "y1": 1000
+            }
+          },
+          {
+            "name": "oil",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 90,
+            "cost": {
+              "amount": 5.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 450,
+              "y0": 750,
+              "x1": 650,
+              "y1": 1000
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

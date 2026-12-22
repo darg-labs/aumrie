@@ -1,0 +1,170 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "ice cube trays",
+              "quantity": 2.0,
+              "unit": "set",
+              "shelf_life_days": 365.0,
+              "cost": null,
+              "bbox": {
+                "x0": 110,
+                "y0": 110,
+                "x1": 400,
+                "y1": 210
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "white bowl",
+              "quantity": 1.0,
+              "unit": "item",
+              "shelf_life_days": 5.0,
+              "cost": null,
+              "bbox": {
+                "x0": 430,
+                "y0": 220,
+                "x1": 650,
+                "y1": 320
+              },
+              "confidence": null
+            },
+            {
+              "name": "napkin/cloth",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 30.0,
+              "cost": null,
+              "bbox": {
+                "x0": 650,
+                "y0": 220,
+                "x1": 850,
+                "y1": 320
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "bottom shelf",
+          "items": [
+            {
+              "name": "rice",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 370,
+                "y0": 330,
+                "x1": 580,
+                "y1": 550
+              },
+              "confidence": null
+            },
+            {
+              "name": "frozen food",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 3.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 360,
+                "y0": 560,
+                "x1": 610,
+                "y1": 700
+              },
+              "confidence": null
+            },
+            {
+              "name": "noodles",
+              "quantity": 3.0,
+              "unit": "pack",
+              "shelf_life_days": 90.0,
+              "cost": {
+                "amount": 2.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 610,
+                "y0": 560,
+                "x1": 880,
+                "y1": 700
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"ice cube trays\",\n            \"quantity\": 2,\n            \"unit\": \"set\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 110, \"y0\": 110, \"x1\": 400, \"y1\": 210}\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"white bowl\",\n            \"quantity\": 1,\n            \"unit\": \"item\",\n            \"shelf_life_days\": 5,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 430, \"y0\": 220, \"x1\": 650, \"y1\": 320}\n          },\n          {\n            \"name\": \"napkin/cloth\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 30,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 650, \"y0\": 220, \"x1\": 850, \"y1\": 320}\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"rice\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\"x0\": 370, \"y0\": 330, \"x1\": 580, \"y1\": 550}\n          },\n          {\n            \"name\": \"frozen food\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 3.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\"x0\": 360, \"y0\": 560, \"x1\": 610, \"y1\": 700}\n          },\n          {\n            \"name\": \"noodles\",\n            \"quantity\": 3,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 90,\n            \"cost\": {\n              \"amount\": 2.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\"x0\": 610, \"y0\": 560, \"x1\": 880, \"y1\": 700}\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "gemma4-e2b",
+  "structured": "json_schema",
+  "elapsed_s": 77.632,
+  "usage": {
+    "completion_tokens": 781,
+    "prompt_tokens": 1075,
+    "total_tokens": 1856
+  },
+  "mode": "auto",
+  "image": "freezer-02.jpg",
+  "scene": {
+    "seen": "Various packaged goods, including rice and snacks, are stored on the shelves of a refrigerator.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"Various packaged goods, including rice and snacks, are stored on the shelves of a refrigerator.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 15.916,
+      "usage": {
+        "completion_tokens": 50,
+        "prompt_tokens": 484,
+        "total_tokens": 534,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"ice cube trays\",\n            \"quantity\": 2,\n            \"unit\": \"set\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 110, \"y0\": 110, \"x1\": 400, \"y1\": 210}\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"white bowl\",\n            \"quantity\": 1,\n            \"unit\": \"item\",\n            \"shelf_life_days\": 5,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 430, \"y0\": 220, \"x1\": 650, \"y1\": 320}\n          },\n          {\n            \"name\": \"napkin/cloth\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 30,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 650, \"y0\": 220, \"x1\": 850, \"y1\": 320}\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"rice\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\"x0\": 370, \"y0\": 330, \"x1\": 580, \"y1\": 550}\n          },\n          {\n            \"name\": \"frozen food\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 3.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\"x0\": 360, \"y0\": 560, \"x1\": 610, \"y1\": 700}\n          },\n          {\n            \"name\": \"noodles\",\n            \"quantity\": 3,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 90,\n            \"cost\": {\n              \"amount\": 2.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\"x0\": 610, \"y0\": 560, \"x1\": 880, \"y1\": 700}\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 61.716,
+      "usage": {
+        "completion_tokens": 731,
+        "prompt_tokens": 591,
+        "total_tokens": 1322,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T11:40:15.277075Z"
+}

@@ -1,0 +1,40 @@
+{
+  "inventory": {
+    "location": "pantry",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "wine",
+            "quantity": 2,
+            "unit": "bottle",
+            "shelf_life_days": 180,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "rice",
+            "quantity": 1,
+            "unit": "kg",
+            "shelf_life_days": 180,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          },
+          {
+            "name": "pasta",
+            "quantity": 1,
+            "unit": "kg",
+            "shelf_life_days": 180,
+            "cost": {"amount": 10.0, "currency": "GBP"}
+          },
+          {
+            "name": "spices",
+            "quantity": 1,
+            "unit": "kg",
+            "shelf_life_days": 180,
+            "cost": {"amount": 10.0, "currency": "GBP"}
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,545 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "V8 Splash",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Mak's BBQ Sauce",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Tuna",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": null,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"V8 Splash\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Mak's BBQ Sauce\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n",
+  "repairs": [
+    "closed truncated JSON",
+    "inferred kind=storage"
+  ],
+  "model": "qwen35-08b",
+  "structured": "json_schema",
+  "elapsed_s": 90.02,
+  "usage": {
+    "completion_tokens": 2117,
+    "prompt_tokens": 1887,
+    "total_tokens": 4004
+  },
+  "mode": "auto",
+  "image": "fridge-09.jpg",
+  "scene": {
+    "seen": "The photo shows a refrigerator interior with two shelves. The top shelf contains various food items including a large bottle of Sprite, a bottle of mayonnaise, a container of what appears to be meat,锡",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"The photo shows a refrigerator interior with two shelves. The top shelf contains various food items including a large bottle of Sprite, a bottle of mayonnaise, a container of what appears to be meat,锡\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 13.138,
+      "usage": {
+        "completion_tokens": 69,
+        "prompt_tokens": 895,
+        "total_tokens": 964,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"V8 Splash\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Mak's BBQ Sauce\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Tuna\",\n",
+      "structured": "json_schema",
+      "elapsed_s": 76.882,
+      "usage": {
+        "completion_tokens": 2048,
+        "prompt_tokens": 992,
+        "total_tokens": 3040,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T10:58:13.792796Z"
+}

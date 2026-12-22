@@ -1,0 +1,162 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "freezer",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "salmon fillet",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 12.99,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 189,
+                "y0": 324,
+                "x1": 413,
+                "y1": 438
+              },
+              "confidence": null
+            },
+            {
+              "name": "milk",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 12.99,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 378,
+                "y0": 324,
+                "x1": 688,
+                "y1": 438
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "ice cube tray",
+              "quantity": 1.0,
+              "unit": "set",
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 1.99,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 594,
+                "y0": 424,
+                "x1": 878,
+                "y1": 619
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "bottom shelf",
+          "items": [
+            {
+              "name": "chicken breast",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 12.99,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 154,
+                "y0": 619,
+                "x1": 440,
+                "y1": 944
+              },
+              "confidence": null
+            },
+            {
+              "name": "mixed berries",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 12.99,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 404,
+                "y0": 694,
+                "x1": 861,
+                "y1": 944
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"freezer\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"salmon fillet\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\"amount\": 12.99, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 189, \"y0\": 324, \"x1\": 413, \"y1\": 438}\n          },\n          {\n            \"name\": \"milk\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\"amount\": 12.99, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 378, \"y0\": 324, \"x1\": 688, \"y1\": 438}\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"ice cube tray\",\n            \"quantity\": 1,\n            \"unit\": \"set\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\"amount\": 1.99, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 594, \"y0\": 424, \"x1\": 878, \"y1\": 619}\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"chicken breast\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\"amount\": 12.99, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 154, \"y0\": 619, \"x1\": 440, \"y1\": 944}\n          },\n          {\n            \"name\": \"mixed berries\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\"amount\": 12.99, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 404, \"y0\": 694, \"x1\": 861, \"y1\": 944}\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "qwen35-2b",
+  "structured": "json_schema",
+  "elapsed_s": 119.951,
+  "usage": {
+    "completion_tokens": 689,
+    "prompt_tokens": 1887,
+    "total_tokens": 2576
+  },
+  "mode": "auto",
+  "image": "freezer-01.jpg",
+  "scene": {
+    "seen": "The photo shows a freezer shelf with frozen food items, including packaged salmon and a bag of frozen berries.",
+    "kind": "storage",
+    "location": "freezer"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"The photo shows a freezer shelf with frozen food items, including packaged salmon and a bag of frozen berries.\",\n  \"kind\": \"storage\",\n  \"location\": \"freezer\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 34.061,
+      "usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 895,
+        "total_tokens": 943,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"freezer\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"salmon fillet\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\"amount\": 12.99, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 189, \"y0\": 324, \"x1\": 413, \"y1\": 438}\n          },\n          {\n            \"name\": \"milk\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\"amount\": 12.99, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 378, \"y0\": 324, \"x1\": 688, \"y1\": 438}\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"ice cube tray\",\n            \"quantity\": 1,\n            \"unit\": \"set\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\"amount\": 1.99, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 594, \"y0\": 424, \"x1\": 878, \"y1\": 619}\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"chicken breast\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\"amount\": 12.99, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 154, \"y0\": 619, \"x1\": 440, \"y1\": 944}\n          },\n          {\n            \"name\": \"mixed berries\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\"amount\": 12.99, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 404, \"y0\": 694, \"x1\": 861, \"y1\": 944}\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 85.89,
+      "usage": {
+        "completion_tokens": 641,
+        "prompt_tokens": 992,
+        "total_tokens": 1633,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T12:52:36.840455Z"
+}

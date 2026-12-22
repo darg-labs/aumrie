@@ -1,0 +1,182 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "dried beans",
+            "quantity": 1,
+            "unit": "bag",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 2.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 100,
+              "y0": 100,
+              "x1": 310,
+              "y1": 230
+            }
+          },
+          {
+            "name": "flour",
+            "quantity": 1,
+            "unit": "bag",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 3.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 320,
+              "y0": 100,
+              "x1": 450,
+              "y1": 230
+            }
+          },
+          {
+            "name": "stock cubes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 1.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 460,
+              "y0": 100,
+              "x1": 580,
+              "y1": 230
+            }
+          },
+          {
+            "name": "various dry goods",
+            "quantity": 1,
+            "unit": "mixed",
+            "shelf_life_days": 30,
+            "cost": {
+              "amount": 5.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 590,
+              "y0": 100,
+              "x1": 900,
+              "y1": 230
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "canned goods (tomato)",
+            "quantity": 2,
+            "unit": "can",
+            "shelf_life_days": 180,
+            "cost": {
+              "amount": 1.20,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 100,
+              "y0": 240,
+              "x1": 330,
+              "y1": 370
+            }
+          },
+          {
+            "name": "canned goods (pulses)",
+            "quantity": 2,
+            "unit": "can",
+            "shelf_life_days": 180,
+            "cost": {
+              "amount": 1.20,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 340,
+              "y0": 240,
+              "x1": 570,
+              "y1": 370
+            }
+          },
+          {
+            "name": "canned goods (beans)",
+            "quantity": 1,
+            "unit": "can",
+            "shelf_life_days": 180,
+            "cost": {
+              "amount": 1.20,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 580,
+              "y0": 240,
+              "x1": 710,
+              "y1": 370
+            }
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "dried goods (lentils/grains)",
+            "quantity": 1,
+            "unit": "can",
+            "shelf_life_days": 180,
+            "cost": {
+              "amount": 1.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 100,
+              "y0": 380,
+              "x1": 330,
+              "y1": 510
+            }
+          },
+          {
+            "name": "canned goods (vegetables)",
+            "quantity": 1,
+            "unit": "can",
+            "shelf_life_days": 180,
+            "cost": {
+              "amount": 1.20,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 340,
+              "y0": 380,
+              "x1": 570,
+              "y1": 510
+            }
+          },
+          {
+            "name": "cereal/snacks",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 90,
+            "cost": {
+              "amount": 2.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 580,
+              "y0": 380,
+              "x1": 710,
+              "y1": 510
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

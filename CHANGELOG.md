@@ -22,6 +22,21 @@ is listed in [`CLAIMS.md`](CLAIMS.md) with its receipt.
   with the full `pip freeze` and one slicing run (4.6 s per frame on CPU)
   ([#14](https://github.com/darg-labs/aumrie/issues/14)).
 
+- **A small labelled photo set and a benchmark of three small VLMs on CPU**
+  ([#5](https://github.com/darg-labs/aumrie/issues/5)).
+  - The set: [`data/snapset/`](data/snapset/README.md), 43 Commons photos
+    (CC0, public domain, CC BY, CC BY-SA), each with its attribution.
+  - The scorer: [`benchmarks/score_snapset.py`](benchmarks/score_snapset.py),
+    item recall and precision with bootstrap intervals and a shuffled-label
+    control.
+  - The receipt:
+    [`receipts/2026-12-22-snapset-small-vlms-cpu/`](receipts/2026-12-22-snapset-small-vlms-cpu/README.md).
+    Item recall was 0.25 / 0.35 / 0.29 for Qwen3.5-0.8B / Gemma 4 E2B /
+    Qwen3.5-2B, against about 0.05 by chance. Both Qwen models often looped to
+    the token cap.
+  - The labels were made by an AI with a single annotator and are unchecked.
+    This is not the sealed set.
+
 ### Changed
 
 - `[interaction]` now pins the versions verified there: `torch==1.11.0`,

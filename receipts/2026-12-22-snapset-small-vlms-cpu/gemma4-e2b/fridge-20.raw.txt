@@ -1,0 +1,33 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "yogurt",
+            "quantity": 1,
+            "unit": "tub",
+            "shelf_life_days": 5,
+            "cost": null,
+            "bbox": {"x0": 315, "y0": 215, "x1": 715, "y1": 540}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "jar",
+            "quantity": 1,
+            "unit": "container",
+            "shelf_life_days": 10,
+            "cost": null,
+            "bbox": {"x0": 320, "y0": 640, "x1": 670, "y1": 830}
+          }
+        ]
+      }
+    ]
+  }
+}

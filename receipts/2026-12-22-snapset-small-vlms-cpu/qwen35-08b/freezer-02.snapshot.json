@@ -1,0 +1,500 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Twin Ice Cube Maker",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0",
+  "repairs": [
+    "closed truncated JSON",
+    "inferred kind=storage"
+  ],
+  "model": "qwen35-08b",
+  "structured": "json_schema",
+  "elapsed_s": 85.344,
+  "usage": {
+    "completion_tokens": 2095,
+    "prompt_tokens": 2079,
+    "total_tokens": 4174
+  },
+  "mode": "auto",
+  "image": "freezer-02.jpg",
+  "scene": {
+    "seen": "A refrigerator interior containing various food items including canned goods, packaged snacks, and boxes of food products.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"A refrigerator interior containing various food items including canned goods, packaged snacks, and boxes of food products.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 13.73,
+      "usage": {
+        "completion_tokens": 47,
+        "prompt_tokens": 991,
+        "total_tokens": 1038,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"Twin Ice Cube Maker\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 0",
+      "structured": "json_schema",
+      "elapsed_s": 71.614,
+      "usage": {
+        "completion_tokens": 2048,
+        "prompt_tokens": 1088,
+        "total_tokens": 3136,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T10:44:17.123393Z"
+}

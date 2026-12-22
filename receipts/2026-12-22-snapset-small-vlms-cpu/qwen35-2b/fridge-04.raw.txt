@@ -1,0 +1,94 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "beer",
+            "quantity": 10,
+            "unit": "bottle",
+            "shelf_life_days": 30,
+            "cost": {"amount": 10.0, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "beer",
+            "quantity": 10,
+            "unit": "bottle",
+            "shelf_life_days": 30,
+            "cost": {
+              "amount": 10.0,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "beer",
+            "quantity": 10,
+            "unit": "bottle",
+            "shelf_life_days": 30,
+            "cost": {
+              "amount": 10.0,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "beer",
+            "quantity": 10,
+            "unit": "bottle",
+            "shelf_life_days": 30,
+            "cost": {
+              "amount": 10.0,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "beer",
+            "quantity": 10,
+            "unit": "bottle",
+            "shelf_life_days": 30,
+            "cost": {
+              "amount": 10.0,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "beer",
+            "quantity": 10,
+            "unit": "bottle",
+            "shelf_life_days": 30,
+            "cost": {
+              "amount": 10.0,
+              "currency": "GBP"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

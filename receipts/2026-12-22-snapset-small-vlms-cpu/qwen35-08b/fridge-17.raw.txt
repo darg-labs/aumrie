@@ -1,0 +1,309 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "oranges",
+            "quantity": 6,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green vegetables",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "crisper",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "water bottle",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "dark bottle",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "red apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "red apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "green apple",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf

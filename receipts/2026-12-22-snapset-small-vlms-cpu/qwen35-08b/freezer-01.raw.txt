@@ -1,0 +1,236 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "chicken breast",
+            "quantity": 2,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "white plastic bag",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 0, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "packaged food",
+            "quantity": 1,
+            "unit": "pcs",
+            "shelf_life_days": 1,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },

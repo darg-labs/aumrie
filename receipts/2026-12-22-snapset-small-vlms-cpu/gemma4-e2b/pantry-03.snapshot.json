@@ -1,0 +1,189 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "pantry",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "herbs/greens",
+              "quantity": 1.0,
+              "unit": "bunch",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 310,
+                "y0": 110,
+                "x1": 680,
+                "y1": 230
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "second shelf",
+          "items": [
+            {
+              "name": "jars/cans (various)",
+              "quantity": 10.0,
+              "unit": "count",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 5.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 310,
+                "y0": 230,
+                "x1": 680,
+                "y1": 350
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "third shelf",
+          "items": [
+            {
+              "name": "canned goods/snacks",
+              "quantity": 15.0,
+              "unit": "count",
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 12.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 310,
+                "y0": 350,
+                "x1": 680,
+                "y1": 470
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "fourth shelf",
+          "items": [
+            {
+              "name": "bottled drinks",
+              "quantity": 8.0,
+              "unit": "count",
+              "shelf_life_days": 90.0,
+              "cost": {
+                "amount": 15.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 310,
+                "y0": 470,
+                "x1": 680,
+                "y1": 580
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "bottom shelf",
+          "items": [
+            {
+              "name": "bottled drinks/jars",
+              "quantity": 12.0,
+              "unit": "count",
+              "shelf_life_days": 120.0,
+              "cost": {
+                "amount": 18.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 310,
+                "y0": 580,
+                "x1": 680,
+                "y1": 700
+              },
+              "confidence": null
+            },
+            {
+              "name": "battery/device",
+              "quantity": 1.0,
+              "unit": "item",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 25.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 210,
+                "y0": 800,
+                "x1": 350,
+                "y1": 920
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"pantry\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"herbs/greens\",\n            \"quantity\": 1,\n            \"unit\": \"bunch\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 310,\n              \"y0\": 110,\n              \"x1\": 680,\n              \"y1\": 230\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"second shelf\",\n        \"items\": [\n          {\n            \"name\": \"jars/cans (various)\",\n            \"quantity\": 10,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 5.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 310,\n              \"y0\": 230,\n              \"x1\": 680,\n              \"y1\": 350\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"third shelf\",\n        \"items\": [\n          {\n            \"name\": \"canned goods/snacks\",\n            \"quantity\": 15,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 12.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 310,\n              \"y0\": 350,\n              \"x1\": 680,\n              \"y1\": 470\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"fourth shelf\",\n        \"items\": [\n          {\n            \"name\": \"bottled drinks\",\n            \"quantity\": 8,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 90,\n            \"cost\": {\n              \"amount\": 15.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 310,\n              \"y0\": 470,\n              \"x1\": 680,\n              \"y1\": 580\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"bottled drinks/jars\",\n            \"quantity\": 12,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 120,\n            \"cost\": {\n              \"amount\": 18.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 310,\n              \"y0\": 580,\n              \"x1\": 680,\n              \"y1\": 700\n            }\n          },\n          {\n            \"name\": \"battery/device\",\n            \"quantity\": 1,\n            \"unit\": \"item\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 25.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 210,\n              \"y0\": 800,\n              \"x1\": 350,\n              \"y1\": 920\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "gemma4-e2b",
+  "structured": "json_schema",
+  "elapsed_s": 98.316,
+  "usage": {
+    "completion_tokens": 979,
+    "prompt_tokens": 1089,
+    "total_tokens": 2068
+  },
+  "mode": "auto",
+  "image": "pantry-03.jpg",
+  "scene": {
+    "seen": "A tall, white wire shelving unit filled with various packaged goods is visible inside a room.",
+    "kind": "storage",
+    "location": "pantry"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"A tall, white wire shelving unit filled with various packaged goods is visible inside a room.\",\n  \"kind\": \"storage\",\n  \"location\": \"pantry\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 15.174,
+      "usage": {
+        "completion_tokens": 50,
+        "prompt_tokens": 491,
+        "total_tokens": 541,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"pantry\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"herbs/greens\",\n            \"quantity\": 1,\n            \"unit\": \"bunch\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 310,\n              \"y0\": 110,\n              \"x1\": 680,\n              \"y1\": 230\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"second shelf\",\n        \"items\": [\n          {\n            \"name\": \"jars/cans (various)\",\n            \"quantity\": 10,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 5.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 310,\n              \"y0\": 230,\n              \"x1\": 680,\n              \"y1\": 350\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"third shelf\",\n        \"items\": [\n          {\n            \"name\": \"canned goods/snacks\",\n            \"quantity\": 15,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 12.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 310,\n              \"y0\": 350,\n              \"x1\": 680,\n              \"y1\": 470\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"fourth shelf\",\n        \"items\": [\n          {\n            \"name\": \"bottled drinks\",\n            \"quantity\": 8,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 90,\n            \"cost\": {\n              \"amount\": 15.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 310,\n              \"y0\": 470,\n              \"x1\": 680,\n              \"y1\": 580\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"bottled drinks/jars\",\n            \"quantity\": 12,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 120,\n            \"cost\": {\n              \"amount\": 18.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 310,\n              \"y0\": 580,\n              \"x1\": 680,\n              \"y1\": 700\n            }\n          },\n          {\n            \"name\": \"battery/device\",\n            \"quantity\": 1,\n            \"unit\": \"item\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 25.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 210,\n              \"y0\": 800,\n              \"x1\": 350,\n              \"y1\": 920\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 83.142,
+      "usage": {
+        "completion_tokens": 929,
+        "prompt_tokens": 598,
+        "total_tokens": 1527,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T12:25:54.942696Z"
+}

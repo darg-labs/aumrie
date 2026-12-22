@@ -1,0 +1,8 @@
+{
+  "dish": {
+    "name": "potato salad",
+    "shelf_life_days": 5,
+    "cooking_cost": {"amount": 12, "currency": "GBP"}
+  },
+  "kind": "dish"
+}

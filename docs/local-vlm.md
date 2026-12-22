@@ -35,8 +35,21 @@ on it.
 | Gemma 4 E2B-it | Apache-2.0 (per model card) | `ggml-org/gemma-4-E2B-it-GGUF` @ `2a8538c2e2d4687953a86c422c7c623cfd022880` | `gemma-4-E2B-it-Q4_0.gguf` `8e30dff3ac4c8434c49a7036fa15564bdbb6044e42bf04550bf1a096ad7e6a52`<br>`mmproj-gemma-4-E2B-it-Q8_0.gguf` `042cc2561806cd3b5cb5efb25cab76911e3100c43cc09d854904f921924b1429` |
 | SmolVLM2-500M-Video-Instruct | Apache-2.0 | `ggml-org/SmolVLM2-500M-Video-Instruct-GGUF` @ `ccd7aae53bcb1997355c2f094959e72b3642ce17` | `SmolVLM2-500M-Video-Instruct-Q8_0.gguf` `6f67b8036b2469fcd71728702720c6b51aebd759b78137a8120733b4d66438bc`<br>`mmproj-SmolVLM2-500M-Video-Instruct-Q8_0.gguf` `921dc7e259f308e5b027111fa185efcbf33db13f6e35749ddf7f5cdb60ef520b` |
 
-Only Qwen3.5-4B has been run with aumrie so far (see `receipts/`). The other
-rows are candidates for the CPU comparison on the roadmap. **Grounding** (a
+## What has been run
+
+| Model | Files actually used | Where | Result in one line |
+|---|---|---|---|
+| Qwen3.5-4B | the `ggml-org` files above | [3 sample photos, 12 threads](../receipts/2026-12-21-snapshot-qwen3.5-4b-cpu/README.md); [auto mode after #7, 4 threads](../receipts/2026-12-22-auto-two-step-qwen3.5-4b-cpu/README.md) | 171 to 545 s per photo; kind and location right on the 3 photos after #7 |
+| Qwen3.5-0.8B | `unsloth/Qwen3.5-0.8B-GGUF` Q4_K_M + `mmproj-F16` (not the Q8_0 above) | [43 labelled photos, 4 threads](../receipts/2026-12-22-snapset-small-vlms-cpu/README.md) | item recall 0.25; 31 of 43 reads looped to the token cap; no boxes |
+| Gemma 4 E2B-it | `unsloth/gemma-4-E2B-it-GGUF` Q4_K_M + `mmproj-F16` (not the Q4_0 above) | same | item recall 0.35; no loops; boxes on 229 of 246 rows, unverified |
+| Qwen3.5-2B | `unsloth/Qwen3.5-2B-GGUF` Q4_K_M + `mmproj-F16` (not in the table above) | same | item recall 0.29, precision 0.53; 21 of 43 reads looped |
+
+Revisions and SHA-256 for the `unsloth` files are in that receipt. Recall is
+measured against labels an AI assistant made by eye, with a single annotator, on a
+small public set. It is not the sealed set. Qwen3-VL-2B and SmolVLM2-500M have
+not been run.
+
+**Grounding** (a
 `bbox` per item) relies on Qwen-VL-style 0-1000 coordinates. The Qwen models are
 trained for this. For the others, treat boxes as unverified, or run with
 `--no-grounding` / `AUMRIE_GROUNDING=0`.

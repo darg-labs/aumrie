@@ -1,0 +1,158 @@
+{
+  "inventory": {
+    "location": "pantry",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "Kanzoni pasta",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.99, "currency": "GBP"},
+            "bbox": {"x0": 537, "y0": 39, "x1": 627, "y1": 296}
+          },
+          {
+            "name": "Kanzoni pasta",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.99, "currency": "GBP"},
+            "bbox": {"x0": 537, "y0": 296, "x1": 627, "y1": 296}
+          },
+          {
+            "name": "Kanzoni pasta",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.99, "currency": "GBP"},
+            "bbox": {"x0": 537, "y0": 296, "x1": 627, "y1": 296}
+          },
+          {
+            "name": "Kanzoni pasta",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.99, "currency": "GBP"},
+            "bbox": {"x0": 537, "y0": 296, "x1": 627, "y1": 296}
+          },
+          {
+            "name": "Kanzoni pasta",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.99, "currency": "GBP"},
+            "bbox": {"x0": 537, "y0": 296, "x1": 627, "y1": 296}
+          },
+          {
+            "name": "Kanzoni pasta",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.99, "currency": "GBP"},
+            "bbox": {"x0": 537, "y0": 296, "x1": 627, "y1": 296}
+          },
+          {
+            "name": "Kanzoni pasta",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.99, "currency": "GBP"},
+            "bbox": {"x0": 537, "y0": 296, "x1": 627, "y1": 296}
+          },
+          {
+            "name": "Kanzoni pasta",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.99, "currency": "GBP"},
+            "bbox": {"x0": 537, "y0": 296, "x1": 627, "y1": 296}
+          },
+          {
+            "name": "Kanzoni pasta",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.99, "currency": "GBP"},
+            "bbox": {"x0": 537, "y0": 296, "x1": 627, "y1": 296}
+          },
+          {
+            "name": "Kanzoni pasta",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.99, "currency": "GBP"},
+            "bbox": {"x0": 537, "y0": 296, "x1": 627, "y1": 296}
+          },
+          {
+            "name": "Kanzoni pasta",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.99, "currency": "GBP"},
+            "bbox": {"x0": 537, "y0": 296, "x1": 627, "y1": 296}
+          },
+          {
+            "name": "Kanzoni pasta",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.99, "currency": "GBP"},
+            "bbox": {"x0": 537, "y0": 296, "x1": 627, "y1": 296}
+          },
+          {
+            "name": "Kanzoni pasta",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.99, "currency": "GBP"},
+            "bbox": {"x0": 537, "y0": 296, "x1": 627, "y1": 296}
+          },
+          {
+            "name": "Kanzoni pasta",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.99, "currency": "GBP"},
+            "bbox": {"x0": 537, "y0": 296, "x1": 627, "y1": 296}
+          },
+          {
+            "name": "Kanzoni pasta",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.99, "currency": "GBP"},
+            "bbox": {"x0": 537, "y0": 296, "x1": 627, "y1": 296}
+          },
+          {
+            "name": "Kanzoni pasta",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.99, "currency": "GBP"},
+            "bbox": {"x0": 537, "y0": 296, "x1": 627, "y1": 296}
+          },
+          {
+            "name": "Kanzoni pasta",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.99, "currency": "GBP"},
+            "bbox": {"x0": 537, "y0": 296, "x1": 627, "y1": 296}
+          },
+          {
+            "name": "Kanzoni pasta",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.99, "currency": "GBP"},
+            "bbox": {"x0": 537, "y0": 296, "x1": 627, "y1": 296}
+          },
+          {
+            "name": "Kanzoni pasta",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.99, "currency": "GBP"},
+            "bbox": {"x0": 537, "y

@@ -1,0 +1,44 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "liquid",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 2.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 260,
+              "y0": 210,
+              "x1": 500,
+              "y1": 680
+            }
+          },
+          {
+            "name": "liquid",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 2.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 510,
+              "y0": 210,
+              "x1": 740,
+              "y1": 680
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

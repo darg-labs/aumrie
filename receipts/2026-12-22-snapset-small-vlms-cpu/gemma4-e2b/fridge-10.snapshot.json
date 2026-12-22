@@ -1,0 +1,106 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "eggs",
+              "quantity": 5.0,
+              "unit": "count",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 0.2,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 230,
+                "y0": 150,
+                "x1": 730,
+                "y1": 410
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "eggs",
+              "quantity": 5.0,
+              "unit": "count",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 0.2,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 250,
+                "y0": 200,
+                "x1": 730,
+                "y1": 410
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"eggs\",\n            \"quantity\": 5,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 0.20, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 230,\n              \"y0\": 150,\n              \"x1\": 730,\n              \"y1\": 410\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"eggs\",\n            \"quantity\": 5,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 0.20, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 250,\n              \"y0\": 200,\n              \"x1\": 730,\n              \"y1\": 410\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "gemma4-e2b",
+  "structured": "json_schema",
+  "elapsed_s": 76.154,
+  "usage": {
+    "completion_tokens": 363,
+    "prompt_tokens": 1075,
+    "total_tokens": 1438
+  },
+  "mode": "auto",
+  "image": "fridge-10.jpg",
+  "scene": {
+    "seen": "A clear plastic container filled with several white eggs is visible in a refrigerator.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"A clear plastic container filled with several white eggs is visible in a refrigerator.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 21.337,
+      "usage": {
+        "completion_tokens": 47,
+        "prompt_tokens": 484,
+        "total_tokens": 531,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"eggs\",\n            \"quantity\": 5,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 0.20, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 230,\n              \"y0\": 150,\n              \"x1\": 730,\n              \"y1\": 410\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"eggs\",\n            \"quantity\": 5,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 0.20, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 250,\n              \"y0\": 200,\n              \"x1\": 730,\n              \"y1\": 410\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 54.817,
+      "usage": {
+        "completion_tokens": 316,
+        "prompt_tokens": 591,
+        "total_tokens": 907,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T11:58:43.397273Z"
+}

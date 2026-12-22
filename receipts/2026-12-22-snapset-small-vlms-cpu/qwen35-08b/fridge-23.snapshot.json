@@ -1,0 +1,525 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Toca Ice",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 100.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"",
+  "repairs": [
+    "closed truncated JSON",
+    "inferred kind=storage",
+    "top shelf/Toca Ice: cost {'amount': 100} -> 100.0 GBP"
+  ],
+  "model": "qwen35-08b",
+  "structured": "json_schema",
+  "elapsed_s": 92.94,
+  "usage": {
+    "completion_tokens": 2098,
+    "prompt_tokens": 2079,
+    "total_tokens": 4177
+  },
+  "mode": "auto",
+  "image": "fridge-23.jpg",
+  "scene": {
+    "seen": "A white refrigerator with a door open, revealing a shelf with several green bottles and a box of tissues on top.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"A white refrigerator with a door open, revealing a shelf with several green bottles and a box of tissues on top.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 15.385,
+      "usage": {
+        "completion_tokens": 50,
+        "prompt_tokens": 991,
+        "total_tokens": 1041,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Toca Ice\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 100, \"",
+      "structured": "json_schema",
+      "elapsed_s": 77.555,
+      "usage": {
+        "completion_tokens": 2048,
+        "prompt_tokens": 1088,
+        "total_tokens": 3136,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T11:16:46.833014Z"
+}

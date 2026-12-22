@@ -1,0 +1,49 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "bottle",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 14,
+            "cost": {
+              "amount": 1.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 295,
+              "y0": 170,
+              "x1": 430,
+              "y1": 410
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "lemon",
+            "quantity": 7,
+            "unit": "count",
+            "shelf_life_days": 7,
+            "cost": {
+              "amount": 1.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 360,
+              "y0": 450,
+              "x1": 750,
+              "y1": 640
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

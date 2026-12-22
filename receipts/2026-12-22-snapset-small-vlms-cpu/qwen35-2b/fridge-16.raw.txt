@@ -1,0 +1,282 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "arm and hammer",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 365,
+            "cost": {"amount": 10.99, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "corona extra",
+            "quantity": 2,
+            "unit": "box",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 10.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "corona extra",
+            "quantity": 2,
+            "unit": "box",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 10.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "corona extra",
+            "quantity": 2,
+            "unit": "box",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 10.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "corona extra",
+            "quantity": 2,
+            "unit": "box",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 10.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "corona extra",
+            "quantity": 2,
+            "unit": "box",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 10.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "corona extra",
+            "quantity": 2,
+            "unit": "box",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 10.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "corona extra",
+            "quantity": 2,
+            "unit": "box",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 10.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "corona extra",
+            "quantity": 2,
+            "unit": "box",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 10.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "corona extra",
+            "quantity": 2,
+            "unit": "box",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 10.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "corona extra",
+            "quantity": 2,
+            "unit": "box",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 10.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "corona extra",
+            "quantity": 2,
+            "unit": "box",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 10.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "corona extra",
+            "quantity": 2,
+            "unit": "box",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 10.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "corona extra",
+            "quantity": 2,
+            "unit": "box",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 10.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "corona extra",
+            "quantity": 2,
+            "unit": "box",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 10.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "corona extra",
+            "quantity": 2,
+            "unit": "box",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 10.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "corona extra",
+            "quantity": 2,
+            "unit": "box",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 10.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "corona extra",
+            "quantity": 2,
+            "unit": "box",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 10.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "corona extra",
+            "quantity": 2,
+            "unit": "box",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 10.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "corona extra",
+            "quantity": 2,
+            "unit": "box",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 10.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "corona extra",
+            "quantity": 2,
+            "unit": "box",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 10.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "corona extra",
+            "quantity": 2,
+            "unit": "box",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 10.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "corona extra",
+            "quantity": 2,
+            "unit": "box",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 10.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "corona extra",
+            "quantity": 2,
+            "unit": "box",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 10.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "corona extra",
+            "quantity": 2,
+            "unit": "box",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 10.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "corona extra",
+            "quantity": 2,
+            "unit": "box",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 10.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "corona extra",
+            "quantity": 2,
+            "unit": "box",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 10.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "corona extra",
+            "quantity": 

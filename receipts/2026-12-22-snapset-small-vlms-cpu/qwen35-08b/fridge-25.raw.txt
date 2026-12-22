@@ -1,0 +1,235 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "pantry",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+           

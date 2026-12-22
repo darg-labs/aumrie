@@ -1,0 +1,110 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "jar",
+            "quantity": 1,
+            "unit": "unit",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 1.50,
+              "currency": "GBP"
+            },
+            "bbox": {"x0": 50, "y0": 170, "x1": 210, "y1": 250}
+          },
+          {
+            "name": "plastic container",
+            "quantity": 1,
+            "unit": "unit",
+            "shelf_life_days": 14,
+            "cost": {
+              "amount": 2.00,
+              "currency": "GBP"
+            },
+            "bbox": {"x0": 220, "y0": 170, "x1": 480, "y1": 250}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "frozen meat",
+            "quantity": 1,
+            "unit": "portion",
+            "shelf_life_days": 180,
+            "cost": {
+              "amount": 8.50,
+              "currency": "GBP"
+            },
+            "bbox": {"x0": 230, "y0": 260, "x1": 630, "y1": 360}
+          },
+          {
+            "name": "jar",
+            "quantity": 1,
+            "unit": "unit",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 4.00,
+              "currency": "GBP"
+            },
+            "bbox": {"x0": 260, "y0": 360, "x1": 530, "y1": 460}
+          },
+          {
+            "name": "plastic container",
+            "quantity": 1,
+            "unit": "unit",
+            "shelf_life_days": 14,
+            "cost": {
+              "amount": 2.00,
+              "currency": "GBP"
+            },
+            "bbox": {"x0": 530, "y0": 360, "x1": 880, "y1": 460}
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "jar",
+            "quantity": 1,
+            "unit": "unit",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 3.50,
+              "currency": "GBP"
+            },
+            "bbox": {"x0": 20, "y0": 460, "x1": 160, "y1": 560}
+          },
+          {
+            "name": "plastic container",
+            "quantity": 1,
+            "unit": "unit",
+            "shelf_life_days": 14,
+            "cost": {
+              "amount": 2.00,
+              "currency": "GBP"
+            },
+            "bbox": {"x0": 160, "y0": 460, "x1": 480, "y1": 560}
+          },
+          {
+            "name": "cooked meat",
+            "quantity": 1,
+            "unit": "portion",
+            "shelf_life_days": 3,
+            "cost": {
+              "amount": 12.00,
+              "currency": "GBP"
+            },
+            "bbox": {"x0": 510, "y0": 560, "x1": 880, "y1": 660}
+          }
+        ]
+      }
+    ]
+  }
+}

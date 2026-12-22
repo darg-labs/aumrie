@@ -1,0 +1,478 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "eggplant",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "zucchini",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "zucchini",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "zucchini",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "broccoli",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "tomato",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "tomato",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "tomato",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "tomato",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "eggplant",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "zucchini",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "zucchini",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "zucchini",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "zucchini",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "broccoli",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "tomato",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "tomato",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "tomato",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "tomato",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "tomato",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "tomato",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "zucchini",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "zucchini",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "zucchini",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "zucchini",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "zucchini",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "zucchini",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "zucchini",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "zucchini",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "zucchini",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "zucchini",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "zucchini",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "zucchini",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 1.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "zucchini",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": null,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"eggplant\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"broccoli\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"tomato\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"tomato\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"tomato\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"tomato\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"eggplant\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"broccoli\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"tomato\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"tomato\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"tomato\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"tomato\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"tomato\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"tomato\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\":",
+  "repairs": [
+    "closed truncated JSON",
+    "inferred kind=storage"
+  ],
+  "model": "qwen35-08b",
+  "structured": "json_schema",
+  "elapsed_s": 93.04,
+  "usage": {
+    "completion_tokens": 2094,
+    "prompt_tokens": 2079,
+    "total_tokens": 4173
+  },
+  "mode": "auto",
+  "image": "fridge-08.jpg",
+  "scene": {
+    "seen": "A clear plastic container filled with vegetables including eggplants, zucchini, broccoli, and tomatoes.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"A clear plastic container filled with vegetables including eggplants, zucchini, broccoli, and tomatoes.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 16.663,
+      "usage": {
+        "completion_tokens": 46,
+        "prompt_tokens": 991,
+        "total_tokens": 1037,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"eggplant\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"broccoli\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"tomato\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"tomato\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"tomato\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"tomato\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"eggplant\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"broccoli\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"tomato\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"tomato\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"tomato\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"tomato\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"tomato\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"tomato\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 1,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\":",
+      "structured": "json_schema",
+      "elapsed_s": 76.377,
+      "usage": {
+        "completion_tokens": 2048,
+        "prompt_tokens": 1088,
+        "total_tokens": 3136,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T10:56:43.527326Z"
+}

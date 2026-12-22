@@ -1,0 +1,86 @@
+{
+  "inventory": {
+    "location": "pantry",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "plastic bags",
+            "quantity": 3,
+            "unit": "count",
+            "shelf_life_days": 365,
+            "cost": null,
+            "bbox": {"x0": 140, "y0": 100, "x1": 630, "y1": 350}
+          },
+          {
+            "name": "tin",
+            "quantity": 1,
+            "unit": "item",
+            "shelf_life_days": 365,
+            "cost": null,
+            "bbox": {"x0": 150, "y0": 350, "x1": 630, "y1": 510}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "oil",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 365,
+            "cost": null,
+            "bbox": {"x0": 150, "y0": 510, "x1": 250, "y1": 770}
+          },
+          {
+            "name": "spice",
+            "quantity": 1,
+            "unit": "can",
+            "shelf_life_days": 365,
+            "cost": null,
+            "bbox": {"x0": 250, "y0": 510, "x1": 350, "y1": 770}
+          },
+          {
+            "name": "spice",
+            "quantity": 1,
+            "unit": "can",
+            "shelf_life_days": 365,
+            "cost": null,
+            "bbox": {"x0": 350, "y0": 510, "x1": 450, "y1": 770}
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "bottle",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 365,
+            "cost": null,
+            "bbox": {"x0": 150, "y0": 770, "x1": 250, "y1": 990}
+          },
+          {
+            "name": "spice",
+            "quantity": 1,
+            "unit": "can",
+            "shelf_life_days": 365,
+            "cost": null,
+            "bbox": {"x0": 250, "y0": 770, "x1": 350, "y1": 990}
+          },
+          {
+            "name": "bag",
+            "quantity": 1,
+            "unit": "bag",
+            "shelf_life_days": 365,
+            "cost": null,
+            "bbox": {"x0": 350, "y0": 770, "x1": 630, "y1": 990}
+          }
+        ]
+      }
+    ]
+  }
+}

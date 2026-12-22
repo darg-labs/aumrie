@@ -1,0 +1,238 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "butter",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken breast",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken leg",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken thigh",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken wing",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken skin",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken fat",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken bone",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken egg",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken egg white",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken egg yolk",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken eggshell",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken meat",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken fat",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken bone",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken egg",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken egg white",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken egg yolk",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken eggshell",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken meat",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken fat",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken bone",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken egg",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken egg white",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken egg yolk",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken eggshell",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken meat",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken fat",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken bone",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken egg",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken egg white",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken egg yolk",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken eggshell",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken meat",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken fat",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken bone",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken egg",
+            "quantity": 1,
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "chicken egg white",
+           

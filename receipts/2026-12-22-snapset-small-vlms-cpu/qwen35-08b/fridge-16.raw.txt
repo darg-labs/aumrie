@@ -1,0 +1,234 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "Corona Extra beer",
+            "quantity": 1,

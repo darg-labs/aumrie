@@ -1,0 +1,144 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "canned goods",
+            "quantity": 3,
+            "unit": "cans",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 1.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 100,
+              "y0": 100,
+              "x1": 350,
+              "y1": 200
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf (top)",
+        "items": [
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "block",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 3.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 370,
+              "y0": 100,
+              "x1": 550,
+              "y1": 200
+            }
+          },
+          {
+            "name": "jars/containers",
+            "quantity": 5,
+            "unit": "units",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 1.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 550,
+              "y0": 100,
+              "x1": 750,
+              "y1": 200
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf (bottom)",
+        "items": [
+          {
+            "name": "eggs",
+            "quantity": 6,
+            "unit": "count",
+            "shelf_life_days": 7,
+            "cost": {
+              "amount": 2.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 100,
+              "y0": 210,
+              "x1": 350,
+              "y1": 310
+            }
+          },
+          {
+            "name": "butter",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {
+              "amount": 4.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 370,
+              "y0": 210,
+              "x1": 550,
+              "y1": 310
+            }
+          }
+        ]
+      },
+      {
+        "name": "freezer section",
+        "items": [
+          {
+            "name": "vegetables",
+            "quantity": 1,
+            "unit": "mixed",
+            "shelf_life_days": 90,
+            "cost": {
+              "amount": 5.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 370,
+              "y0": 320,
+              "x1": 550,
+              "y1": 420
+            }
+          }
+        ]
+      },
+      {
+        "name": "door/drawer area (bottom)",
+        "items": [
+          {
+            "name": "prepared food",
+            "quantity": 1,
+            "unit": "basket",
+            "shelf_life_days": 3,
+            "cost": {
+              "amount": 2.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 100,
+              "y0": 420,
+              "x1": 350,
+              "y1": 520
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

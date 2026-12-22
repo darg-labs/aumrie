@@ -1,0 +1,236 @@
+{
+  "inventory": {
+    "location": "pantry",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "plant",
+            "quantity": 1,
+            "unit": "plant",
+            "shelf_life_days": 365,
+            "cost": {"amount": 15.0, "currency": "GBP"}
+          },
+          {
+            "name": "bucket",
+            "quantity": 1,
+            "unit": "bucket",
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "fruit",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 18.0, "currency": "GBP"}
+          },
+          {
+            "name": "bottles",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "bottles",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          },
+          {
+            "name": "bottles",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          },
+          {
+            "name": "bottles",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          },
+          {
+            "name": "bottles",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          },
+          {
+            "name": "bottles",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          },
+          {
+            "name": "bottles",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          },
+          {
+            "name": "bottles",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          },
+          {
+            "name": "bottles",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          },
+          {
+            "name": "bottles",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          },
+          {
+            "name": "bottles",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          },
+          {
+            "name": "bottles",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          },
+          {
+            "name": "bottles",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          },
+          {
+            "name": "bottles",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          },
+          {
+            "name": "bottles",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          },
+          {
+            "name": "bottles",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          },
+          {
+            "name": "bottles",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          },
+          {
+            "name": "bottles",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          },
+          {
+            "name": "bottles",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          },
+          {
+            "name": "bottles",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          },
+          {
+            "name": "bottles",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          },
+          {
+            "name": "bottles",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          },
+          {
+            "name": "bottles",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          },
+          {
+            "name": "bottles",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          },
+          {
+            "name": "bottles",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          },
+          {
+            "name": "bottles",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          },
+          {
+            "name": "bottles",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          },
+          {
+            "name": "bottles",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 12.0, "currency": "GBP"}
+          },
+          {
+            "name": "

@@ -1,0 +1,44 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "fish",
+            "quantity": 1,
+            "unit": "piece",
+            "shelf_life_days": 2,
+            "cost": {
+              "amount": 5.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 285,
+              "y0": 150,
+              "x1": 680,
+              "y1": 810
+            }
+          },
+          {
+            "name": "frozen food bag",
+            "quantity": 1,
+            "unit": "bag",
+            "shelf_life_days": 90,
+            "cost": {
+              "amount": 3.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 510,
+              "y0": 100,
+              "x1": 750,
+              "y1": 350
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

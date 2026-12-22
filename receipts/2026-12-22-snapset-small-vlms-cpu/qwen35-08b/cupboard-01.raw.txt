@@ -1,0 +1,245 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },

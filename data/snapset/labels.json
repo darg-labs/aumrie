@@ -1,0 +1,2174 @@
+[
+  {
+    "id": "fridge-01",
+    "kind": "storage",
+    "location": "fridge",
+    "items": [
+      {
+        "name": "yogurt",
+        "aliases": [
+          "yoghurt",
+          "yogurt cups",
+          "greek yogurt"
+        ],
+        "count": null
+      },
+      {
+        "name": "juice",
+        "aliases": [
+          "fruit juice",
+          "juice carton",
+          "pineapple juice",
+          "orange juice"
+        ],
+        "count": 1
+      },
+      {
+        "name": "leftovers",
+        "aliases": [
+          "pot of food",
+          "cooking pot",
+          "cooked food"
+        ],
+        "count": 1
+      }
+    ],
+    "uncertain": [
+      "eggs",
+      "tortillas",
+      "coffee creamer",
+      "frozen meals",
+      "butter",
+      "lemon juice",
+      "Pepsi 12-packs (on top of the fridge, outside it)",
+      "bagged produce in crisper"
+    ],
+    "notes": "side-by-side fridge-freezer, both doors open, door shelves visible, fairly sparse"
+  },
+  {
+    "id": "fridge-02",
+    "kind": "storage",
+    "location": "fridge",
+    "items": [
+      {
+        "name": "fish",
+        "aliases": [
+          "carp",
+          "smoked fish",
+          "whole fish"
+        ],
+        "count": 1
+      },
+      {
+        "name": "eggs",
+        "aliases": [
+          "egg carton"
+        ],
+        "count": null
+      },
+      {
+        "name": "pickled herring",
+        "aliases": [
+          "herring",
+          "matjes",
+          "fish fillets",
+          "herring fillets"
+        ],
+        "count": 1
+      }
+    ],
+    "uncertain": [
+      "item wrapped in plastic bag"
+    ],
+    "notes": "close-up of one shelf: fish on a plate, egg carton, herring pack below"
+  },
+  {
+    "id": "fridge-03",
+    "kind": "storage",
+    "location": "fridge",
+    "items": [
+      {
+        "name": "butter",
+        "aliases": [
+          "salted butter"
+        ],
+        "count": 1
+      },
+      {
+        "name": "cheese",
+        "aliases": [
+          "cheese slices",
+          "sliced cheese"
+        ],
+        "count": null
+      },
+      {
+        "name": "ketchup",
+        "aliases": [
+          "tomato sauce",
+          "tomato ketchup"
+        ],
+        "count": null
+      },
+      {
+        "name": "crushed garlic",
+        "aliases": [
+          "garlic",
+          "minced garlic",
+          "garlic paste"
+        ],
+        "count": 1
+      }
+    ],
+    "uncertain": [
+      "mayonnaise",
+      "squeeze-bottle sauces",
+      "yogurt",
+      "salad dressing",
+      "dark sauce bottle",
+      "jar on door shelf"
+    ],
+    "notes": "door shelves only: dairy compartment, condiments and sauce bottles"
+  },
+  {
+    "id": "fridge-04",
+    "kind": "storage",
+    "location": "fridge",
+    "items": [
+      {
+        "name": "beer",
+        "aliases": [
+          "beer bottles",
+          "bottled beer",
+          "lager"
+        ],
+        "count": null
+      }
+    ],
+    "uncertain": [],
+    "notes": "drinks-only fridge packed with bottled beer on every shelf"
+  },
+  {
+    "id": "fridge-05",
+    "kind": "storage",
+    "location": "fridge",
+    "items": [
+      {
+        "name": "sour cream",
+        "aliases": [
+          "light sour cream",
+          "cream"
+        ],
+        "count": 1
+      },
+      {
+        "name": "salsa",
+        "aliases": [
+          "tomato salsa",
+          "chunky salsa"
+        ],
+        "count": 1
+      },
+      {
+        "name": "eggs",
+        "aliases": [
+          "egg carton"
+        ],
+        "count": null
+      },
+      {
+        "name": "cooked meat",
+        "aliases": [
+          "leftover meat",
+          "roast meat",
+          "barbecued meat",
+          "grilled meat"
+        ],
+        "count": 1
+      },
+      {
+        "name": "leftovers",
+        "aliases": [
+          "covered dishes",
+          "plastic-wrapped dishes",
+          "prepared food"
+        ],
+        "count": null
+      }
+    ],
+    "uncertain": [
+      "pastries",
+      "potato salad",
+      "Christmas puddings",
+      "mayonnaise",
+      "jam",
+      "sauce bottles",
+      "drink bottles"
+    ],
+    "notes": "very cluttered, many plastic-wrapped dishes, sauces on lower shelf"
+  },
+  {
+    "id": "fridge-06",
+    "kind": "storage",
+    "location": "fridge",
+    "items": [
+      {
+        "name": "watermelon",
+        "aliases": [
+          "melon"
+        ],
+        "count": 1
+      },
+      {
+        "name": "papaya",
+        "aliases": [
+          "papayas",
+          "pawpaw"
+        ],
+        "count": null
+      },
+      {
+        "name": "cucumbers",
+        "aliases": [
+          "cucumber"
+        ],
+        "count": null
+      },
+      {
+        "name": "oranges",
+        "aliases": [
+          "orange",
+          "citrus",
+          "mandarins"
+        ],
+        "count": null
+      },
+      {
+        "name": "bottled water",
+        "aliases": [
+          "water",
+          "water bottles"
+        ],
+        "count": null
+      },
+      {
+        "name": "tomatoes",
+        "aliases": [
+          "tomato"
+        ],
+        "count": null
+      },
+      {
+        "name": "fresh herbs",
+        "aliases": [
+          "parsley",
+          "coriander",
+          "cilantro",
+          "herbs"
+        ],
+        "count": null
+      }
+    ],
+    "uncertain": [
+      "red-capped bottle",
+      "carrots"
+    ],
+    "notes": "tidy fridge with fruit, vegetables and water bottles; crisper drawer visible"
+  },
+  {
+    "id": "fridge-07",
+    "kind": "storage",
+    "location": "fridge",
+    "items": [
+      {
+        "name": "eggs",
+        "aliases": [
+          "egg carton"
+        ],
+        "count": null
+      },
+      {
+        "name": "cherry tomatoes",
+        "aliases": [
+          "grape tomatoes",
+          "tomatoes"
+        ],
+        "count": null
+      },
+      {
+        "name": "spinach",
+        "aliases": [
+          "baby spinach",
+          "salad leaves",
+          "greens"
+        ],
+        "count": null
+      },
+      {
+        "name": "baby carrots",
+        "aliases": [
+          "carrots"
+        ],
+        "count": null
+      },
+      {
+        "name": "milk",
+        "aliases": [
+          "milk carton"
+        ],
+        "count": 1
+      },
+      {
+        "name": "juice",
+        "aliases": [
+          "orange juice",
+          "grapefruit juice",
+          "fruit juice"
+        ],
+        "count": 2
+      },
+      {
+        "name": "eggplant",
+        "aliases": [
+          "aubergine",
+          "eggplants"
+        ],
+        "count": 2
+      },
+      {
+        "name": "zucchini",
+        "aliases": [
+          "courgette",
+          "zucchinis"
+        ],
+        "count": null
+      },
+      {
+        "name": "lemon",
+        "aliases": [
+          "lemons"
+        ],
+        "count": 1
+      },
+      {
+        "name": "limes",
+        "aliases": [
+          "lime"
+        ],
+        "count": null
+      },
+      {
+        "name": "kiwi",
+        "aliases": [
+          "kiwifruit"
+        ],
+        "count": 1
+      },
+      {
+        "name": "oranges",
+        "aliases": [
+          "grapefruit",
+          "citrus"
+        ],
+        "count": 2
+      }
+    ],
+    "uncertain": [
+      "cheese (top left, in packaging)",
+      "cucumber"
+    ],
+    "notes": "tidy fridge, shelf plus two crisper drawers, close view"
+  },
+  {
+    "id": "fridge-08",
+    "kind": "storage",
+    "location": "fridge",
+    "items": [
+      {
+        "name": "eggplant",
+        "aliases": [
+          "aubergine",
+          "eggplants"
+        ],
+        "count": 2
+      },
+      {
+        "name": "zucchini",
+        "aliases": [
+          "courgette",
+          "zucchinis"
+        ],
+        "count": 2
+      },
+      {
+        "name": "broccoli",
+        "aliases": [],
+        "count": 1
+      },
+      {
+        "name": "tomatoes",
+        "aliases": [
+          "vine tomatoes",
+          "tomatoes on the vine",
+          "tomato"
+        ],
+        "count": null
+      },
+      {
+        "name": "carrots",
+        "aliases": [
+          "baby carrots"
+        ],
+        "count": null
+      }
+    ],
+    "uncertain": [],
+    "notes": "close-up of one crisper drawer of vegetables"
+  },
+  {
+    "id": "fridge-09",
+    "kind": "storage",
+    "location": "fridge",
+    "items": [
+      {
+        "name": "juice",
+        "aliases": [
+          "fruit drink",
+          "V8 Splash",
+          "juice drink"
+        ],
+        "count": 1
+      },
+      {
+        "name": "sweet chili sauce",
+        "aliases": [
+          "chili sauce",
+          "chilli sauce"
+        ],
+        "count": 1
+      },
+      {
+        "name": "milk",
+        "aliases": [
+          "skim milk",
+          "milk jug",
+          "gallon of milk"
+        ],
+        "count": 3
+      },
+      {
+        "name": "cooking oil",
+        "aliases": [
+          "canola oil",
+          "vegetable oil",
+          "oil"
+        ],
+        "count": 2
+      },
+      {
+        "name": "leftovers",
+        "aliases": [
+          "pot of food",
+          "foil-covered pot"
+        ],
+        "count": 1
+      }
+    ],
+    "uncertain": [
+      "salad dressing",
+      "amber bottle (tea or syrup)",
+      "lettuce",
+      "items on top shelf"
+    ],
+    "notes": "HDR-processed photo, two shelves, oil and milk jugs"
+  },
+  {
+    "id": "fridge-10",
+    "kind": "storage",
+    "location": "fridge",
+    "items": [
+      {
+        "name": "eggs",
+        "aliases": [
+          "duck eggs",
+          "goose eggs",
+          "egg"
+        ],
+        "count": null
+      }
+    ],
+    "uncertain": [
+      "items on shelves behind (blurred)"
+    ],
+    "notes": "door egg shelf close-up with large mixed eggs; interior blurred"
+  },
+  {
+    "id": "fridge-11",
+    "kind": "storage",
+    "location": "fridge",
+    "items": [
+      {
+        "name": "milk",
+        "aliases": [
+          "skimmed milk",
+          "milk carton"
+        ],
+        "count": null
+      }
+    ],
+    "uncertain": [
+      "chocolate spread",
+      "chocolate syrup",
+      "snack cakes",
+      "deli-paper package",
+      "cheese",
+      "tomatoes",
+      "cured meat",
+      "Parmalat cartons",
+      "plastic containers",
+      "cream"
+    ],
+    "notes": "cluttered, warm lighting, many partly readable Italian packages"
+  },
+  {
+    "id": "fridge-12",
+    "kind": "storage",
+    "location": "fridge",
+    "items": [
+      {
+        "name": "mustard",
+        "aliases": [
+          "yellow mustard"
+        ],
+        "count": 1
+      },
+      {
+        "name": "mayonnaise",
+        "aliases": [
+          "mayo"
+        ],
+        "count": 1
+      },
+      {
+        "name": "ketchup",
+        "aliases": [
+          "tomato ketchup"
+        ],
+        "count": 1
+      },
+      {
+        "name": "soy sauce",
+        "aliases": [
+          "soya sauce"
+        ],
+        "count": 1
+      },
+      {
+        "name": "hot sauce",
+        "aliases": [
+          "chili sauce",
+          "chile sauce"
+        ],
+        "count": null
+      },
+      {
+        "name": "steak sauce",
+        "aliases": [
+          "A1 sauce",
+          "A.1."
+        ],
+        "count": 1
+      },
+      {
+        "name": "leftovers",
+        "aliases": [
+          "food containers",
+          "takeout containers",
+          "plastic containers"
+        ],
+        "count": null
+      }
+    ],
+    "uncertain": [
+      "jalapeño peppers",
+      "gallon jug (milk or juice)",
+      "coffee creamer",
+      "eggs",
+      "Worcestershire sauce",
+      "salad dressings",
+      "barbecue sauce",
+      "canned drinks",
+      "pickles",
+      "salsa",
+      "yogurt tubs"
+    ],
+    "notes": "French-door fridge, both doors open, many condiments on door shelves"
+  },
+  {
+    "id": "fridge-13",
+    "kind": "storage",
+    "location": "fridge",
+    "items": [
+      {
+        "name": "milk",
+        "aliases": [
+          "UHT milk",
+          "whole milk",
+          "milk carton"
+        ],
+        "count": 1
+      },
+      {
+        "name": "ketchup",
+        "aliases": [
+          "curry ketchup",
+          "spicy ketchup"
+        ],
+        "count": 1
+      }
+    ],
+    "uncertain": [
+      "squeeze-bottle sauce",
+      "wine or vinegar bottles",
+      "jars on door",
+      "brown jar (coffee?)",
+      "dark tin"
+    ],
+    "notes": "sparse fridge, door open, labelled butter and cheese compartments"
+  },
+  {
+    "id": "fridge-14",
+    "kind": "storage",
+    "location": "fridge",
+    "items": [
+      {
+        "name": "beer",
+        "aliases": [
+          "beer cans",
+          "beer bottles"
+        ],
+        "count": null
+      },
+      {
+        "name": "cola",
+        "aliases": [
+          "coke",
+          "soda",
+          "soft drink",
+          "Coca-Cola"
+        ],
+        "count": null
+      },
+      {
+        "name": "orange juice",
+        "aliases": [
+          "juice"
+        ],
+        "count": 1
+      },
+      {
+        "name": "sausages",
+        "aliases": [
+          "hot dogs",
+          "frankfurters",
+          "wieners"
+        ],
+        "count": null
+      },
+      {
+        "name": "bottled water",
+        "aliases": [
+          "water",
+          "mineral water"
+        ],
+        "count": null
+      }
+    ],
+    "uncertain": [
+      "wine",
+      "flavoured water",
+      "red squeeze bottles",
+      "tarragon mustard",
+      "aperitif (Aperol)",
+      "snack packets"
+    ],
+    "notes": "party fridge, mostly drinks, door shelves full of bottles"
+  },
+  {
+    "id": "fridge-15",
+    "kind": "storage",
+    "location": "fridge",
+    "items": [
+      {
+        "name": "maple syrup",
+        "aliases": [
+          "syrup"
+        ],
+        "count": 1
+      },
+      {
+        "name": "lemons",
+        "aliases": [
+          "lemon"
+        ],
+        "count": 10
+      },
+      {
+        "name": "limes",
+        "aliases": [
+          "lime"
+        ],
+        "count": 6
+      }
+    ],
+    "uncertain": [],
+    "notes": "nearly empty fridge: maple syrup and loose lemons and limes"
+  },
+  {
+    "id": "fridge-16",
+    "kind": "storage",
+    "location": "fridge",
+    "items": [
+      {
+        "name": "beer",
+        "aliases": [
+          "beer bottles",
+          "beer cases",
+          "Corona",
+          "ale"
+        ],
+        "count": null
+      },
+      {
+        "name": "baking soda",
+        "aliases": [
+          "bicarbonate of soda",
+          "sodium bicarbonate"
+        ],
+        "count": 1
+      }
+    ],
+    "uncertain": [
+      "milk jug"
+    ],
+    "notes": "mostly beer: two six-packs and two 12-bottle cases"
+  },
+  {
+    "id": "fridge-17",
+    "kind": "storage",
+    "location": "fridge",
+    "items": [
+      {
+        "name": "oranges",
+        "aliases": [
+          "orange",
+          "mandarins",
+          "tangerines"
+        ],
+        "count": null
+      },
+      {
+        "name": "apples",
+        "aliases": [
+          "apple",
+          "green apples",
+          "red apples"
+        ],
+        "count": null
+      },
+      {
+        "name": "carrots",
+        "aliases": [
+          "carrot"
+        ],
+        "count": null
+      },
+      {
+        "name": "zucchini",
+        "aliases": [
+          "courgette",
+          "zucchinis",
+          "squash"
+        ],
+        "count": null
+      },
+      {
+        "name": "cucumbers",
+        "aliases": [
+          "cucumber"
+        ],
+        "count": null
+      },
+      {
+        "name": "eggplant",
+        "aliases": [
+          "aubergine"
+        ],
+        "count": 1
+      }
+    ],
+    "uncertain": [
+      "bottles",
+      "plastic food container",
+      "greens in plastic bag"
+    ],
+    "notes": "crisper drawers open, fruit and vegetables"
+  },
+  {
+    "id": "fridge-18",
+    "kind": "storage",
+    "location": "fridge",
+    "items": [
+      {
+        "name": "cookies",
+        "aliases": [
+          "Oreos",
+          "biscuits",
+          "Oreo cookies"
+        ],
+        "count": null
+      },
+      {
+        "name": "yogurt",
+        "aliases": [
+          "yoghurt",
+          "strawberry yogurt"
+        ],
+        "count": 1
+      },
+      {
+        "name": "orange soda",
+        "aliases": [
+          "orange drink",
+          "soft drink",
+          "soda",
+          "orange juice"
+        ],
+        "count": 5
+      },
+      {
+        "name": "bottled water",
+        "aliases": [
+          "water",
+          "water bottles"
+        ],
+        "count": null
+      }
+    ],
+    "uncertain": [
+      "margarine or butter tub",
+      "sliced ham",
+      "tomato in bag"
+    ],
+    "notes": "hotel-room style fridge, door open, drinks and Oreo boxes"
+  },
+  {
+    "id": "fridge-19",
+    "kind": "storage",
+    "location": "fridge",
+    "items": [
+      {
+        "name": "soju",
+        "aliases": [
+          "Korean liquor",
+          "liquor",
+          "alcohol"
+        ],
+        "count": 4
+      },
+      {
+        "name": "ginger beer",
+        "aliases": [
+          "soft drink",
+          "soda"
+        ],
+        "count": 1
+      },
+      {
+        "name": "soy sauce",
+        "aliases": [
+          "soya sauce"
+        ],
+        "count": 1
+      },
+      {
+        "name": "balsamic vinegar",
+        "aliases": [
+          "vinegar"
+        ],
+        "count": 1
+      }
+    ],
+    "uncertain": [],
+    "notes": "single door shelf seen from the front; drinks and two condiments"
+  },
+  {
+    "id": "fridge-20",
+    "kind": "storage",
+    "location": "fridge",
+    "items": [
+      {
+        "name": "yogurt",
+        "aliases": [
+          "greek yogurt",
+          "yoghurt",
+          "pressed yogurt"
+        ],
+        "count": 1
+      },
+      {
+        "name": "cream cheese",
+        "aliases": [
+          "Philadelphia",
+          "smoked salmon cream cheese"
+        ],
+        "count": 1
+      },
+      {
+        "name": "crème fraîche",
+        "aliases": [
+          "creme fraiche",
+          "sour cream",
+          "cream"
+        ],
+        "count": 1
+      },
+      {
+        "name": "cranberries",
+        "aliases": [
+          "fresh cranberries"
+        ],
+        "count": 1
+      }
+    ],
+    "uncertain": [
+      "eggs",
+      "can (raisin product)",
+      "jar (pesto?)",
+      "bagged items on lower shelf"
+    ],
+    "notes": "close-up of one shelf of dairy"
+  },
+  {
+    "id": "fridge-21",
+    "kind": "storage",
+    "location": "fridge",
+    "items": [
+      {
+        "name": "beer",
+        "aliases": [
+          "beer pack",
+          "lager"
+        ],
+        "count": 1
+      },
+      {
+        "name": "milk",
+        "aliases": [
+          "milk carton"
+        ],
+        "count": 1
+      },
+      {
+        "name": "eggs",
+        "aliases": [
+          "egg box"
+        ],
+        "count": 1
+      }
+    ],
+    "uncertain": [
+      "pasta sauce jars",
+      "salad dressing",
+      "barbecue sauce",
+      "sardine tin",
+      "butter",
+      "bottled water",
+      "yogurt",
+      "ukulele (non-food)",
+      "carrier bag"
+    ],
+    "notes": "door open, small image, many small unreadable items; a ukulele inside"
+  },
+  {
+    "id": "fridge-22",
+    "kind": "storage",
+    "location": "fridge",
+    "items": [
+      {
+        "name": "milk",
+        "aliases": [
+          "milk jug",
+          "gallon of milk"
+        ],
+        "count": 2
+      }
+    ],
+    "uncertain": [],
+    "notes": "door shelf close-up with two gallon milk jugs"
+  },
+  {
+    "id": "fridge-23",
+    "kind": "storage",
+    "location": "fridge",
+    "items": [
+      {
+        "name": "green tea",
+        "aliases": [
+          "tea",
+          "iced tea",
+          "bottled tea",
+          "ocha"
+        ],
+        "count": 5
+      }
+    ],
+    "uncertain": [
+      "drink carton with straw",
+      "ice pack"
+    ],
+    "notes": "mini-fridge door: bottled green tea"
+  },
+  {
+    "id": "fridge-24",
+    "kind": "storage",
+    "location": "fridge",
+    "items": [
+      {
+        "name": "eggs",
+        "aliases": [
+          "egg"
+        ],
+        "count": null
+      },
+      {
+        "name": "mustard",
+        "aliases": [
+          "yellow mustard"
+        ],
+        "count": 1
+      },
+      {
+        "name": "olives",
+        "aliases": [
+          "green olives"
+        ],
+        "count": null
+      },
+      {
+        "name": "oranges",
+        "aliases": [
+          "orange",
+          "mandarins",
+          "clementines"
+        ],
+        "count": null
+      },
+      {
+        "name": "limes",
+        "aliases": [
+          "lime"
+        ],
+        "count": null
+      },
+      {
+        "name": "hot sauce",
+        "aliases": [
+          "sriracha",
+          "chili sauce"
+        ],
+        "count": 1
+      },
+      {
+        "name": "leftovers",
+        "aliases": [
+          "food containers",
+          "plastic containers"
+        ],
+        "count": null
+      }
+    ],
+    "uncertain": [
+      "lemons",
+      "bananas",
+      "coffee creamer",
+      "tortillas",
+      "mozzarella or dough balls",
+      "salad greens",
+      "yogurt cups",
+      "green bottle (soy sauce or wine)",
+      "jam jars"
+    ],
+    "notes": "large French-door fridge, both doors open, tidy and well stocked"
+  },
+  {
+    "id": "fridge-25",
+    "kind": "storage",
+    "location": "fridge",
+    "items": [
+      {
+        "name": "eggs",
+        "aliases": [
+          "egg"
+        ],
+        "count": null
+      },
+      {
+        "name": "cheddar cheese",
+        "aliases": [
+          "cheese",
+          "mild cheddar"
+        ],
+        "count": 1
+      },
+      {
+        "name": "lettuce",
+        "aliases": [
+          "butter lettuce",
+          "salad",
+          "greens"
+        ],
+        "count": 1
+      },
+      {
+        "name": "pineapple",
+        "aliases": [
+          "cut pineapple",
+          "pineapple spears"
+        ],
+        "count": 1
+      }
+    ],
+    "uncertain": [
+      "kefir or drinkable yogurt",
+      "green juice",
+      "bread",
+      "containers of green sauce",
+      "cheese ball",
+      "yogurt tub"
+    ],
+    "notes": "close view of one shelf, tidy"
+  },
+  {
+    "id": "freezer-01",
+    "kind": "storage",
+    "location": "freezer",
+    "items": [
+      {
+        "name": "frozen berries",
+        "aliases": [
+          "mixed berries",
+          "berries",
+          "frozen fruit"
+        ],
+        "count": 1
+      },
+      {
+        "name": "salmon",
+        "aliases": [
+          "salmon fillets",
+          "fish"
+        ],
+        "count": null
+      }
+    ],
+    "uncertain": [
+      "ice cube tray (non-food)",
+      "frozen meal bag",
+      "plastic-wrapped item",
+      "red bag"
+    ],
+    "notes": "freezer compartment, two shelves"
+  },
+  {
+    "id": "freezer-02",
+    "kind": "storage",
+    "location": "freezer",
+    "items": [
+      {
+        "name": "frozen meals",
+        "aliases": [
+          "ready meals",
+          "frozen dinners",
+          "pork chop rice"
+        ],
+        "count": null
+      },
+      {
+        "name": "chrysanthemum tea",
+        "aliases": [
+          "tea drink",
+          "drink carton",
+          "juice box"
+        ],
+        "count": 1
+      },
+      {
+        "name": "canned fish",
+        "aliases": [
+          "tinned fish",
+          "canned food"
+        ],
+        "count": 1
+      }
+    ],
+    "uncertain": [
+      "yellow packages (frozen dumplings?)",
+      "green-and-white packages",
+      "takeaway container",
+      "bowls",
+      "ice cube maker (non-food)"
+    ],
+    "notes": "freezer compartment of a fridge-freezer with ice cube maker"
+  },
+  {
+    "id": "freezer-03",
+    "kind": "storage",
+    "location": "freezer",
+    "items": [
+      {
+        "name": "frozen peas",
+        "aliases": [
+          "peas",
+          "green peas"
+        ],
+        "count": null
+      },
+      {
+        "name": "red cabbage",
+        "aliases": [
+          "frozen red cabbage"
+        ],
+        "count": 1
+      },
+      {
+        "name": "bread",
+        "aliases": [
+          "loaves",
+          "bread rolls"
+        ],
+        "count": null
+      },
+      {
+        "name": "mascarpone",
+        "aliases": [
+          "cream cheese"
+        ],
+        "count": 1
+      },
+      {
+        "name": "tiramisu",
+        "aliases": [
+          "ice cream",
+          "dessert"
+        ],
+        "count": 1
+      }
+    ],
+    "uncertain": [
+      "dumplings",
+      "frozen raspberries in containers",
+      "dill",
+      "butter",
+      "spinach boxes"
+    ],
+    "notes": "chest freezer from above, three wire baskets, well organised"
+  },
+  {
+    "id": "pantry-01",
+    "kind": "storage",
+    "location": "pantry",
+    "items": [
+      {
+        "name": "coconut flour",
+        "aliases": [
+          "flour"
+        ],
+        "count": 1
+      },
+      {
+        "name": "chia seeds",
+        "aliases": [
+          "chia",
+          "seeds"
+        ],
+        "count": 1
+      },
+      {
+        "name": "pasta",
+        "aliases": [
+          "fusilli"
+        ],
+        "count": 1
+      }
+    ],
+    "uncertain": [
+      "coarse salt or coconut chips",
+      "dark seeds",
+      "empty jars"
+    ],
+    "notes": "open shelf of glass jars, several empty"
+  },
+  {
+    "id": "pantry-02",
+    "kind": "storage",
+    "location": "pantry",
+    "items": [
+      {
+        "name": "tapioca flour",
+        "aliases": [
+          "tapioca starch",
+          "flour"
+        ],
+        "count": 1
+      },
+      {
+        "name": "pesto",
+        "aliases": [],
+        "count": 1
+      },
+      {
+        "name": "ranch dressing",
+        "aliases": [
+          "salad dressing"
+        ],
+        "count": 1
+      },
+      {
+        "name": "canned mushrooms",
+        "aliases": [
+          "mushrooms"
+        ],
+        "count": 1
+      },
+      {
+        "name": "salt",
+        "aliases": [],
+        "count": 1
+      },
+      {
+        "name": "mayonnaise",
+        "aliases": [
+          "Kewpie",
+          "mayo"
+        ],
+        "count": 1
+      },
+      {
+        "name": "stock cubes",
+        "aliases": [
+          "bouillon",
+          "OXO",
+          "beef stock"
+        ],
+        "count": 1
+      },
+      {
+        "name": "gravy mix",
+        "aliases": [
+          "gravy"
+        ],
+        "count": 1
+      }
+    ],
+    "uncertain": [
+      "coconut milk",
+      "wine pouches",
+      "pickles",
+      "chilli sauce",
+      "canned food",
+      "jars of spices",
+      "colander (non-food)",
+      "snack packets"
+    ],
+    "notes": "very cluttered corner pantry, many unreadable items"
+  },
+  {
+    "id": "pantry-03",
+    "kind": "storage",
+    "location": "pantry",
+    "items": [
+      {
+        "name": "canned food",
+        "aliases": [
+          "canned goods",
+          "cans",
+          "tins"
+        ],
+        "count": null
+      },
+      {
+        "name": "snack cakes",
+        "aliases": [
+          "Nutty Bars",
+          "snacks"
+        ],
+        "count": 1
+      }
+    ],
+    "uncertain": [
+      "bottled drinks (case on floor)",
+      "cereal box",
+      "crackers",
+      "produce on top shelves",
+      "paper towels (non-food)",
+      "cleaning sprays (non-food)",
+      "plant (non-food)"
+    ],
+    "notes": "walk-in pantry seen from the door, mixed food and household items, small details"
+  },
+  {
+    "id": "pantry-04",
+    "kind": "storage",
+    "location": "pantry",
+    "items": [
+      {
+        "name": "preserved fruit",
+        "aliases": [
+          "canned fruit",
+          "bottled fruit",
+          "compote",
+          "fruit jars"
+        ],
+        "count": null
+      },
+      {
+        "name": "jam",
+        "aliases": [
+          "preserves",
+          "jelly"
+        ],
+        "count": null
+      },
+      {
+        "name": "preserved cherries",
+        "aliases": [
+          "cherries",
+          "bottled cherries"
+        ],
+        "count": null
+      },
+      {
+        "name": "preserved plums",
+        "aliases": [
+          "plums",
+          "bottled plums"
+        ],
+        "count": null
+      }
+    ],
+    "uncertain": [
+      "pale fruit wedges (apples or pears)",
+      "orange preserves (apricots or peaches)",
+      "meat spread jars",
+      "empty jars"
+    ],
+    "notes": "cellar shelves of home-made preserves in jars"
+  },
+  {
+    "id": "pantry-05",
+    "kind": "storage",
+    "location": "pantry",
+    "items": [
+      {
+        "name": "canned food",
+        "aliases": [
+          "canned goods",
+          "cans",
+          "tins",
+          "canned vegetables"
+        ],
+        "count": null
+      },
+      {
+        "name": "sugar",
+        "aliases": [],
+        "count": 1
+      },
+      {
+        "name": "gelatin dessert",
+        "aliases": [
+          "Jell-O",
+          "jelly"
+        ],
+        "count": null
+      },
+      {
+        "name": "cooking oil",
+        "aliases": [
+          "vegetable oil",
+          "oil"
+        ],
+        "count": 1
+      },
+      {
+        "name": "bottled water",
+        "aliases": [
+          "water jug",
+          "water"
+        ],
+        "count": 1
+      }
+    ],
+    "uncertain": [
+      "mayonnaise",
+      "pasta",
+      "bread",
+      "spices",
+      "medicines and first-aid items (non-food)",
+      "cleaning products (non-food)",
+      "bowls (non-food)"
+    ],
+    "notes": "built-in pantry cabinet with both doors open, door racks visible, cluttered"
+  },
+  {
+    "id": "cupboard-01",
+    "kind": "storage",
+    "location": "cupboard",
+    "items": [
+      {
+        "name": "boxed meal kit",
+        "aliases": [
+          "Hamburger Helper",
+          "Tuna Helper",
+          "boxed dinner"
+        ],
+        "count": 2
+      },
+      {
+        "name": "canned soup",
+        "aliases": [
+          "soup",
+          "Campbell's soup"
+        ],
+        "count": null
+      },
+      {
+        "name": "Spam",
+        "aliases": [
+          "canned meat",
+          "luncheon meat"
+        ],
+        "count": 1
+      },
+      {
+        "name": "canned peas",
+        "aliases": [
+          "peas",
+          "canned vegetables"
+        ],
+        "count": null
+      },
+      {
+        "name": "canned peas and carrots",
+        "aliases": [
+          "canned vegetables",
+          "peas and carrots"
+        ],
+        "count": 1
+      },
+      {
+        "name": "barbecue sauce",
+        "aliases": [
+          "BBQ sauce"
+        ],
+        "count": 1
+      },
+      {
+        "name": "processed cheese",
+        "aliases": [
+          "Velveeta",
+          "cheese"
+        ],
+        "count": 1
+      },
+      {
+        "name": "canned sausages",
+        "aliases": [
+          "Vienna sausages"
+        ],
+        "count": null
+      },
+      {
+        "name": "canned beans",
+        "aliases": [
+          "black beans",
+          "beans"
+        ],
+        "count": null
+      },
+      {
+        "name": "pasta",
+        "aliases": [
+          "Ronzoni"
+        ],
+        "count": 1
+      },
+      {
+        "name": "seasoning",
+        "aliases": [
+          "Sazón",
+          "spice mix"
+        ],
+        "count": 1
+      },
+      {
+        "name": "dried peas",
+        "aliases": [
+          "split peas",
+          "green peas"
+        ],
+        "count": 1
+      },
+      {
+        "name": "cookies",
+        "aliases": [
+          "Chips Ahoy",
+          "biscuits"
+        ],
+        "count": 1
+      }
+    ],
+    "uncertain": [
+      "lentils or beans bag",
+      "mayonnaise",
+      "canned spinach",
+      "bottle (sauce)"
+    ],
+    "notes": "kitchen cupboard full of canned and boxed goods, labels readable"
+  },
+  {
+    "id": "cupboard-02",
+    "kind": "storage",
+    "location": "cupboard",
+    "items": [
+      {
+        "name": "salt",
+        "aliases": [
+          "table salt"
+        ],
+        "count": 1
+      },
+      {
+        "name": "crushed red pepper",
+        "aliases": [
+          "chili flakes",
+          "red pepper flakes"
+        ],
+        "count": 1
+      },
+      {
+        "name": "chili oil",
+        "aliases": [
+          "hot sauce",
+          "chilli oil"
+        ],
+        "count": 1
+      }
+    ],
+    "uncertain": [
+      "seasoning shaker",
+      "Worcestershire or soy sauce",
+      "oil and vinegar bottles",
+      "paper bag (flour or sugar)",
+      "plastic tub",
+      "kitchen appliance (non-food)",
+      "plastic bags"
+    ],
+    "notes": "HDR-processed, cluttered cupboard with an appliance"
+  },
+  {
+    "id": "cupboard-03",
+    "kind": "storage",
+    "location": "cupboard",
+    "items": [
+      {
+        "name": "brandy",
+        "aliases": [
+          "cognac",
+          "liquor",
+          "spirits"
+        ],
+        "count": 1
+      },
+      {
+        "name": "wine",
+        "aliases": [
+          "red wine",
+          "wine bottle"
+        ],
+        "count": 1
+      },
+      {
+        "name": "rice",
+        "aliases": [],
+        "count": 1
+      },
+      {
+        "name": "buckwheat",
+        "aliases": [
+          "buckwheat groats",
+          "kasha",
+          "grains"
+        ],
+        "count": 1
+      },
+      {
+        "name": "noodles",
+        "aliases": [
+          "pasta",
+          "egg noodles",
+          "pasta nests",
+          "tagliatelle"
+        ],
+        "count": 1
+      }
+    ],
+    "uncertain": [
+      "powder in small jar (spice)",
+      "coconut package",
+      "items on lower shelf"
+    ],
+    "notes": "kitchen cabinet with storage jars and two bottles"
+  },
+  {
+    "id": "cupboard-04",
+    "kind": "storage",
+    "location": "cupboard",
+    "items": [
+      {
+        "name": "oregano",
+        "aliases": [
+          "dried oregano",
+          "spices",
+          "herbs"
+        ],
+        "count": 1
+      },
+      {
+        "name": "parsley",
+        "aliases": [
+          "dried parsley",
+          "spices",
+          "herbs"
+        ],
+        "count": 1
+      },
+      {
+        "name": "sesame seeds",
+        "aliases": [
+          "sesame",
+          "spices"
+        ],
+        "count": 1
+      },
+      {
+        "name": "paprika",
+        "aliases": [
+          "smoked paprika",
+          "spices"
+        ],
+        "count": 1
+      },
+      {
+        "name": "nutmeg",
+        "aliases": [
+          "ground nutmeg",
+          "spices"
+        ],
+        "count": 1
+      },
+      {
+        "name": "ginger",
+        "aliases": [
+          "ground ginger",
+          "spices"
+        ],
+        "count": 1
+      },
+      {
+        "name": "allspice",
+        "aliases": [
+          "ground allspice",
+          "spices"
+        ],
+        "count": 1
+      },
+      {
+        "name": "piri piri seasoning",
+        "aliases": [
+          "peri peri",
+          "spice mix",
+          "spices"
+        ],
+        "count": 1
+      }
+    ],
+    "uncertain": [
+      "microwave (non-food)",
+      "kettle (non-food)"
+    ],
+    "notes": "under-cabinet rack of eight labelled spice jars"
+  },
+  {
+    "id": "cupboard-05",
+    "kind": "storage",
+    "location": "cupboard",
+    "items": [
+      {
+        "name": "canned black beans",
+        "aliases": [
+          "black beans",
+          "canned beans",
+          "beans"
+        ],
+        "count": 2
+      },
+      {
+        "name": "lentils",
+        "aliases": [
+          "brown lentils"
+        ],
+        "count": 1
+      },
+      {
+        "name": "kidney beans",
+        "aliases": [
+          "red beans",
+          "dried beans"
+        ],
+        "count": 1
+      },
+      {
+        "name": "chickpeas",
+        "aliases": [
+          "garbanzo beans",
+          "dried chickpeas"
+        ],
+        "count": 1
+      },
+      {
+        "name": "black tea",
+        "aliases": [
+          "tea",
+          "tea bags"
+        ],
+        "count": 1
+      },
+      {
+        "name": "salt",
+        "aliases": [
+          "pink Himalayan salt",
+          "Himalayan salt"
+        ],
+        "count": 1
+      },
+      {
+        "name": "peanut butter",
+        "aliases": [],
+        "count": 1
+      },
+      {
+        "name": "pasta sauce",
+        "aliases": [
+          "marinara",
+          "tomato sauce",
+          "roasted garlic sauce"
+        ],
+        "count": 1
+      },
+      {
+        "name": "salsa verde",
+        "aliases": [
+          "green salsa",
+          "salsa"
+        ],
+        "count": 1
+      },
+      {
+        "name": "chocolate sauce",
+        "aliases": [
+          "white chocolate sauce",
+          "syrup"
+        ],
+        "count": 1
+      },
+      {
+        "name": "rasam powder",
+        "aliases": [
+          "spice mix",
+          "masala"
+        ],
+        "count": 1
+      },
+      {
+        "name": "coffee",
+        "aliases": [
+          "ground coffee",
+          "coffee beans"
+        ],
+        "count": 1
+      },
+      {
+        "name": "evaporated milk",
+        "aliases": [
+          "canned milk",
+          "Carnation"
+        ],
+        "count": 1
+      }
+    ],
+    "uncertain": [
+      "broth or plant-milk cartons",
+      "yellow split peas or lentils",
+      "herbal tea",
+      "Thai Kitchen carton",
+      "grains in container",
+      "nuts (almonds?)",
+      "chips and snack bags",
+      "pasta bag",
+      "jarred pickle"
+    ],
+    "notes": "well-organised cupboard, three shelves, most labels readable"
+  },
+  {
+    "id": "dish-01",
+    "kind": "dish",
+    "location": "other",
+    "items": [
+      {
+        "name": "breaded chicken",
+        "aliases": [
+          "chicken",
+          "crumbed chicken",
+          "chicken breast"
+        ],
+        "count": 1
+      },
+      {
+        "name": "green beans",
+        "aliases": [
+          "beans",
+          "string beans"
+        ],
+        "count": null
+      },
+      {
+        "name": "potatoes",
+        "aliases": [
+          "roast potatoes",
+          "boiled potatoes"
+        ],
+        "count": null
+      }
+    ],
+    "uncertain": [],
+    "notes": "plated dinner seen from above with knife and fork"
+  },
+  {
+    "id": "dish-02",
+    "kind": "dish",
+    "location": "other",
+    "items": [
+      {
+        "name": "rice and beans",
+        "aliases": [
+          "red beans and rice",
+          "beans",
+          "rice"
+        ],
+        "count": null
+      },
+      {
+        "name": "mango",
+        "aliases": [],
+        "count": 1
+      },
+      {
+        "name": "zucchini",
+        "aliases": [
+          "squash",
+          "courgette",
+          "grilled vegetables"
+        ],
+        "count": null
+      },
+      {
+        "name": "milk",
+        "aliases": [
+          "glass of milk"
+        ],
+        "count": 1
+      }
+    ],
+    "uncertain": [],
+    "notes": "staged plated meal on a placemat with glass of milk"
+  },
+  {
+    "id": "dish-03",
+    "kind": "dish",
+    "location": "other",
+    "items": [
+      {
+        "name": "carnitas",
+        "aliases": [
+          "pulled pork",
+          "shredded pork",
+          "pork"
+        ],
+        "count": null
+      },
+      {
+        "name": "mexican rice",
+        "aliases": [
+          "rice",
+          "spanish rice"
+        ],
+        "count": null
+      },
+      {
+        "name": "refried beans",
+        "aliases": [
+          "beans"
+        ],
+        "count": null
+      },
+      {
+        "name": "shredded cheese",
+        "aliases": [
+          "cheese"
+        ],
+        "count": null
+      },
+      {
+        "name": "tortillas",
+        "aliases": [
+          "corn tortillas"
+        ],
+        "count": null
+      },
+      {
+        "name": "salsa verde",
+        "aliases": [
+          "green salsa",
+          "salsa"
+        ],
+        "count": 2
+      }
+    ],
+    "uncertain": [
+      "shredded cabbage or lettuce",
+      "drink in foam cup"
+    ],
+    "notes": "takeaway plate lunch on a foam plate"
+  },
+  {
+    "id": "dish-04",
+    "kind": "dish",
+    "location": "other",
+    "items": [
+      {
+        "name": "chicken",
+        "aliases": [
+          "chicken breast",
+          "chicken steak",
+          "grilled chicken"
+        ],
+        "count": 2
+      },
+      {
+        "name": "potatoes",
+        "aliases": [
+          "boiled potatoes"
+        ],
+        "count": null
+      },
+      {
+        "name": "stewed vegetables",
+        "aliases": [
+          "pumpkin",
+          "squash",
+          "zucchini",
+          "vegetable stew",
+          "pumpkin sauce"
+        ],
+        "count": null
+      },
+      {
+        "name": "parsley",
+        "aliases": [
+          "herbs",
+          "garnish"
+        ],
+        "count": null
+      }
+    ],
+    "uncertain": [
+      "red pepper pieces"
+    ],
+    "notes": "plated lunch on a white plate, white background"
+  },
+  {
+    "id": "dish-05",
+    "kind": "dish",
+    "location": "other",
+    "items": [
+      {
+        "name": "fried eggs",
+        "aliases": [
+          "eggs",
+          "egg"
+        ],
+        "count": 2
+      },
+      {
+        "name": "hamburger patty",
+        "aliases": [
+          "beef patty",
+          "burger",
+          "hamburger steak"
+        ],
+        "count": 1
+      },
+      {
+        "name": "gravy",
+        "aliases": [
+          "brown gravy"
+        ],
+        "count": null
+      },
+      {
+        "name": "rice",
+        "aliases": [
+          "white rice"
+        ],
+        "count": null
+      },
+      {
+        "name": "fried noodles",
+        "aliases": [
+          "noodles",
+          "chow mein"
+        ],
+        "count": null
+      },
+      {
+        "name": "macaroni salad",
+        "aliases": [
+          "pasta salad"
+        ],
+        "count": null
+      },
+      {
+        "name": "green onions",
+        "aliases": [
+          "scallions",
+          "spring onions"
+        ],
+        "count": null
+      }
+    ],
+    "uncertain": [],
+    "notes": "loco moco plate lunch in a takeaway box"
+  }
+]

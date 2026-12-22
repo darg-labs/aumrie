@@ -1,0 +1,134 @@
+{
+  "inventory": {
+    "location": "pantry",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "cereal box",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 1.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 180,
+              "y0": 100,
+              "x1": 330,
+              "y1": 240
+            }
+          },
+          {
+            "name": "canned goods",
+            "quantity": 1,
+            "unit": "can",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 1.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 335,
+              "y0": 100,
+              "x1": 430,
+              "y1": 240
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "canned soup",
+            "quantity": 1,
+            "unit": "can",
+            "shelf_life_days": 180,
+            "cost": {
+              "amount": 1.20,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 170,
+              "y0": 250,
+              "x1": 330,
+              "y1": 410
+            }
+          },
+          {
+            "name": "canned vegetables",
+            "quantity": 1,
+            "unit": "can",
+            "shelf_life_days": 180,
+            "cost": {
+              "amount": 1.10,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 335,
+              "y0": 250,
+              "x1": 430,
+              "y1": 410
+            }
+          },
+          {
+            "name": "canned meat",
+            "quantity": 1,
+            "unit": "can",
+            "shelf_life_days": 180,
+            "cost": {
+              "amount": 1.30,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 520,
+              "y0": 410,
+              "x1": 630,
+              "y1": 540
+            }
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "frozen food",
+            "quantity": 1,
+            "unit": "bag",
+            "shelf_life_days": 180,
+            "cost": {
+              "amount": 2.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 160,
+              "y0": 420,
+              "x1": 330,
+              "y1": 560
+            }
+          },
+          {
+            "name": "canned goods",
+            "quantity": 1,
+            "unit": "can",
+            "shelf_life_days": 180,
+            "cost": {
+              "amount": 1.10,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 335,
+              "y0": 420,
+              "x1": 430,
+              "y1": 560
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

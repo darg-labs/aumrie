@@ -1,0 +1,213 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "oreo",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 330,
+                "y0": 110,
+                "x1": 660,
+                "y1": 210
+              },
+              "confidence": null
+            },
+            {
+              "name": "oreo",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 330,
+                "y0": 210,
+                "x1": 450,
+                "y1": 270
+              },
+              "confidence": null
+            },
+            {
+              "name": "strawberry",
+              "quantity": 1.0,
+              "unit": "tub",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 450,
+                "y0": 210,
+                "x1": 660,
+                "y1": 270
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "yogurt",
+              "quantity": 1.0,
+              "unit": "tub",
+              "shelf_life_days": 5.0,
+              "cost": {
+                "amount": 1.8,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 130,
+                "y0": 310,
+                "x1": 330,
+                "y1": 410
+              },
+              "confidence": null
+            },
+            {
+              "name": "plastic container",
+              "quantity": 6.0,
+              "unit": "units",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 1.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 250,
+                "y0": 410,
+                "x1": 660,
+                "y1": 510
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "bottom shelf",
+          "items": [
+            {
+              "name": "orange",
+              "quantity": 5.0,
+              "unit": "each",
+              "shelf_life_days": 7.0,
+              "cost": {
+                "amount": 1.2,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 130,
+                "y0": 510,
+                "x1": 660,
+                "y1": 610
+              },
+              "confidence": null
+            },
+            {
+              "name": "water bottle",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 2.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 130,
+                "y0": 610,
+                "x1": 660,
+                "y1": 710
+              },
+              "confidence": null
+            },
+            {
+              "name": "storage bin",
+              "quantity": 2.0,
+              "unit": "units",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 3.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 130,
+                "y0": 710,
+                "x1": 490,
+                "y1": 810
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"oreo\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 330,\n              \"y0\": 110,\n              \"x1\": 660,\n              \"y1\": 210\n            }\n          },\n          {\n            \"name\": \"oreo\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 330,\n              \"y0\": 210,\n              \"x1\": 450,\n              \"y1\": 270\n            }\n          },\n          {\n            \"name\": \"strawberry\",\n            \"quantity\": 1,\n            \"unit\": \"tub\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 450,\n              \"y0\": 210,\n              \"x1\": 660,\n              \"y1\": 270\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"yogurt\",\n            \"quantity\": 1,\n            \"unit\": \"tub\",\n            \"shelf_life_days\": 5,\n            \"cost\": {\n              \"amount\": 1.80,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 130,\n              \"y0\": 310,\n              \"x1\": 330,\n              \"y1\": 410\n            }\n          },\n          {\n            \"name\": \"plastic container\",\n            \"quantity\": 6,\n            \"unit\": \"units\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\n              \"amount\": 1.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 250,\n              \"y0\": 410,\n              \"x1\": 660,\n              \"y1\": 510\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"orange\",\n            \"quantity\": 5,\n            \"unit\": \"each\",\n            \"shelf_life_days\": 7,\n            \"cost\": {\n              \"amount\": 1.20,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 130,\n              \"y0\": 510,\n              \"x1\": 660,\n              \"y1\": 610\n            }\n          },\n          {\n            \"name\": \"water bottle\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\n              \"amount\": 2.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 130,\n              \"y0\": 610,\n              \"x1\": 660,\n              \"y1\": 710\n            }\n          },\n          {\n            \"name\": \"storage bin\",\n            \"quantity\": 2,\n            \"unit\": \"units\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 3.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 130,\n              \"y0\": 710,\n              \"x1\": 490,\n              \"y1\": 810\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "gemma4-e2b",
+  "structured": "json_schema",
+  "elapsed_s": 105.875,
+  "usage": {
+    "completion_tokens": 1142,
+    "prompt_tokens": 1075,
+    "total_tokens": 2217
+  },
+  "mode": "auto",
+  "image": "fridge-18.jpg",
+  "scene": {
+    "seen": "The refrigerator is stocked with various packaged goods and bottles.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"The refrigerator is stocked with various packaged goods and bottles.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 15.087,
+      "usage": {
+        "completion_tokens": 43,
+        "prompt_tokens": 484,
+        "total_tokens": 527,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"oreo\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 330,\n              \"y0\": 110,\n              \"x1\": 660,\n              \"y1\": 210\n            }\n          },\n          {\n            \"name\": \"oreo\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 330,\n              \"y0\": 210,\n              \"x1\": 450,\n              \"y1\": 270\n            }\n          },\n          {\n            \"name\": \"strawberry\",\n            \"quantity\": 1,\n            \"unit\": \"tub\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 450,\n              \"y0\": 210,\n              \"x1\": 660,\n              \"y1\": 270\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"yogurt\",\n            \"quantity\": 1,\n            \"unit\": \"tub\",\n            \"shelf_life_days\": 5,\n            \"cost\": {\n              \"amount\": 1.80,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 130,\n              \"y0\": 310,\n              \"x1\": 330,\n              \"y1\": 410\n            }\n          },\n          {\n            \"name\": \"plastic container\",\n            \"quantity\": 6,\n            \"unit\": \"units\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\n              \"amount\": 1.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 250,\n              \"y0\": 410,\n              \"x1\": 660,\n              \"y1\": 510\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"orange\",\n            \"quantity\": 5,\n            \"unit\": \"each\",\n            \"shelf_life_days\": 7,\n            \"cost\": {\n              \"amount\": 1.20,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 130,\n              \"y0\": 510,\n              \"x1\": 660,\n              \"y1\": 610\n            }\n          },\n          {\n            \"name\": \"water bottle\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\n              \"amount\": 2.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 130,\n              \"y0\": 610,\n              \"x1\": 660,\n              \"y1\": 710\n            }\n          },\n          {\n            \"name\": \"storage bin\",\n            \"quantity\": 2,\n            \"unit\": \"units\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 3.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 130,\n              \"y0\": 710,\n              \"x1\": 490,\n              \"y1\": 810\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 90.788,
+      "usage": {
+        "completion_tokens": 1099,
+        "prompt_tokens": 591,
+        "total_tokens": 1690,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T12:12:48.349486Z"
+}

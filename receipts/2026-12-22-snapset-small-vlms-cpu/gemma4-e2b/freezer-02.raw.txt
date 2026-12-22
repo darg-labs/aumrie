@@ -1,0 +1,79 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "ice cube trays",
+            "quantity": 2,
+            "unit": "set",
+            "shelf_life_days": 365,
+            "cost": null,
+            "bbox": {"x0": 110, "y0": 110, "x1": 400, "y1": 210}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "white bowl",
+            "quantity": 1,
+            "unit": "item",
+            "shelf_life_days": 5,
+            "cost": null,
+            "bbox": {"x0": 430, "y0": 220, "x1": 650, "y1": 320}
+          },
+          {
+            "name": "napkin/cloth",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 30,
+            "cost": null,
+            "bbox": {"x0": 650, "y0": 220, "x1": 850, "y1": 320}
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "rice",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 180,
+            "cost": {
+              "amount": 2.50,
+              "currency": "GBP"
+            },
+            "bbox": {"x0": 370, "y0": 330, "x1": 580, "y1": 550}
+          },
+          {
+            "name": "frozen food",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 180,
+            "cost": {
+              "amount": 3.00,
+              "currency": "GBP"
+            },
+            "bbox": {"x0": 360, "y0": 560, "x1": 610, "y1": 700}
+          },
+          {
+            "name": "noodles",
+            "quantity": 3,
+            "unit": "pack",
+            "shelf_life_days": 90,
+            "cost": {
+              "amount": 2.00,
+              "currency": "GBP"
+            },
+            "bbox": {"x0": 610, "y0": 560, "x1": 880, "y1": 700}
+          }
+        ]
+      }
+    ]
+  }
+}

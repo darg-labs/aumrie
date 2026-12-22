@@ -1,0 +1,88 @@
+{
+  "snapshot": {
+    "kind": "dish",
+    "inventory": null,
+    "dish": {
+      "name": "rice and beans with mango and squash",
+      "shelf_life_days": 5.0,
+      "cooking_cost": {
+        "amount": 12.5,
+        "currency": "GBP"
+      },
+      "ingredients": [
+        {
+          "name": "rice",
+          "amount": "{\"bbox\": [365, 530, 542, 795]},"
+        },
+        {
+          "name": "beans",
+          "amount": "{\"bbox\": [365, 530, 542, 795]},"
+        },
+        {
+          "name": "mango",
+          "amount": "{\"bbox\": [505, 465, 680, 663]},"
+        },
+        {
+          "name": "squash",
+          "amount": "{\"bbox\": [545, 640, 695, 792]},"
+        },
+        {
+          "name": "milk",
+          "amount": "{\"bbox\": [688, 292, 817, 555]},"
+        }
+      ],
+      "bbox": null
+    }
+  },
+  "raw_text": "{\n  \"dish\": {\n    \"name\": \"rice and beans with mango and squash\",\n    \"shelf_life_days\": 5,\n    \"cooking_cost\": {\"amount\": 12.5, \"currency\": \"GBP\"},\n    \"ingredients\": [\n      {\n        \"name\": \"rice\",\n        \"amount\": \"{\\\"bbox\\\": [365, 530, 542, 795]},\"\n      },\n      {\n        \"name\": \"beans\",\n        \"amount\": \"{\\\"bbox\\\": [365, 530, 542, 795]},\"\n      },\n      {\n        \"name\": \"mango\",\n        \"amount\": \"{\\\"bbox\\\": [505, 465, 680, 663]},\"\n      },\n      {\n        \"name\": \"squash\",\n        \"amount\": \"{\\\"bbox\\\": [545, 640, 695, 792]},\"\n      },\n      {\n        \"name\": \"milk\",\n        \"amount\": \"{\\\"bbox\\\": [688, 292, 817, 555]},\"\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=dish"
+  ],
+  "model": "qwen35-2b",
+  "structured": "json_schema",
+  "elapsed_s": 121.821,
+  "usage": {
+    "completion_tokens": 352,
+    "prompt_tokens": 1762,
+    "total_tokens": 2114
+  },
+  "mode": "auto",
+  "image": "dish-02.jpg",
+  "scene": {
+    "seen": "A plated meal with rice, beans, mango, and zucchini, accompanied by a glass of milk and cutlery on a placemat.",
+    "kind": "dish",
+    "location": "other"
+  },
+  "routed_to": "dish",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"A plated meal with rice, beans, mango, and zucchini, accompanied by a glass of milk and cutlery on a placemat.\",\n  \"kind\": \"dish\",\n  \"location\": \"other\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 47.5,
+      "usage": {
+        "completion_tokens": 55,
+        "prompt_tokens": 895,
+        "total_tokens": 950,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "step": "dish",
+      "raw_text": "{\n  \"dish\": {\n    \"name\": \"rice and beans with mango and squash\",\n    \"shelf_life_days\": 5,\n    \"cooking_cost\": {\"amount\": 12.5, \"currency\": \"GBP\"},\n    \"ingredients\": [\n      {\n        \"name\": \"rice\",\n        \"amount\": \"{\\\"bbox\\\": [365, 530, 542, 795]},\"\n      },\n      {\n        \"name\": \"beans\",\n        \"amount\": \"{\\\"bbox\\\": [365, 530, 542, 795]},\"\n      },\n      {\n        \"name\": \"mango\",\n        \"amount\": \"{\\\"bbox\\\": [505, 465, 680, 663]},\"\n      },\n      {\n        \"name\": \"squash\",\n        \"amount\": \"{\\\"bbox\\\": [545, 640, 695, 792]},\"\n      },\n      {\n        \"name\": \"milk\",\n        \"amount\": \"{\\\"bbox\\\": [688, 292, 817, 555]},\"\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 74.321,
+      "usage": {
+        "completion_tokens": 297,
+        "prompt_tokens": 867,
+        "total_tokens": 1164,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T12:45:41.754211Z"
+}

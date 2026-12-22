@@ -1,0 +1,115 @@
+{
+  "inventory": {
+    "location": "pantry",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "chocolate chips",
+            "quantity": 1,
+            "unit": "cup",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"},
+            "bbox": {
+              "x0": 512,
+              "y0": 268,
+              "x1": 697,
+              "y1": 746
+            }
+          },
+          {
+            "name": "chocolate chips",
+            "quantity": 1,
+            "unit": "cup",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 512,
+              "y0": 268,
+              "x1": 697,
+              "y1": 746
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "chocolate chips",
+            "quantity": 1,
+            "unit": "cup",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 512,
+              "y0": 268,
+              "x1": 697,
+              "y1": 746
+            }
+          },
+          {
+            "name": "chocolate chips",
+            "quantity": 1,
+            "unit": "cup",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 512,
+              "y0": 268,
+              "x1": 697,
+              "y1": 746
+            }
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "chocolate chips",
+            "quantity": 1,
+            "unit": "cup",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 512,
+              "y0": 268,
+              "x1": 697,
+              "y1": 746
+            }
+          },
+          {
+            "name": "chocolate chips",
+            "quantity": 1,
+            "unit": "cup",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 512,
+              "y0": 268,
+              "x1": 697,
+              "y1": 746
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

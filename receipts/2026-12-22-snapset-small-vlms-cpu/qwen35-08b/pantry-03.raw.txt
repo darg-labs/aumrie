@@ -1,0 +1,303 @@
+{
+  "inventory": {
+    "location": "pantry",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "potted plant",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "fruit basket",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "bread",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": null
+          },
+          {
+            "name": "cheese",
+           

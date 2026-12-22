@@ -1,0 +1,129 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "blue bottle",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "green bottle",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "green bottle",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "green bottle",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "clear bottle",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "beer bottle",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "small bottle",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "dark bottle",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "blue bottle",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "green bottle",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "green bottle",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "green bottle",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "clear bottle",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "beer bottle",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "small bottle",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "dark bottle",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          }
+        ]
+      }
+    ]
+  }
+}

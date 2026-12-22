@@ -1,0 +1,62 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "bottle",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 2.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 215,
+              "y0": 370,
+              "x1": 340,
+              "y1": 530
+            }
+          },
+          {
+            "name": "bottle",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 2.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 345,
+              "y0": 370,
+              "x1": 460,
+              "y1": 530
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "bottle",
+            "quantity": 4,
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 2.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 215,
+              "y0": 440,
+              "x1": 740,
+              "y1": 610
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

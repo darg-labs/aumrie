@@ -1,0 +1,254 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube maker",
+            "quantity": 1,
+            "unit": "",
+            "shelf_life_days": 0,
+            "cost": {"amount": 0, "currency": "GBP"}
+          },
+          {
+            "name": "ice cube

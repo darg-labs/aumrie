@@ -31,19 +31,28 @@ photo: shelf photo in, structured inventory out, with a bounding box per item.
 - **Who it is for:** people working on perception of human-object
   interaction, on CPUs and edge boxes, and on the grounded, labelled
   interaction data that robot manipulation learning needs.
-- **What is measured:** only one CPU smoke receipt for snapshot mode. It shows
-  the mechanics work; it is a smoke test, not an evaluation.
+- **What is measured:** CPU receipts for snapshot mode. Smoke tests on three
+  sample photos, and item recall for three small VLMs on 43 photos whose labels
+  an AI made (single annotator, unchecked). The pose path's install and speed
+  on CPU are also measured. None of this is an evaluation against human-checked
+  ground truth.
 - **Honest limits:** a 2024 prototype being rebuilt. No accuracy numbers for
-  take/put detection, item identification or inventory correctness yet. See
+  take/put detection, clip item identification or inventory correctness. See
   [What doesn't work yet](#what-doesnt-work-yet).
 
-> **Status: a 2024 prototype being rebuilt. Nothing has been evaluated yet.**
-> There are no accuracy numbers for take/put detection, item identification or
-> inventory correctness. The only measured artefacts are the CPU snapshot
-> receipts listed in [`CLAIMS.md`](CLAIMS.md): Qwen3.5-4B (Q4_K_M) on a laptop
-> CPU decoded all 6 snapshot requests under the JSON schema, 61 of 62 item rows
-> carried a box, and one snapshot took 171 to 545 s.
-> Receipt: [`receipts/2026-12-21-snapshot-qwen3.5-4b-cpu/`](receipts/2026-12-21-snapshot-qwen3.5-4b-cpu/).
+> **Status: a 2024 prototype being rebuilt. Nothing has been evaluated against
+> human-checked ground truth.** There are no accuracy numbers for take/put
+> detection, clip item identification or inventory correctness. What has been
+> measured is in [`CLAIMS.md`](CLAIMS.md), each with a receipt:
+> - Qwen3.5-4B (Q4_K_M) on a laptop CPU decoded all 6 snapshot requests under
+>   the JSON schema and took 171 to 545 s per photo
+>   ([receipt](receipts/2026-12-21-snapshot-qwen3.5-4b-cpu/)).
+> - After [#7](https://github.com/darg-labs/aumrie/issues/7), auto mode got
+>   storage vs dish and the location right on those three photos
+>   ([receipt](receipts/2026-12-22-auto-two-step-qwen3.5-4b-cpu/README.md)).
+> - On 43 openly licensed photos, three small VLMs found 25 to 35% of the
+>   labelled items. Those labels were made by an AI with a single annotator and
+>   are unchecked ([receipt](receipts/2026-12-22-snapset-small-vlms-cpu/README.md)).
 
 aumrie is a [Darg Labs](https://github.com/darg-labs) project. Darg Labs is an
 open-research lab for physical and industrial AI, based in Scotland, UK.
@@ -102,6 +111,18 @@ now runs a short scene check first (the single-request route is kept as
 schema was also right, and the scene check costs 72 to 95 s per photo on this
 CPU. Receipt: [`receipts/2026-12-22-auto-two-step-qwen3.5-4b-cpu/`](receipts/2026-12-22-auto-two-step-qwen3.5-4b-cpu/README.md).
 
+A third receipt benchmarks three small open VLMs (Qwen3.5-0.8B, Gemma 4 E2B,
+Qwen3.5-2B) on 4 CPU threads against item lists for 43 openly licensed photos
+([`data/snapset/`](data/snapset/README.md), [#5](https://github.com/darg-labs/aumrie/issues/5)).
+The best item recall was 0.35 (Gemma 4 E2B) and the best precision 0.53
+(Qwen3.5-2B), against a shuffled-label chance level of about 0.05. Auto mode
+routed 128 of 129 reads to the right kind. Both Qwen models often looped to the
+token cap. The median time was 85 to 159 s per photo. **Those labels were made by
+an AI assistant looking at the images, with a single annotator, and no human has
+checked them. The set is small and public, and it is not the sealed
+door-interaction set.**
+Receipt: [`receipts/2026-12-22-snapset-small-vlms-cpu/`](receipts/2026-12-22-snapset-small-vlms-cpu/README.md).
+
 ## Why this is physical AI
 
 - **Perception of human-object interaction in a real space.** The question isn't
@@ -142,10 +163,12 @@ DINO localises them, SAM segments them). The original 2024 route
 
 ## What doesn't work yet
 
-- **No evaluation.** There is no labelled test set yet, and no take/put
-  accuracy, item-identification accuracy or inventory-correctness numbers.
+- **No evaluation against human-checked ground truth.** There are no take/put
+  accuracy, clip item-identification or inventory-correctness numbers. The only
+  item-level numbers are for snapshot reads on `data/snapset/`. Those labels were
+  made by an AI with a single annotator, and the set is small and public.
   Nothing in this repo should be read as "it works" beyond the unit tests and
-  the one CPU smoke receipt.
+  the CPU receipts.
 - **Take/put has never been measured.** The slicer thresholds are the 2024
   values tuned by eye on one rotated door camera. The default "in zone" rule is
   camera-specific (use `--zone` for your own door). The pose path's take/put
@@ -179,7 +202,9 @@ DINO localises them, SAM segments them). The original 2024 route
 - **CPU latency is high.** One snapshot took roughly 3 to 9 minutes (171 to 545 s) on
   a shared laptop CPU with a 4B model; the slowest was a pantry read that looped
   until the 2048-token cap. That is tolerable for an occasional snapshot, not for
-  live use. A smaller model (Qwen3.5-0.8B) is listed but unmeasured
+  live use. Smaller models are faster but still slow. On 4 threads, Qwen3.5-0.8B,
+  Gemma 4 E2B and Qwen3.5-2B took a median 85 to 159 s per photo, against 227
+  to 471 s for the 4B model on the 3 sample photos
   ([#5](https://github.com/darg-labs/aumrie/issues/5)).
 - **Auto mode's choice of storage vs dish and of location is only checked on
   three photos.** After [#7](https://github.com/darg-labs/aumrie/issues/7) it
@@ -233,6 +258,8 @@ See [`ROADMAP.md`](ROADMAP.md) for the tickets.
 | `app/` | Flask app: upload, sync/thread/Celery processing, SSE feed, dish mode, live inventory page and JSON API; local or S3-compatible storage |
 | `notebooks/` | The three 2024 notebooks, outputs stripped and credentials removed. Kept for provenance only. |
 | `data/samples/` | Three CC0 / CC BY photos and [`SOURCES.md`](data/samples/SOURCES.md) |
+| `data/snapset/` | 43 openly licensed photos with item labels made by an AI (single annotator, unchecked), for snapshot benchmarks; attribution in its [`README.md`](data/snapset/README.md) |
+| `benchmarks/score_snapset.py` | Scores snapshot reads against `data/snapset/` (item recall and precision, bootstrap intervals, shuffled-label control) |
 | `receipts/` | Raw model outputs plus validated results for every number we quote |
 | `tests/` | Schema, repair, events, slicing on synthetic pose tracks, VLM client (mocked HTTP), clip path, app routes, CLI |
 

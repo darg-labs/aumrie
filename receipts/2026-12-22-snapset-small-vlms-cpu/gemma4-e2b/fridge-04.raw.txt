@@ -1,0 +1,70 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "wine bottle",
+            "quantity": 7,
+            "unit": "count",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 15.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 110,
+              "y0": 100,
+              "x1": 880,
+              "y1": 350
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "wine bottle",
+            "quantity": 10,
+            "unit": "count",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 15.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 110,
+              "y0": 370,
+              "x1": 880,
+              "y1": 630
+            }
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "wine bottle",
+            "quantity": 10,
+            "unit": "count",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 15.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 110,
+              "y0": 650,
+              "x1": 880,
+              "y1": 990
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

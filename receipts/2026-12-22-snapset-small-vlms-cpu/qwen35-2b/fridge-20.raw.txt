@@ -1,0 +1,288 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "cranberry juice",
+            "quantity": 1,
+            "unit": "12oz",
+            "shelf_life_days": 10,
+            "cost": {"amount": 3.99, "currency": "GBP"}
+          },
+          {
+            "name": "cranberry juice",
+            "quantity": 1,
+            "unit": "12oz",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 3.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "1L",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 3.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "1L",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 3.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "1L",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 3.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "1L",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 3.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "1L",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 3.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "1L",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 3.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "1L",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 3.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "1L",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 3.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "1L",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 3.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "1L",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 3.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "1L",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 3.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "1L",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 3.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "1L",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 3.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "1L",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 3.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "1L",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 3.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "1L",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 3.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "1L",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 3.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "1L",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 3.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "1L",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 3.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "1L",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 3.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "1L",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 3.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "1L",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 3.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "1L",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 3.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "1L",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 3.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "1L",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 3.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "1L",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 3.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+           

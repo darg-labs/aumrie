@@ -1,0 +1,108 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "Pockafit",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 1.99,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Pockafit",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 1.99,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "green tea",
+              "quantity": 5.0,
+              "unit": "bottle",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 1.99,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"Pockafit\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 1.99, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Pockafit\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 1.99, \"currency\": \"GBP\"}\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"green tea\",\n            \"quantity\": 5,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 1.99, \"currency\": \"GBP\"}\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "qwen35-2b",
+  "structured": "json_schema",
+  "elapsed_s": 93.293,
+  "usage": {
+    "completion_tokens": 322,
+    "prompt_tokens": 2079,
+    "total_tokens": 2401
+  },
+  "mode": "auto",
+  "image": "fridge-23.jpg",
+  "scene": {
+    "seen": "A mini-fridge door is open, revealing five bottles of tea and two cartons of milk on the shelves.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"A mini-fridge door is open, revealing five bottles of tea and two cartons of milk on the shelves.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 40.6,
+      "usage": {
+        "completion_tokens": 50,
+        "prompt_tokens": 991,
+        "total_tokens": 1041,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"Pockafit\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 1.99, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Pockafit\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 1.99, \"currency\": \"GBP\"}\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"green tea\",\n            \"quantity\": 5,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 1.99, \"currency\": \"GBP\"}\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 52.693,
+      "usage": {
+        "completion_tokens": 272,
+        "prompt_tokens": 1088,
+        "total_tokens": 1360,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T14:08:38.395313Z"
+}

@@ -1,0 +1,242 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "Oreo",
+            "quantity": 3,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 2,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 1,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "Oreo",
+            "quantity": 1,
+            "unit": "

@@ -1,0 +1,25 @@
+{
+  "dish": {
+    "name": "breaded fish",
+    "shelf_life_days": 5,
+    "cooking_cost": {"amount": 15.0, "currency": "GBP"},
+    "ingredients": [
+      {
+        "name": "fish",
+        "amount": "{\"type\": \"number\", \"value\": 1}"
+      },
+      {
+        "name": "breadcrumbs",
+        "amount": "{\"type\": \"number\", \"value\": 1}"
+      },
+      {
+        "name": "potatoes",
+        "amount": "{\"type\": \"number\", \"value\": 2}"
+      },
+      {
+        "name": "green beans",
+        "amount": "{\"type\": \"number\", \"value\": 1}"
+      }
+    ]
+  }
+}

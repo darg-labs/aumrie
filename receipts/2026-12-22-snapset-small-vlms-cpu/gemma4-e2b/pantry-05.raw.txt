@@ -1,0 +1,85 @@
+{
+  "inventory": {
+    "location": "pantry",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "canned goods",
+            "quantity": 1,
+            "unit": "unit",
+            "shelf_life_days": 365,
+            "cost": null,
+            "bbox": {"x0": 330, "y0": 100, "x1": 660, "y1": 210}
+          }
+        ]
+      },
+      {
+        "name": "second shelf",
+        "items": [
+          {
+            "name": "canned goods",
+            "quantity": 1,
+            "unit": "unit",
+            "shelf_life_days": 365,
+            "cost": null,
+            "bbox": {"x0": 330, "y0": 210, "x1": 660, "y1": 320}
+          }
+        ]
+      },
+      {
+        "name": "third shelf",
+        "items": [
+          {
+            "name": "canned goods",
+            "quantity": 1,
+            "unit": "unit",
+            "shelf_life_days": 365,
+            "cost": null,
+            "bbox": {"x0": 330, "y0": 320, "x1": 660, "y1": 430}
+          }
+        ]
+      },
+      {
+        "name": "fourth shelf",
+        "items": [
+          {
+            "name": "canned goods",
+            "quantity": 1,
+            "unit": "unit",
+            "shelf_life_days": 365,
+            "cost": null,
+            "bbox": {"x0": 330, "y0": 430, "x1": 660, "y1": 540}
+          }
+        ]
+      },
+      {
+        "name": "fifth shelf",
+        "items": [
+          {
+            "name": "canned goods",
+            "quantity": 1,
+            "unit": "unit",
+            "shelf_life_days": 365,
+            "cost": null,
+            "bbox": {"x0": 330, "y0": 540, "x1": 660, "y1": 650}
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "jars/containers",
+            "quantity": 1,
+            "unit": "unit",
+            "shelf_life_days": 365,
+            "cost": null,
+            "bbox": {"x0": 330, "y0": 650, "x1": 660, "y1": 770}
+          }
+        ]
+      }
+    ]
+  }
+}

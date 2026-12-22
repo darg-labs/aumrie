@@ -1,0 +1,99 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "oranges",
+            "quantity": 8,
+            "unit": "each",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "vegetables",
+            "quantity": 1,
+            "unit": "bag",
+            "shelf_life_days": 14,
+            "cost": {
+              "amount": 1.99,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "vegetables",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {
+              "amount": 1.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "vegetables",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 14,
+            "cost": {
+              "amount": 1.99,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "apples",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {
+              "amount": 1.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "carrots",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {
+              "amount": 1.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "vegetables",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {
+              "amount": 1.99,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "vegetables",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 14,
+            "cost": {
+              "amount": 1.99,
+              "currency": "GBP"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "carton",
+            "shelf_life_days": 7,
+            "cost": null,
+            "bbox": {
+              "x0": 10,
+              "y0": 345,
+              "x1": 210,
+              "y1": 515
+            }
+          },
+          {
+            "name": "bottle of green liquid",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 30,
+            "cost": null,
+            "bbox": {
+              "x0": 125,
+              "y0": 345,
+              "x1": 235,
+              "y1": 515
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "plastic food container (yellow)",
+            "quantity": 1,
+            "unit": "container",
+            "shelf_life_days": 10,
+            "cost": null,
+            "bbox": {
+              "x0": 260,
+              "y0": 315,
+              "x1": 650,
+              "y1": 445
+            }
+          },
+          {
+            "name": "plastic food container (green)",
+            "quantity": 1,
+            "unit": "container",
+            "shelf_life_days": 10,
+            "cost": null,
+            "bbox": {
+              "x0": 660,
+              "y0": 315,
+              "x1": 830,
+              "y1": 445
+            }
+          },
+          {
+            "name": "plastic food container (green)",
+            "quantity": 1,
+            "unit": "container",
+            "shelf_life_days": 10,
+            "cost": null,
+            "bbox": {
+              "x0": 830,
+              "y0": 315,
+              "x1": 990,
+              "y1": 445
+            }
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "plastic container (cucumber/vegetables)",
+            "quantity": 1,
+            "unit": "container",
+            "shelf_life_days": 5,
+            "cost": null,
+            "bbox": {
+              "x0": 260,
+              "y0": 445,
+              "x1": 650,
+              "y1": 615
+            }
+          },
+          {
+            "name": "egg",
+            "quantity": 6,
+            "unit": "count",
+            "shelf_life_days": 7,
+            "cost": null,
+            "bbox": {
+              "x0": 260,
+              "y0": 615,
+              "x1": 450,
+              "y1": 775
+            }
+          },
+          {
+            "name": "egg",
+            "quantity": 1,
+            "unit": "count",
+            "shelf_life_days": 7,
+            "cost": null,
+            "bbox": {
+              "x0": 660,
+              "y0": 515,
+              "x1": 830,
+              "y1": 615
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

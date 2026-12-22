@@ -1,0 +1,35 @@
+{
+  "dish": {
+    "name": "Kabob/Shawarma Platter",
+    "shelf_life_days": 2,
+    "cooking_cost": {
+      "amount": 5.00,
+      "currency": "GBP"
+    },
+    "ingredients": [
+      {
+        "name": "meat",
+        "amount": ","
+      },
+      {
+        "name": "pita bread",
+        "amount": "1"
+      },
+      {
+        "name": "sauce",
+        "amount": "1"
+      },
+      {
+        "name": "salad",
+        "amount": "1"
+      }
+    ],
+    "bbox": {
+      "x0": 110,
+      "y0": 310,
+      "x1": 870,
+      "y1": 920
+    }
+  },
+  "kind": "dish"
+}

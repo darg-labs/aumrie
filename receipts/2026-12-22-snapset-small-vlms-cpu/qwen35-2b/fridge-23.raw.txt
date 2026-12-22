@@ -1,0 +1,38 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "Pockafit",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "Pockafit",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "green tea",
+            "quantity": 5,
+            "unit": "bottle",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          }
+        ]
+      }
+    ]
+  }
+}

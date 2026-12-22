@@ -1,0 +1,18 @@
+{
+  "dish": {
+    "name": "Mexican Taco",
+    "shelf_life_days": 5,
+    "cooking_cost": {"amount": 12.5, "currency": "GBP"},
+    "ingredients": [
+      {
+        "name": "Taco",
+        "amount": "{1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0,"}
+      ],
+      "bbox": {
+        "x0": 300,
+        "y0": 150,
+        "x1": 620,
+        "y1": 330
+      }
+    }
+  }

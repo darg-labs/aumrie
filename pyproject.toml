@@ -88,7 +88,7 @@ allow-direct-references = true
 packages = ["aumrie", "app"]
 
 [tool.hatch.build.targets.sdist]
-exclude = ["/notebooks", "/receipts", "/data/samples/*.jpg"]
+exclude = ["/notebooks", "/receipts", "/data/samples/*.jpg", "/data/snapset/images"]
 
 [tool.ruff]
 line-length = 100

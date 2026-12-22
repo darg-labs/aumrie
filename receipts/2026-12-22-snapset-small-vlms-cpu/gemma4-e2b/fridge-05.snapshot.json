@@ -1,0 +1,213 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "jar",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 50,
+                "y0": 170,
+                "x1": 210,
+                "y1": 250
+              },
+              "confidence": null
+            },
+            {
+              "name": "plastic container",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 14.0,
+              "cost": {
+                "amount": 2.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 220,
+                "y0": 170,
+                "x1": 480,
+                "y1": 250
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "frozen meat",
+              "quantity": 1.0,
+              "unit": "portion",
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 8.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 230,
+                "y0": 260,
+                "x1": 630,
+                "y1": 360
+              },
+              "confidence": null
+            },
+            {
+              "name": "jar",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 4.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 260,
+                "y0": 360,
+                "x1": 530,
+                "y1": 460
+              },
+              "confidence": null
+            },
+            {
+              "name": "plastic container",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 14.0,
+              "cost": {
+                "amount": 2.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 530,
+                "y0": 360,
+                "x1": 880,
+                "y1": 460
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "bottom shelf",
+          "items": [
+            {
+              "name": "jar",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 3.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 20,
+                "y0": 460,
+                "x1": 160,
+                "y1": 560
+              },
+              "confidence": null
+            },
+            {
+              "name": "plastic container",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 14.0,
+              "cost": {
+                "amount": 2.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 160,
+                "y0": 460,
+                "x1": 480,
+                "y1": 560
+              },
+              "confidence": null
+            },
+            {
+              "name": "cooked meat",
+              "quantity": 1.0,
+              "unit": "portion",
+              "shelf_life_days": 3.0,
+              "cost": {
+                "amount": 12.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 510,
+                "y0": 560,
+                "x1": 880,
+                "y1": 660
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"jar\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\"x0\": 50, \"y0\": 170, \"x1\": 210, \"y1\": 250}\n          },\n          {\n            \"name\": \"plastic container\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 2.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\"x0\": 220, \"y0\": 170, \"x1\": 480, \"y1\": 250}\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"frozen meat\",\n            \"quantity\": 1,\n            \"unit\": \"portion\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 8.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\"x0\": 230, \"y0\": 260, \"x1\": 630, \"y1\": 360}\n          },\n          {\n            \"name\": \"jar\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 4.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\"x0\": 260, \"y0\": 360, \"x1\": 530, \"y1\": 460}\n          },\n          {\n            \"name\": \"plastic container\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 2.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\"x0\": 530, \"y0\": 360, \"x1\": 880, \"y1\": 460}\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"jar\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 3.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\"x0\": 20, \"y0\": 460, \"x1\": 160, \"y1\": 560}\n          },\n          {\n            \"name\": \"plastic container\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 2.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\"x0\": 160, \"y0\": 460, \"x1\": 480, \"y1\": 560}\n          },\n          {\n            \"name\": \"cooked meat\",\n            \"quantity\": 1,\n            \"unit\": \"portion\",\n            \"shelf_life_days\": 3,\n            \"cost\": {\n              \"amount\": 12.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\"x0\": 510, \"y0\": 560, \"x1\": 880, \"y1\": 660}\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "gemma4-e2b",
+  "structured": "json_schema",
+  "elapsed_s": 124.542,
+  "usage": {
+    "completion_tokens": 1064,
+    "prompt_tokens": 1087,
+    "total_tokens": 2151
+  },
+  "mode": "auto",
+  "image": "fridge-05.jpg",
+  "scene": {
+    "seen": "Various canned goods, jars, and packaged foods are visible on multiple shelves inside a refrigerator.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"Various canned goods, jars, and packaged foods are visible on multiple shelves inside a refrigerator.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 20.498,
+      "usage": {
+        "completion_tokens": 50,
+        "prompt_tokens": 490,
+        "total_tokens": 540,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"jar\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\"x0\": 50, \"y0\": 170, \"x1\": 210, \"y1\": 250}\n          },\n          {\n            \"name\": \"plastic container\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 2.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\"x0\": 220, \"y0\": 170, \"x1\": 480, \"y1\": 250}\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"frozen meat\",\n            \"quantity\": 1,\n            \"unit\": \"portion\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\n              \"amount\": 8.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\"x0\": 230, \"y0\": 260, \"x1\": 630, \"y1\": 360}\n          },\n          {\n            \"name\": \"jar\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 4.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\"x0\": 260, \"y0\": 360, \"x1\": 530, \"y1\": 460}\n          },\n          {\n            \"name\": \"plastic container\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 2.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\"x0\": 530, \"y0\": 360, \"x1\": 880, \"y1\": 460}\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"jar\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 3.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\"x0\": 20, \"y0\": 460, \"x1\": 160, \"y1\": 560}\n          },\n          {\n            \"name\": \"plastic container\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 2.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\"x0\": 160, \"y0\": 460, \"x1\": 480, \"y1\": 560}\n          },\n          {\n            \"name\": \"cooked meat\",\n            \"quantity\": 1,\n            \"unit\": \"portion\",\n            \"shelf_life_days\": 3,\n            \"cost\": {\n              \"amount\": 12.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\"x0\": 510, \"y0\": 560, \"x1\": 880, \"y1\": 660}\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 104.044,
+      "usage": {
+        "completion_tokens": 1014,
+        "prompt_tokens": 597,
+        "total_tokens": 1611,
+        "prompt_tokens_details": {
+          "cached_tokens": 74
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T11:49:59.750854Z"
+}

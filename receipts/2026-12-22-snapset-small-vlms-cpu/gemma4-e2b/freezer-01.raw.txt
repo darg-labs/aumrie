@@ -1,0 +1,134 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "fish",
+            "quantity": 1,
+            "unit": "portion",
+            "shelf_life_days": 3,
+            "cost": {
+              "amount": 3.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 150,
+              "y0": 340,
+              "x1": 450,
+              "y1": 420
+            }
+          },
+          {
+            "name": "frozen vegetables",
+            "quantity": 1,
+            "unit": "bag",
+            "shelf_life_days": 180,
+            "cost": {
+              "amount": 4.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 450,
+              "y0": 330,
+              "x1": 650,
+              "y1": 420
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "frozen food",
+            "quantity": 1,
+            "unit": "bag",
+            "shelf_life_days": 180,
+            "cost": {
+              "amount": 5.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 120,
+              "y0": 520,
+              "x1": 500,
+              "y1": 620
+            }
+          },
+          {
+            "name": "plastic wrap",
+            "quantity": 1,
+            "unit": "roll",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 1.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 350,
+              "y0": 420,
+              "x1": 650,
+              "y1": 520
+            }
+          },
+          {
+            "name": "ice cube trays",
+            "quantity": 1,
+            "unit": "tray",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 6.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 650,
+              "y0": 420,
+              "x1": 850,
+              "y1": 520
+            }
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "frozen meat",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 180,
+            "cost": {
+              "amount": 7.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 110,
+              "y0": 620,
+              "x1": 500,
+              "y1": 720
+            }
+          },
+          {
+            "name": "mixed berries",
+            "quantity": 1,
+            "unit": "mix",
+            "shelf_life_days": 5,
+            "cost": {
+              "amount": 4.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 480,
+              "y0": 620,
+              "x1": 850,
+              "y1": 720
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

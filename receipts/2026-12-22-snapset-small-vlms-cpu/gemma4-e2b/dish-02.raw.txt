@@ -1,0 +1,35 @@
+{
+  "dish": {
+    "name": "Quinoa salad with mango and cucumber",
+    "shelf_life_days": 3,
+    "cooking_cost": {
+      "amount": 2.50,
+      "currency": "GBP"
+    },
+    "ingredients": [
+      {
+        "name": "quinoa",
+        "amount": ","
+      },
+      {
+        "name": "black beans",
+        "amount": ","
+      },
+      {
+        "name": "mango",
+        "amount": ","
+      },
+      {
+        "name": "cucumber",
+        "amount": ","
+      }
+    ],
+    "bbox": {
+      "x0": 280,
+      "y0": 450,
+      "x1": 710,
+      "y1": 730
+    }
+  },
+  "kind": "dish"
+}

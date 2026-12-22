@@ -1,0 +1,316 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity": 1,
+            "shelf_life_days": 0,
+            "cost": null
+          },
+          {
+            "name": "glass jar",
+            "quantity":

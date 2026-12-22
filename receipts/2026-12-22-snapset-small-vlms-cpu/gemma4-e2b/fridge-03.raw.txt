@@ -1,0 +1,99 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "cheese block",
+            "quantity": 1,
+            "unit": "block",
+            "shelf_life_days": 10,
+            "cost": null,
+            "bbox": {"x0": 370, "y0": 100, "x1": 620, "y1": 250}
+          },
+          {
+            "name": "butter",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": null,
+            "bbox": {"x0": 290, "y0": 260, "x1": 500, "y1": 350}
+          },
+          {
+            "name": "snacks",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 30,
+            "cost": null,
+            "bbox": {"x0": 500, "y0": 260, "x1": 620, "y1": 350}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "jarred food",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 30,
+            "cost": null,
+            "bbox": {"x0": 630, "y0": 370, "x1": 900, "y1": 470}
+          }
+        ]
+      },
+      {
+        "name": "lower shelf 1",
+        "items": [
+          {
+            "name": "bottle",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 14,
+            "cost": null,
+            "bbox": {"x0": 260, "y0": 570, "x1": 370, "y1": 740}
+          },
+          {
+            "name": "sauce/condiment",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 30,
+            "cost": null,
+            "bbox": {"x0": 370, "y0": 570, "x1": 500, "y1": 740}
+          },
+          {
+            "name": "bottle",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 14,
+            "cost": null,
+            "bbox": {"x0": 500, "y0": 570, "x1": 620, "y1": 740}
+          }
+        ]
+      },
+      {
+        "name": "lower shelf 2",
+        "items": [
+          {
+            "name": "ketchup",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 30,
+            "cost": null,
+            "bbox": {"x0": 500, "y0": 740, "x1": 620, "y1": 850}
+          },
+          {
+            "name": "mayonnaise",
+            "quantity": 1,
+            "unit": "tub",
+            "shelf_life_days": 14,
+            "cost": null,
+            "bbox": {"x0": 500, "y0": 850, "x1": 620, "y1": 980}
+          }
+        ]
+      }
+    ]
+  }
+}

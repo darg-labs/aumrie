@@ -1,0 +1,43 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "eggs",
+            "quantity": 5,
+            "unit": "count",
+            "shelf_life_days": 10,
+            "cost": {"amount": 0.20, "currency": "GBP"},
+            "bbox": {
+              "x0": 230,
+              "y0": 150,
+              "x1": 730,
+              "y1": 410
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "eggs",
+            "quantity": 5,
+            "unit": "count",
+            "shelf_life_days": 10,
+            "cost": {"amount": 0.20, "currency": "GBP"},
+            "bbox": {
+              "x0": 250,
+              "y0": 200,
+              "x1": 730,
+              "y1": 410
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

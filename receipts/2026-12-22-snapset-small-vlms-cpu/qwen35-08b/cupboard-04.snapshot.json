@@ -1,0 +1,365 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "other",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "Oregano",
+              "quantity": 1.0,
+              "unit": "spoonful",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Parsley",
+              "quantity": 1.0,
+              "unit": "spoonful",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Sesame",
+              "quantity": 1.0,
+              "unit": "spoonful",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Paprika",
+              "quantity": 1.0,
+              "unit": "spoonful",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Nutmeg",
+              "quantity": 1.0,
+              "unit": "spoonful",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Cinnamon",
+              "quantity": 1.0,
+              "unit": "spoonful",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Allspice",
+              "quantity": 1.0,
+              "unit": "spoonful",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Piri Piri",
+              "quantity": 1.0,
+              "unit": "spoonful",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "Oregano",
+              "quantity": 1.0,
+              "unit": "spoonful",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Parsley",
+              "quantity": 1.0,
+              "unit": "spoonful",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Sesame",
+              "quantity": 1.0,
+              "unit": "spoonful",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Paprika",
+              "quantity": 1.0,
+              "unit": "spoonful",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Nutmeg",
+              "quantity": 1.0,
+              "unit": "spoonful",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Cinnamon",
+              "quantity": 1.0,
+              "unit": "spoonful",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Allspice",
+              "quantity": 1.0,
+              "unit": "spoonful",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Piri Piri",
+              "quantity": 1.0,
+              "unit": "spoonful",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "bottom shelf",
+          "items": [
+            {
+              "name": "Oregano",
+              "quantity": 1.0,
+              "unit": "spoonful",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Parsley",
+              "quantity": 1.0,
+              "unit": "spoonful",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Sesame",
+              "quantity": 1.0,
+              "unit": "spoonful",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Paprika",
+              "quantity": 1.0,
+              "unit": "spoonful",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Nutmeg",
+              "quantity": 1.0,
+              "unit": "spoonful",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Cinnamon",
+              "quantity": 1.0,
+              "unit": "spoonful",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Allspice",
+              "quantity": 1.0,
+              "unit": "spoonful",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "Piri Piri",
+              "quantity": 1.0,
+              "unit": "spoonful",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"other\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"Oregano\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Parsley\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Sesame\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Paprika\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Nutmeg\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Cinnamon\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Allspice\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Piri Piri\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"Oregano\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Parsley\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Sesame\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Paprika\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Nutmeg\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Cinnamon\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Allspice\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Piri Piri\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"Oregano\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Parsley\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Sesame\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Paprika\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Nutmeg\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Cinnamon\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Allspice\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Piri Piri\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "qwen35-08b",
+  "structured": "json_schema",
+  "elapsed_s": 74.879,
+  "usage": {
+    "completion_tokens": 1685,
+    "prompt_tokens": 1886,
+    "total_tokens": 3571
+  },
+  "mode": "auto",
+  "image": "cupboard-04.jpg",
+  "scene": {
+    "seen": "A white wire rack holding several spice jars labeled with letters and names like Parsley, Oregano, and Paprika.",
+    "kind": "storage",
+    "location": "other"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"A white wire rack holding several spice jars labeled with letters and names like Parsley, Oregano, and Paprika.\",\n  \"kind\": \"storage\",\n  \"location\": \"other\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 14.439,
+      "usage": {
+        "completion_tokens": 51,
+        "prompt_tokens": 895,
+        "total_tokens": 946,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"other\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"Oregano\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Parsley\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Sesame\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Paprika\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Nutmeg\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Cinnamon\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Allspice\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Piri Piri\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"Oregano\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Parsley\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Sesame\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Paprika\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Nutmeg\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Cinnamon\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Allspice\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Piri Piri\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"Oregano\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Parsley\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Sesame\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Paprika\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Nutmeg\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Cinnamon\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Allspice\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"Piri Piri\",\n            \"quantity\": 1,\n            \"unit\": \"spoonful\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 60.44,
+      "usage": {
+        "completion_tokens": 1634,
+        "prompt_tokens": 991,
+        "total_tokens": 2625,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T10:37:30.206299Z"
+}

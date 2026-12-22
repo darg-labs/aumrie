@@ -1,0 +1,80 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "bag",
+            "quantity": 1,
+            "unit": "unit",
+            "shelf_life_days": 10,
+            "cost": null,
+            "bbox": {"x0": 0, "y0": 150, "x1": 480, "y1": 300}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "green vegetables",
+            "quantity": 1,
+            "unit": "bunch",
+            "shelf_life_days": 3,
+            "cost": {"amount": 1.50, "currency": "GBP"},
+            "bbox": {"x0": 10, "y0": 310, "x1": 470, "y1": 450}
+          },
+          {
+            "name": "green vegetables",
+            "quantity": 1,
+            "unit": "bunch",
+            "shelf_life_days": 3,
+            "cost": {"amount": 1.50, "currency": "GBP"},
+            "bbox": {"x0": 10, "y0": 450, "x1": 470, "y1": 550}
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "canned goods",
+            "quantity": 3,
+            "unit": "cans",
+            "shelf_life_days": 365,
+            "cost": {"amount": 1.00, "currency": "GBP"},
+            "bbox": {"x0": 10, "y0": 550, "x1": 470, "y1": 700}
+          }
+        ]
+      },
+      {
+        "name": "door",
+        "items": [
+          {
+            "name": "green drink",
+            "quantity": 1,
+            "unit": "can",
+            "shelf_life_days": 7,
+            "cost": {"amount": 1.20, "currency": "GBP"},
+            "bbox": {"x0": 200, "y0": 310, "x1": 400, "y1": 450}
+          }
+        ]
+      },
+      {
+        "name": "drawer",
+        "items": [
+          {
+            "name": "superfood item",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 30,
+            "cost": {"amount": 3.50, "currency": "GBP"},
+            "bbox": {"x0": 10, "y0": 450, "x1": 470, "y1": 550}
+          }
+        ]
+      }
+    ]
+  }
+}

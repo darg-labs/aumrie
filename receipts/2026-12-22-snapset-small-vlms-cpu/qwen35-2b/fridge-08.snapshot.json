@@ -1,0 +1,113 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "broccoli",
+              "quantity": 1.0,
+              "unit": "piece",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 0.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "eggplant",
+              "quantity": 2.0,
+              "unit": "piece",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "bottom shelf",
+          "items": [
+            {
+              "name": "zucchini",
+              "quantity": 2.0,
+              "unit": "piece",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"broccoli\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 0.5, \"currency\": \"GBP\"}\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"eggplant\",\n            \"quantity\": 2,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 2,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.0,\n              \"currency\": \"GBP\"\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "qwen35-2b",
+  "structured": "json_schema",
+  "elapsed_s": 159.159,
+  "usage": {
+    "completion_tokens": 351,
+    "prompt_tokens": 2079,
+    "total_tokens": 2430
+  },
+  "mode": "auto",
+  "image": "fridge-08.jpg",
+  "scene": {
+    "seen": "A drawer of a refrigerator containing fresh vegetables including eggplants, zucchini, broccoli, and tomatoes.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"A drawer of a refrigerator containing fresh vegetables including eggplants, zucchini, broccoli, and tomatoes.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 74.091,
+      "usage": {
+        "completion_tokens": 47,
+        "prompt_tokens": 991,
+        "total_tokens": 1038,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"broccoli\",\n            \"quantity\": 1,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 0.5, \"currency\": \"GBP\"}\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"eggplant\",\n            \"quantity\": 2,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"zucchini\",\n            \"quantity\": 2,\n            \"unit\": \"piece\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.0,\n              \"currency\": \"GBP\"\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 85.068,
+      "usage": {
+        "completion_tokens": 304,
+        "prompt_tokens": 1088,
+        "total_tokens": 1392,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T13:25:07.694988Z"
+}

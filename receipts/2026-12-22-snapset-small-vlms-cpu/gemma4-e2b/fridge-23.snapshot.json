@@ -1,0 +1,123 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "bottle",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 215,
+                "y0": 370,
+                "x1": 340,
+                "y1": 530
+              },
+              "confidence": null
+            },
+            {
+              "name": "bottle",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 345,
+                "y0": 370,
+                "x1": 460,
+                "y1": 530
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "bottle",
+              "quantity": 4.0,
+              "unit": null,
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 215,
+                "y0": 440,
+                "x1": 740,
+                "y1": 610
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"bottle\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 215,\n              \"y0\": 370,\n              \"x1\": 340,\n              \"y1\": 530\n            }\n          },\n          {\n            \"name\": \"bottle\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 345,\n              \"y0\": 370,\n              \"x1\": 460,\n              \"y1\": 530\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"bottle\",\n            \"quantity\": 4,\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 215,\n              \"y0\": 440,\n              \"x1\": 740,\n              \"y1\": 610\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "gemma4-e2b",
+  "structured": "json_schema",
+  "elapsed_s": 64.896,
+  "usage": {
+    "completion_tokens": 482,
+    "prompt_tokens": 1075,
+    "total_tokens": 1557
+  },
+  "mode": "auto",
+  "image": "fridge-23.jpg",
+  "scene": {
+    "seen": "Several bottles of green liquid products are visible on a shelf in a refrigerator compartment.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"Several bottles of green liquid products are visible on a shelf in a refrigerator compartment.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 20.918,
+      "usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 484,
+        "total_tokens": 532,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"bottle\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 215,\n              \"y0\": 370,\n              \"x1\": 340,\n              \"y1\": 530\n            }\n          },\n          {\n            \"name\": \"bottle\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 345,\n              \"y0\": 370,\n              \"x1\": 460,\n              \"y1\": 530\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"bottle\",\n            \"quantity\": 4,\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 215,\n              \"y0\": 440,\n              \"x1\": 740,\n              \"y1\": 610\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 43.978,
+      "usage": {
+        "completion_tokens": 434,
+        "prompt_tokens": 591,
+        "total_tokens": 1025,
+        "prompt_tokens_details": {
+          "cached_tokens": 74
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T12:17:44.653212Z"
+}

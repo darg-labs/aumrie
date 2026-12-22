@@ -1,0 +1,94 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "V8 Splash juice",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "Mae's Barbecue sauce",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "Glass bottle with foil",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "Red pot with foil",
+            "quantity": 1,
+            "unit": "pot",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "Bread loaf",
+            "quantity": 1,
+            "unit": "loaf",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "Green vegetables",
+            "quantity": 1,
+            "unit": "bag",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "Mola Oil",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "Oil bottle",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "Fat free skim milk",
+            "quantity": 1,
+            "unit": "gallon",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "Glass bottle with blue cap",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          },
+          {
+            "name": "Glass bottle with red cap",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.99, "currency": "GBP"}
+          }
+        ]
+      }
+    ]
+  }
+}

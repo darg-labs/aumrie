@@ -1,0 +1,97 @@
+{
+  "inventory": {
+    "location": "pantry",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "wine bottle",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 15.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 430,
+              "y0": 100,
+              "x1": 560,
+              "y1": 710
+            }
+          },
+          {
+            "name": "jar",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 5.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 240,
+              "y0": 450,
+              "x1": 430,
+              "y1": 660
+            }
+          },
+          {
+            "name": "jar",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 5.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 560,
+              "y0": 440,
+              "x1": 750,
+              "y1": 660
+            }
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "jar",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 5.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 150,
+              "y0": 660,
+              "x1": 350,
+              "y1": 850
+            }
+          },
+          {
+            "name": "bag",
+            "quantity": 1,
+            "unit": "bag",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 3.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 240,
+              "y0": 710,
+              "x1": 430,
+              "y1": 850
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "water",
+              "quantity": 1.0,
+              "unit": "bottle",
+              "shelf_life_days": 365.0,
+              "cost": null,
+              "bbox": {
+                "x0": 190,
+                "y0": 270,
+                "x1": 330,
+                "y1": 840
+              },
+              "confidence": null
+            },
+            {
+              "name": "beer",
+              "quantity": 1.0,
+              "unit": "bottle",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 340,
+                "y0": 270,
+                "x1": 470,
+                "y1": 840
+              },
+              "confidence": null
+            },
+            {
+              "name": "beer",
+              "quantity": 1.0,
+              "unit": "bottle",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 480,
+                "y0": 270,
+                "x1": 610,
+                "y1": 840
+              },
+              "confidence": null
+            },
+            {
+              "name": "beer",
+              "quantity": 1.0,
+              "unit": "bottle",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 620,
+                "y0": 270,
+                "x1": 750,
+                "y1": 840
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"water\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 190, \"y0\": 270, \"x1\": 330, \"y1\": 840}\n          },\n          {\n            \"name\": \"beer\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\"x0\": 340, \"y0\": 270, \"x1\": 470, \"y1\": 840}\n          },\n          {\n            \"name\": \"beer\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\"x0\": 480, \"y0\": 270, \"x1\": 610, \"y1\": 840}\n          },\n          {\n            \"name\": \"beer\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\"x0\": 620, \"y0\": 270, \"x1\": 750, \"y1\": 840}\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "gemma4-e2b",
+  "structured": "json_schema",
+  "elapsed_s": 61.584,
+  "usage": {
+    "completion_tokens": 538,
+    "prompt_tokens": 1063,
+    "total_tokens": 1601
+  },
+  "mode": "auto",
+  "image": "fridge-19.jpg",
+  "scene": {
+    "seen": "Several bottles of beverages are displayed on a shelf inside a refrigerator.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"Several bottles of beverages are displayed on a shelf inside a refrigerator.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 14.443,
+      "usage": {
+        "completion_tokens": 45,
+        "prompt_tokens": 478,
+        "total_tokens": 523,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"water\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 190, \"y0\": 270, \"x1\": 330, \"y1\": 840}\n          },\n          {\n            \"name\": \"beer\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\"x0\": 340, \"y0\": 270, \"x1\": 470, \"y1\": 840}\n          },\n          {\n            \"name\": \"beer\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\"x0\": 480, \"y0\": 270, \"x1\": 610, \"y1\": 840}\n          },\n          {\n            \"name\": \"beer\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\"x0\": 620, \"y0\": 270, \"x1\": 750, \"y1\": 840}\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 47.141,
+      "usage": {
+        "completion_tokens": 493,
+        "prompt_tokens": 585,
+        "total_tokens": 1078,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T12:13:50.174586Z"
+}

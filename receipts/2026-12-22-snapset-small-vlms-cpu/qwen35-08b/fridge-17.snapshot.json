@@ -1,0 +1,456 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "oranges",
+              "quantity": 6.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green vegetables",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "crisper",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "water bottle",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "dark bottle",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "bottom shelf",
+          "items": [
+            {
+              "name": "apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "red apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "red apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": 0.0,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "green apple",
+              "quantity": 1.0,
+              "unit": "pcs",
+              "shelf_life_days": null,
+              "cost": null,
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"oranges\",\n            \"quantity\": 6,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green vegetables\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"crisper\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"water bottle\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"dark bottle\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"red apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"red apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf",
+  "repairs": [
+    "closed truncated JSON",
+    "inferred kind=storage"
+  ],
+  "model": "qwen35-08b",
+  "structured": "json_schema",
+  "elapsed_s": 93.694,
+  "usage": {
+    "completion_tokens": 2089,
+    "prompt_tokens": 2079,
+    "total_tokens": 4168
+  },
+  "mode": "auto",
+  "image": "fridge-17.jpg",
+  "scene": {
+    "seen": "A refrigerator with shelves containing oranges, a plastic container, and vegetables.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"A refrigerator with shelves containing oranges, a plastic container, and vegetables.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 14.938,
+      "usage": {
+        "completion_tokens": 41,
+        "prompt_tokens": 991,
+        "total_tokens": 1032,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"oranges\",\n            \"quantity\": 6,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green vegetables\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"crisper\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"water bottle\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"dark bottle\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"red apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"red apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf_life_days\": 0,\n            \"cost\": null\n          },\n          {\n            \"name\": \"green apple\",\n            \"quantity\": 1,\n            \"unit\": \"pcs\",\n            \"shelf",
+      "structured": "json_schema",
+      "elapsed_s": 78.756,
+      "usage": {
+        "completion_tokens": 2048,
+        "prompt_tokens": 1088,
+        "total_tokens": 3136,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T11:09:51.909336Z"
+}

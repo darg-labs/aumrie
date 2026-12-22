@@ -1,0 +1,422 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "butter",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "cheese",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"butter\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"",
+  "repairs": [
+    "closed truncated JSON",
+    "inferred kind=storage",
+    "middle shelf/cheese: cost {'amount': 1.5} -> 1.5 GBP"
+  ],
+  "model": "qwen35-2b",
+  "structured": "json_schema",
+  "elapsed_s": 244.013,
+  "usage": {
+    "completion_tokens": 2094,
+    "prompt_tokens": 2079,
+    "total_tokens": 4173
+  },
+  "mode": "auto",
+  "image": "fridge-03.jpg",
+  "scene": {
+    "seen": "The image shows the interior shelves of an open refrigerator stocked with various condiments and packaged goods.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"The image shows the interior shelves of an open refrigerator stocked with various condiments and packaged goods.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 47.147,
+      "usage": {
+        "completion_tokens": 46,
+        "prompt_tokens": 991,
+        "total_tokens": 1037,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"butter\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          },\n          {\n            \"name\": \"cheese\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"",
+      "structured": "json_schema",
+      "elapsed_s": 196.866,
+      "usage": {
+        "completion_tokens": 2048,
+        "prompt_tokens": 1088,
+        "total_tokens": 3136,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T13:10:08.131063Z"
+}

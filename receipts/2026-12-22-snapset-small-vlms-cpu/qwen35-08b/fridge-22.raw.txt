@@ -1,0 +1,74 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "door",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "drawer",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 1,
+            "cost": {"amount": 10, "currency": "GBP"}
+          }
+        ]
+      }
+    ]
+  }
+}

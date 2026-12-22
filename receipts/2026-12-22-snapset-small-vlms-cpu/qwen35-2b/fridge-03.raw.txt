@@ -1,0 +1,297 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "butter",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.5,
+              "

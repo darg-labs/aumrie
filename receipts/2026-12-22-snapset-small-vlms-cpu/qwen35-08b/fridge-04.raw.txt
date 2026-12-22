@@ -1,0 +1,233 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "wine",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount

@@ -1,0 +1,88 @@
+{
+  "snapshot": {
+    "kind": "dish",
+    "inventory": null,
+    "dish": {
+      "name": "hawaiian steak bowl",
+      "shelf_life_days": 5.0,
+      "cooking_cost": {
+        "amount": 12.5,
+        "currency": "GBP"
+      },
+      "ingredients": [
+        {
+          "name": "steak",
+          "amount": "{\"bbox\": [91, 297, 791, 736]},"
+        },
+        {
+          "name": "rice",
+          "amount": "{\"bbox\": [113, 658, 890, 951]},"
+        },
+        {
+          "name": "eggs",
+          "amount": "{\"bbox\": [130, 208, 862, 686]},"
+        },
+        {
+          "name": "chicken noodle",
+          "amount": "{\"bbox\": [163, 17, 580, 309]},"
+        },
+        {
+          "name": "macaroni salad",
+          "amount": "{\"bbox\": [529, 42, 818, 345]},"
+        }
+      ],
+      "bbox": null
+    }
+  },
+  "raw_text": "{\n  \"dish\": {\n    \"name\": \"hawaiian steak bowl\",\n    \"shelf_life_days\": 5,\n    \"cooking_cost\": {\"amount\": 12.5, \"currency\": \"GBP\"},\n    \"ingredients\": [\n      {\n        \"name\": \"steak\",\n        \"amount\": \"{\\\"bbox\\\": [91, 297, 791, 736]},\"\n      },\n      {\n        \"name\": \"rice\",\n        \"amount\": \"{\\\"bbox\\\": [113, 658, 890, 951]},\"\n      },\n      {\n        \"name\": \"eggs\",\n        \"amount\": \"{\\\"bbox\\\": [130, 208, 862, 686]},\"\n      },\n      {\n        \"name\": \"chicken noodle\",\n        \"amount\": \"{\\\"bbox\\\": [163, 17, 580, 309]},\"\n      },\n      {\n        \"name\": \"macaroni salad\",\n        \"amount\": \"{\\\"bbox\\\": [529, 42, 818, 345]},\"\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=dish"
+  ],
+  "model": "qwen35-2b",
+  "structured": "json_schema",
+  "elapsed_s": 92.107,
+  "usage": {
+    "completion_tokens": 345,
+    "prompt_tokens": 1954,
+    "total_tokens": 2299
+  },
+  "mode": "auto",
+  "image": "dish-05.jpg",
+  "scene": {
+    "seen": "A takeout container with rice, steak topped with fried eggs, noodles, and macaroni salad.",
+    "kind": "dish",
+    "location": "pantry"
+  },
+  "routed_to": "dish",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"A takeout container with rice, steak topped with fried eggs, noodles, and macaroni salad.\",\n  \"kind\": \"dish\",\n  \"location\": \"pantry\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 40.197,
+      "usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 991,
+        "total_tokens": 1039,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "step": "dish",
+      "raw_text": "{\n  \"dish\": {\n    \"name\": \"hawaiian steak bowl\",\n    \"shelf_life_days\": 5,\n    \"cooking_cost\": {\"amount\": 12.5, \"currency\": \"GBP\"},\n    \"ingredients\": [\n      {\n        \"name\": \"steak\",\n        \"amount\": \"{\\\"bbox\\\": [91, 297, 791, 736]},\"\n      },\n      {\n        \"name\": \"rice\",\n        \"amount\": \"{\\\"bbox\\\": [113, 658, 890, 951]},\"\n      },\n      {\n        \"name\": \"eggs\",\n        \"amount\": \"{\\\"bbox\\\": [130, 208, 862, 686]},\"\n      },\n      {\n        \"name\": \"chicken noodle\",\n        \"amount\": \"{\\\"bbox\\\": [163, 17, 580, 309]},\"\n      },\n      {\n        \"name\": \"macaroni salad\",\n        \"amount\": \"{\\\"bbox\\\": [529, 42, 818, 345]},\"\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 51.91,
+      "usage": {
+        "completion_tokens": 297,
+        "prompt_tokens": 963,
+        "total_tokens": 1260,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T12:50:36.644829Z"
+}

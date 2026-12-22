@@ -1,0 +1,28 @@
+{
+  "dish": {
+    "name": "Chicken and potato salad",
+    "shelf_life_days": 3,
+    "cooking_cost": {
+      "amount": 4.50,
+      "currency": "GBP"
+    },
+    "ingredients": [
+      {
+        "name": "chicken breast",
+        "amount": ")[100, 250, 400, 450"
+      },
+      {
+        "name": "potato",
+        "amount": "large quantity"
+      },
+      {
+        "name": "parsley",
+        "amount": "small amount"
+      },
+      {
+        "name": "red pepper",
+        "amount": "small amount"
+      }
+    ]
+  }
+}

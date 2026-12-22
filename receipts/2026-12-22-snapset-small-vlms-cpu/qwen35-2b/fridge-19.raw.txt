@@ -1,0 +1,66 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "soju",
+            "quantity": 3,
+            "unit": "bottle",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "soju",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "soju",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "soju",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "soju",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "soju",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "soju",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          }
+        ]
+      }
+    ]
+  }
+}

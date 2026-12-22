@@ -1,0 +1,59 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "egg",
+            "quantity": 3,
+            "unit": "each",
+            "shelf_life_days": 14,
+            "cost": {"amount": 0.05, "currency": "GBP"}
+          },
+          {
+            "name": "egg",
+            "quantity": 2,
+            "unit": "each",
+            "shelf_life_days": 14,
+            "cost": {
+              "amount": 0.05,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "egg",
+            "quantity": 2,
+            "unit": "each",
+            "shelf_life_days": 14,
+            "cost": {
+              "amount": 0.05,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "egg",
+            "quantity": 2,
+            "unit": "each",
+            "shelf_life_days": 14,
+            "cost": {
+              "amount": 0.05,
+              "currency": "GBP"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

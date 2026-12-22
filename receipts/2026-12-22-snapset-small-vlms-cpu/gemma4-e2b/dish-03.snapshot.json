@@ -1,0 +1,87 @@
+{
+  "snapshot": {
+    "kind": "dish",
+    "inventory": null,
+    "dish": {
+      "name": "Kabob/Shawarma Platter",
+      "shelf_life_days": 2.0,
+      "cooking_cost": {
+        "amount": 5.0,
+        "currency": "GBP"
+      },
+      "ingredients": [
+        {
+          "name": "meat",
+          "amount": ","
+        },
+        {
+          "name": "pita bread",
+          "amount": "1"
+        },
+        {
+          "name": "sauce",
+          "amount": "1"
+        },
+        {
+          "name": "salad",
+          "amount": "1"
+        }
+      ],
+      "bbox": {
+        "x0": 110,
+        "y0": 310,
+        "x1": 870,
+        "y1": 920
+      }
+    }
+  },
+  "raw_text": "{\n  \"dish\": {\n    \"name\": \"Kabob/Shawarma Platter\",\n    \"shelf_life_days\": 2,\n    \"cooking_cost\": {\n      \"amount\": 5.00,\n      \"currency\": \"GBP\"\n    },\n    \"ingredients\": [\n      {\n        \"name\": \"meat\",\n        \"amount\": \",\"\n      },\n      {\n        \"name\": \"pita bread\",\n        \"amount\": \"1\"\n      },\n      {\n        \"name\": \"sauce\",\n        \"amount\": \"1\"\n      },\n      {\n        \"name\": \"salad\",\n        \"amount\": \"1\"\n      }\n    ],\n    \"bbox\": {\n      \"x0\": 110,\n      \"y0\": 310,\n      \"x1\": 870,\n      \"y1\": 920\n    }\n  },\n  \"kind\": \"dish\"\n}",
+  "repairs": [],
+  "model": "gemma4-e2b",
+  "structured": "json_schema",
+  "elapsed_s": 41.905,
+  "usage": {
+    "completion_tokens": 285,
+    "prompt_tokens": 953,
+    "total_tokens": 1238
+  },
+  "mode": "auto",
+  "image": "dish-03.jpg",
+  "scene": {
+    "seen": "A plate of food featuring meat, rice, and a sauce is presented on a white plate.",
+    "kind": "dish",
+    "location": "other"
+  },
+  "routed_to": "dish",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"A plate of food featuring meat, rice, and a sauce is presented on a white plate.\",\n  \"kind\": \"dish\",\n  \"location\": \"other\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 15.477,
+      "usage": {
+        "completion_tokens": 50,
+        "prompt_tokens": 488,
+        "total_tokens": 538,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    },
+    {
+      "step": "dish",
+      "raw_text": "{\n  \"dish\": {\n    \"name\": \"Kabob/Shawarma Platter\",\n    \"shelf_life_days\": 2,\n    \"cooking_cost\": {\n      \"amount\": 5.00,\n      \"currency\": \"GBP\"\n    },\n    \"ingredients\": [\n      {\n        \"name\": \"meat\",\n        \"amount\": \",\"\n      },\n      {\n        \"name\": \"pita bread\",\n        \"amount\": \"1\"\n      },\n      {\n        \"name\": \"sauce\",\n        \"amount\": \"1\"\n      },\n      {\n        \"name\": \"salad\",\n        \"amount\": \"1\"\n      }\n    ],\n    \"bbox\": {\n      \"x0\": 110,\n      \"y0\": 310,\n      \"x1\": 870,\n      \"y1\": 920\n    }\n  },\n  \"kind\": \"dish\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 26.428,
+      "usage": {
+        "completion_tokens": 235,
+        "prompt_tokens": 465,
+        "total_tokens": 700,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T11:36:02.259635Z"
+}

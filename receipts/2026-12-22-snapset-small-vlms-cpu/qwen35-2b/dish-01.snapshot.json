@@ -1,0 +1,84 @@
+{
+  "snapshot": {
+    "kind": "dish",
+    "inventory": null,
+    "dish": {
+      "name": "breaded fish",
+      "shelf_life_days": 5.0,
+      "cooking_cost": {
+        "amount": 15.0,
+        "currency": "GBP"
+      },
+      "ingredients": [
+        {
+          "name": "fish",
+          "amount": "{\"type\": \"number\", \"value\": 1}"
+        },
+        {
+          "name": "breadcrumbs",
+          "amount": "{\"type\": \"number\", \"value\": 1}"
+        },
+        {
+          "name": "potatoes",
+          "amount": "{\"type\": \"number\", \"value\": 2}"
+        },
+        {
+          "name": "green beans",
+          "amount": "{\"type\": \"number\", \"value\": 1}"
+        }
+      ],
+      "bbox": null
+    }
+  },
+  "raw_text": "{\n  \"dish\": {\n    \"name\": \"breaded fish\",\n    \"shelf_life_days\": 5,\n    \"cooking_cost\": {\"amount\": 15.0, \"currency\": \"GBP\"},\n    \"ingredients\": [\n      {\n        \"name\": \"fish\",\n        \"amount\": \"{\\\"type\\\": \\\"number\\\", \\\"value\\\": 1}\"\n      },\n      {\n        \"name\": \"breadcrumbs\",\n        \"amount\": \"{\\\"type\\\": \\\"number\\\", \\\"value\\\": 1}\"\n      },\n      {\n        \"name\": \"potatoes\",\n        \"amount\": \"{\\\"type\\\": \\\"number\\\", \\\"value\\\": 2}\"\n      },\n      {\n        \"name\": \"green beans\",\n        \"amount\": \"{\\\"type\\\": \\\"number\\\", \\\"value\\\": 1}\"\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=dish"
+  ],
+  "model": "qwen35-2b",
+  "structured": "json_schema",
+  "elapsed_s": 88.418,
+  "usage": {
+    "completion_tokens": 247,
+    "prompt_tokens": 1954,
+    "total_tokens": 2201
+  },
+  "mode": "auto",
+  "image": "dish-01.jpg",
+  "scene": {
+    "seen": "A plate of cooked food with breaded chicken, potatoes, and green beans, accompanied by cutlery.",
+    "kind": "dish",
+    "location": "other"
+  },
+  "routed_to": "dish",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"A plate of cooked food with breaded chicken, potatoes, and green beans, accompanied by cutlery.\",\n  \"kind\": \"dish\",\n  \"location\": \"other\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 39.185,
+      "usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 991,
+        "total_tokens": 1039,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "step": "dish",
+      "raw_text": "{\n  \"dish\": {\n    \"name\": \"breaded fish\",\n    \"shelf_life_days\": 5,\n    \"cooking_cost\": {\"amount\": 15.0, \"currency\": \"GBP\"},\n    \"ingredients\": [\n      {\n        \"name\": \"fish\",\n        \"amount\": \"{\\\"type\\\": \\\"number\\\", \\\"value\\\": 1}\"\n      },\n      {\n        \"name\": \"breadcrumbs\",\n        \"amount\": \"{\\\"type\\\": \\\"number\\\", \\\"value\\\": 1}\"\n      },\n      {\n        \"name\": \"potatoes\",\n        \"amount\": \"{\\\"type\\\": \\\"number\\\", \\\"value\\\": 2}\"\n      },\n      {\n        \"name\": \"green beans\",\n        \"amount\": \"{\\\"type\\\": \\\"number\\\", \\\"value\\\": 1}\"\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 49.233,
+      "usage": {
+        "completion_tokens": 199,
+        "prompt_tokens": 963,
+        "total_tokens": 1162,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T12:43:39.639893Z"
+}

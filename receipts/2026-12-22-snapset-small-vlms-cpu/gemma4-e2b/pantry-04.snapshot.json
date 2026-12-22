@@ -1,0 +1,179 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "pantry",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "pickles",
+              "quantity": 4.0,
+              "unit": "jars",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 110,
+                "y0": 100,
+                "x1": 300,
+                "y1": 240
+              },
+              "confidence": null
+            },
+            {
+              "name": "pickles",
+              "quantity": 4.0,
+              "unit": "jars",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 310,
+                "y0": 100,
+                "x1": 500,
+                "y1": 240
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "pickles",
+              "quantity": 6.0,
+              "unit": "jars",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 110,
+                "y0": 250,
+                "x1": 300,
+                "y1": 390
+              },
+              "confidence": null
+            },
+            {
+              "name": "pickles",
+              "quantity": 6.0,
+              "unit": "jars",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 310,
+                "y0": 250,
+                "x1": 500,
+                "y1": 390
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "bottom shelf",
+          "items": [
+            {
+              "name": "pickles",
+              "quantity": 8.0,
+              "unit": "jars",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 110,
+                "y0": 400,
+                "x1": 300,
+                "y1": 540
+              },
+              "confidence": null
+            },
+            {
+              "name": "pickles",
+              "quantity": 8.0,
+              "unit": "jars",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 310,
+                "y0": 400,
+                "x1": 500,
+                "y1": 540
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"pantry\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"pickles\",\n            \"quantity\": 4,\n            \"unit\": \"jars\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 110,\n              \"y0\": 100,\n              \"x1\": 300,\n              \"y1\": 240\n            }\n          },\n          {\n            \"name\": \"pickles\",\n            \"quantity\": 4,\n            \"unit\": \"jars\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 310,\n              \"y0\": 100,\n              \"x1\": 500,\n              \"y1\": 240\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"pickles\",\n            \"quantity\": 6,\n            \"unit\": \"jars\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 110,\n              \"y0\": 250,\n              \"x1\": 300,\n              \"y1\": 390\n            }\n          },\n          {\n            \"name\": \"pickles\",\n            \"quantity\": 6,\n            \"unit\": \"jars\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 310,\n              \"y0\": 250,\n              \"x1\": 500,\n              \"y1\": 390\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"pickles\",\n            \"quantity\": 8,\n            \"unit\": \"jars\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 110,\n              \"y0\": 400,\n              \"x1\": 300,\n              \"y1\": 540\n            }\n          },\n          {\n            \"name\": \"pickles\",\n            \"quantity\": 8,\n            \"unit\": \"jars\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 310,\n              \"y0\": 400,\n              \"x1\": 500,\n              \"y1\": 540\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "gemma4-e2b",
+  "structured": "json_schema",
+  "elapsed_s": 88.859,
+  "usage": {
+    "completion_tokens": 905,
+    "prompt_tokens": 1075,
+    "total_tokens": 1980
+  },
+  "mode": "auto",
+  "image": "pantry-04.jpg",
+  "scene": {
+    "seen": "Several jars of preserved fruits and vegetables are displayed on a shelf.",
+    "kind": "storage",
+    "location": "pantry"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"Several jars of preserved fruits and vegetables are displayed on a shelf.\",\n  \"kind\": \"storage\",\n  \"location\": \"pantry\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 14.515,
+      "usage": {
+        "completion_tokens": 45,
+        "prompt_tokens": 484,
+        "total_tokens": 529,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"pantry\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"pickles\",\n            \"quantity\": 4,\n            \"unit\": \"jars\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 110,\n              \"y0\": 100,\n              \"x1\": 300,\n              \"y1\": 240\n            }\n          },\n          {\n            \"name\": \"pickles\",\n            \"quantity\": 4,\n            \"unit\": \"jars\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 310,\n              \"y0\": 100,\n              \"x1\": 500,\n              \"y1\": 240\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"pickles\",\n            \"quantity\": 6,\n            \"unit\": \"jars\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 110,\n              \"y0\": 250,\n              \"x1\": 300,\n              \"y1\": 390\n            }\n          },\n          {\n            \"name\": \"pickles\",\n            \"quantity\": 6,\n            \"unit\": \"jars\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 310,\n              \"y0\": 250,\n              \"x1\": 500,\n              \"y1\": 390\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"pickles\",\n            \"quantity\": 8,\n            \"unit\": \"jars\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 110,\n              \"y0\": 400,\n              \"x1\": 300,\n              \"y1\": 540\n            }\n          },\n          {\n            \"name\": \"pickles\",\n            \"quantity\": 8,\n            \"unit\": \"jars\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 310,\n              \"y0\": 400,\n              \"x1\": 500,\n              \"y1\": 540\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 74.344,
+      "usage": {
+        "completion_tokens": 860,
+        "prompt_tokens": 591,
+        "total_tokens": 1451,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T12:27:24.058773Z"
+}

@@ -1,0 +1,125 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "milk",
+              "quantity": 1.0,
+              "unit": "L",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "eggs",
+              "quantity": 1.0,
+              "unit": "carton",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "cod",
+              "quantity": 1.0,
+              "unit": "whole",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "bottom shelf",
+          "items": [
+            {
+              "name": "mayonnaise",
+              "quantity": 1.0,
+              "unit": "L",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"milk\",\n            \"quantity\": 1,\n            \"unit\": \"L\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"eggs\",\n            \"quantity\": 1,\n            \"unit\": \"carton\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"cod\",\n            \"quantity\": 1,\n            \"unit\": \"whole\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"mayonnaise\",\n            \"quantity\": 1,\n            \"unit\": \"L\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "qwen35-2b",
+  "structured": "json_schema",
+  "elapsed_s": 109.603,
+  "usage": {
+    "completion_tokens": 428,
+    "prompt_tokens": 1887,
+    "total_tokens": 2315
+  },
+  "mode": "auto",
+  "image": "fridge-02.jpg",
+  "scene": {
+    "seen": "A large fish on a plate inside a refrigerator, with a carton of eggs and a package of mayonnaise on the same shelf.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"A large fish on a plate inside a refrigerator, with a carton of eggs and a package of mayonnaise on the same shelf.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 36.885,
+      "usage": {
+        "completion_tokens": 54,
+        "prompt_tokens": 895,
+        "total_tokens": 949,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"milk\",\n            \"quantity\": 1,\n            \"unit\": \"L\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 1.5, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"eggs\",\n            \"quantity\": 1,\n            \"unit\": \"carton\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"cod\",\n            \"quantity\": 1,\n            \"unit\": \"whole\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"mayonnaise\",\n            \"quantity\": 1,\n            \"unit\": \"L\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\n              \"amount\": 1.5,\n              \"currency\": \"GBP\"\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 72.718,
+      "usage": {
+        "completion_tokens": 374,
+        "prompt_tokens": 992,
+        "total_tokens": 1366,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T13:06:03.756058Z"
+}

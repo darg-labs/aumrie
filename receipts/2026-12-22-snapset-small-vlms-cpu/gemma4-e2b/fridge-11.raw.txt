@@ -1,0 +1,134 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "jar",
+            "quantity": 1,
+            "unit": "unit",
+            "shelf_life_days": 14,
+            "cost": {
+              "amount": 1.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 150,
+              "y0": 170,
+              "x1": 370,
+              "y1": 310
+            }
+          },
+          {
+            "name": "bottle",
+            "quantity": 1,
+            "unit": "unit",
+            "shelf_life_days": 30,
+            "cost": {
+              "amount": 2.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 380,
+              "y0": 100,
+              "x1": 550,
+              "y1": 240
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "box",
+            "quantity": 1,
+            "unit": "unit",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 3.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 370,
+              "y0": 220,
+              "x1": 550,
+              "y1": 410
+            }
+          },
+          {
+            "name": "bag",
+            "quantity": 1,
+            "unit": "unit",
+            "shelf_life_days": 7,
+            "cost": {
+              "amount": 1.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 230,
+              "y0": 330,
+              "x1": 500,
+              "y1": 460
+            }
+          },
+          {
+            "name": "bag",
+            "quantity": 1,
+            "unit": "unit",
+            "shelf_life_days": 7,
+            "cost": {
+              "amount": 1.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 450,
+              "y0": 370,
+              "x1": 600,
+              "y1": 510
+            }
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "meat",
+            "quantity": 1,
+            "unit": "portion",
+            "shelf_life_days": 2,
+            "cost": {
+              "amount": 5.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 150,
+              "y0": 460,
+              "x1": 450,
+              "y1": 650
+            }
+          },
+          {
+            "name": "frozen_item",
+            "quantity": 1,
+            "unit": "item",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 4.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 370,
+              "y0": 510,
+              "x1": 600,
+              "y1": 750
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

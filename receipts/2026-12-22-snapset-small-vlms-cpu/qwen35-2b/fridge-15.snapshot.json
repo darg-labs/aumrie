@@ -1,0 +1,113 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "maple syrup",
+              "quantity": 1.0,
+              "unit": "bottle",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "lemons",
+              "quantity": 10.0,
+              "unit": "each",
+              "shelf_life_days": 14.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "bottom shelf",
+          "items": [
+            {
+              "name": "limes",
+              "quantity": 6.0,
+              "unit": "each",
+              "shelf_life_days": 14.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"maple syrup\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 10.0, \"currency\": \"GBP\"}\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"lemons\",\n            \"quantity\": 10,\n            \"unit\": \"each\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 10.0,\n              \"currency\": \"GBP\"\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"limes\",\n            \"quantity\": 6,\n            \"unit\": \"each\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 10.0,\n              \"currency\": \"GBP\"\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "qwen35-2b",
+  "structured": "json_schema",
+  "elapsed_s": 100.852,
+  "usage": {
+    "completion_tokens": 360,
+    "prompt_tokens": 2079,
+    "total_tokens": 2439
+  },
+  "mode": "auto",
+  "image": "fridge-15.jpg",
+  "scene": {
+    "seen": "A refrigerator with a bottle of maple syrup on the top shelf and lemons and limes on the bottom shelf.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"A refrigerator with a bottle of maple syrup on the top shelf and lemons and limes on the bottom shelf.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 44.31,
+      "usage": {
+        "completion_tokens": 50,
+        "prompt_tokens": 991,
+        "total_tokens": 1041,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"maple syrup\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 10.0, \"currency\": \"GBP\"}\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"lemons\",\n            \"quantity\": 10,\n            \"unit\": \"each\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 10.0,\n              \"currency\": \"GBP\"\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"limes\",\n            \"quantity\": 6,\n            \"unit\": \"each\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 10.0,\n              \"currency\": \"GBP\"\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 56.542,
+      "usage": {
+        "completion_tokens": 310,
+        "prompt_tokens": 1088,
+        "total_tokens": 1398,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T13:49:12.752873Z"
+}

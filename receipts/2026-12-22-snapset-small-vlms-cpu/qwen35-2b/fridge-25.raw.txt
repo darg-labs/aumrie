@@ -1,0 +1,237 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "pineapple",
+            "quantity": 2,
+            "unit": "pieces",
+            "shelf_life_days": 7,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 1,
+            "unit": "loaf",
+            "shelf_life_days": 10,
+            "cost": {"amount": 2.0, "currency": "GBP"}
+          },
+          {
+            "name": "green sauce",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.2, "currency": "GBP"}
+          },
+          {
+            "name": "green sauce",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 14,
+            "cost": {"amount": 1.2, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 21,
+            "cost": {"amount": 1.8, "currency": "GBP"}
+          },
+          {
+            "name": "green juice",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 7,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 21,
+            "cost": {"amount": 1.8, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 21,
+            "cost": {"amount": 1.8, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 21,
+            "cost": {"amount": 1.8, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 21,
+            "cost": {"amount": 1.8, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 21,
+            "cost": {"amount": 1.8, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 21,
+            "cost": {"amount": 1.8, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 21,
+            "cost": {"amount": 1.8, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 21,
+            "cost": {"amount": 1.8, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 21,
+            "cost": {"amount": 1.8, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 21,
+            "cost": {"amount": 1.8, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 21,
+            "cost": {"amount": 1.8, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 21,
+            "cost": {"amount": 1.8, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 21,
+            "cost": {"amount": 1.8, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 21,
+            "cost": {"amount": 1.8, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 21,
+            "cost": {"amount": 1.8, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 21,
+            "cost": {"amount": 1.8, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 21,
+            "cost": {"amount": 1.8, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 21,
+            "cost": {"amount": 1.8, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 21,
+            "cost": {"amount": 1.8, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 21,
+            "cost": {"amount": 1.8, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 21,
+            "cost": {"amount": 1.8, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 21,
+            "cost": {"amount": 1.8, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 21,
+            "cost": {"amount": 1.8, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 21,
+            "cost": {"amount": 1.8, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 21,
+            "cost": {"amount": 1.8, "currency": "GBP"}
+          },
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 21,
+            "cost": {"amount": 1.8, "currency": "GBP"}
+          },
+          {

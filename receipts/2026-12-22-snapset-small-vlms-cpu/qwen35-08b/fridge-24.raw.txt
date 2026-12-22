@@ -1,0 +1,227 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "bread",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "potatoes",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "tomatoes",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "onions",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "carrots",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "lettuce",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "lettuce",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "lettuce",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "lettuce",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "lettuce",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "lettuce",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "lettuce",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "lettuce",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "lettuce",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "lettuce",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "lettuce",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "lettuce",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "lettuce",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "lettuce",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "lettuce",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "lettuce",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "lettuce",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "lettuce",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "lettuce",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "lettuce",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "lettuce",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "lettuce",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "lettuce",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "lettuce",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "lettuce",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "lettuce",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "lettuce",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "lettuce",
+            "quantity": 1,
+            "shelf_life_days": 365,
+            "cost": {"amount": 12.5, "currency": "GBP"}
+          },
+          {
+            "name": "lettuce",
+            "quantity": 1,
+            "shelf_life_days":

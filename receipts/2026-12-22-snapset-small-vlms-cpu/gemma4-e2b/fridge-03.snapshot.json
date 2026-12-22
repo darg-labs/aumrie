@@ -1,0 +1,208 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "cheese block",
+              "quantity": 1.0,
+              "unit": "block",
+              "shelf_life_days": 10.0,
+              "cost": null,
+              "bbox": {
+                "x0": 370,
+                "y0": 100,
+                "x1": 620,
+                "y1": 250
+              },
+              "confidence": null
+            },
+            {
+              "name": "butter",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 14.0,
+              "cost": null,
+              "bbox": {
+                "x0": 290,
+                "y0": 260,
+                "x1": 500,
+                "y1": 350
+              },
+              "confidence": null
+            },
+            {
+              "name": "snacks",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 30.0,
+              "cost": null,
+              "bbox": {
+                "x0": 500,
+                "y0": 260,
+                "x1": 620,
+                "y1": 350
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "jarred food",
+              "quantity": 1.0,
+              "unit": "jar",
+              "shelf_life_days": 30.0,
+              "cost": null,
+              "bbox": {
+                "x0": 630,
+                "y0": 370,
+                "x1": 900,
+                "y1": 470
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "lower shelf 1",
+          "items": [
+            {
+              "name": "bottle",
+              "quantity": 1.0,
+              "unit": "bottle",
+              "shelf_life_days": 14.0,
+              "cost": null,
+              "bbox": {
+                "x0": 260,
+                "y0": 570,
+                "x1": 370,
+                "y1": 740
+              },
+              "confidence": null
+            },
+            {
+              "name": "sauce/condiment",
+              "quantity": 1.0,
+              "unit": "bottle",
+              "shelf_life_days": 30.0,
+              "cost": null,
+              "bbox": {
+                "x0": 370,
+                "y0": 570,
+                "x1": 500,
+                "y1": 740
+              },
+              "confidence": null
+            },
+            {
+              "name": "bottle",
+              "quantity": 1.0,
+              "unit": "bottle",
+              "shelf_life_days": 14.0,
+              "cost": null,
+              "bbox": {
+                "x0": 500,
+                "y0": 570,
+                "x1": 620,
+                "y1": 740
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "lower shelf 2",
+          "items": [
+            {
+              "name": "ketchup",
+              "quantity": 1.0,
+              "unit": "bottle",
+              "shelf_life_days": 30.0,
+              "cost": null,
+              "bbox": {
+                "x0": 500,
+                "y0": 740,
+                "x1": 620,
+                "y1": 850
+              },
+              "confidence": null
+            },
+            {
+              "name": "mayonnaise",
+              "quantity": 1.0,
+              "unit": "tub",
+              "shelf_life_days": 14.0,
+              "cost": null,
+              "bbox": {
+                "x0": 500,
+                "y0": 850,
+                "x1": 620,
+                "y1": 980
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"cheese block\",\n            \"quantity\": 1,\n            \"unit\": \"block\",\n            \"shelf_life_days\": 10,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 370, \"y0\": 100, \"x1\": 620, \"y1\": 250}\n          },\n          {\n            \"name\": \"butter\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 14,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 290, \"y0\": 260, \"x1\": 500, \"y1\": 350}\n          },\n          {\n            \"name\": \"snacks\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 30,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 500, \"y0\": 260, \"x1\": 620, \"y1\": 350}\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"jarred food\",\n            \"quantity\": 1,\n            \"unit\": \"jar\",\n            \"shelf_life_days\": 30,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 630, \"y0\": 370, \"x1\": 900, \"y1\": 470}\n          }\n        ]\n      },\n      {\n        \"name\": \"lower shelf 1\",\n        \"items\": [\n          {\n            \"name\": \"bottle\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 14,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 260, \"y0\": 570, \"x1\": 370, \"y1\": 740}\n          },\n          {\n            \"name\": \"sauce/condiment\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 370, \"y0\": 570, \"x1\": 500, \"y1\": 740}\n          },\n          {\n            \"name\": \"bottle\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 14,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 500, \"y0\": 570, \"x1\": 620, \"y1\": 740}\n          }\n        ]\n      },\n      {\n        \"name\": \"lower shelf 2\",\n        \"items\": [\n          {\n            \"name\": \"ketchup\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 500, \"y0\": 740, \"x1\": 620, \"y1\": 850}\n          },\n          {\n            \"name\": \"mayonnaise\",\n            \"quantity\": 1,\n            \"unit\": \"tub\",\n            \"shelf_life_days\": 14,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 500, \"y0\": 850, \"x1\": 620, \"y1\": 980}\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "gemma4-e2b",
+  "structured": "json_schema",
+  "elapsed_s": 133.316,
+  "usage": {
+    "completion_tokens": 1027,
+    "prompt_tokens": 1075,
+    "total_tokens": 2102
+  },
+  "mode": "auto",
+  "image": "fridge-03.jpg",
+  "scene": {
+    "seen": "Various condiments, sauces, and jars are visible on the shelves of a refrigerator.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"Various condiments, sauces, and jars are visible on the shelves of a refrigerator.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 20.765,
+      "usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 484,
+        "total_tokens": 532,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"cheese block\",\n            \"quantity\": 1,\n            \"unit\": \"block\",\n            \"shelf_life_days\": 10,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 370, \"y0\": 100, \"x1\": 620, \"y1\": 250}\n          },\n          {\n            \"name\": \"butter\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 14,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 290, \"y0\": 260, \"x1\": 500, \"y1\": 350}\n          },\n          {\n            \"name\": \"snacks\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 30,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 500, \"y0\": 260, \"x1\": 620, \"y1\": 350}\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"jarred food\",\n            \"quantity\": 1,\n            \"unit\": \"jar\",\n            \"shelf_life_days\": 30,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 630, \"y0\": 370, \"x1\": 900, \"y1\": 470}\n          }\n        ]\n      },\n      {\n        \"name\": \"lower shelf 1\",\n        \"items\": [\n          {\n            \"name\": \"bottle\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 14,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 260, \"y0\": 570, \"x1\": 370, \"y1\": 740}\n          },\n          {\n            \"name\": \"sauce/condiment\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 370, \"y0\": 570, \"x1\": 500, \"y1\": 740}\n          },\n          {\n            \"name\": \"bottle\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 14,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 500, \"y0\": 570, \"x1\": 620, \"y1\": 740}\n          }\n        ]\n      },\n      {\n        \"name\": \"lower shelf 2\",\n        \"items\": [\n          {\n            \"name\": \"ketchup\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 30,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 500, \"y0\": 740, \"x1\": 620, \"y1\": 850}\n          },\n          {\n            \"name\": \"mayonnaise\",\n            \"quantity\": 1,\n            \"unit\": \"tub\",\n            \"shelf_life_days\": 14,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 500, \"y0\": 850, \"x1\": 620, \"y1\": 980}\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 112.551,
+      "usage": {
+        "completion_tokens": 979,
+        "prompt_tokens": 591,
+        "total_tokens": 1570,
+        "prompt_tokens_details": {
+          "cached_tokens": 68
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T11:46:29.659445Z"
+}

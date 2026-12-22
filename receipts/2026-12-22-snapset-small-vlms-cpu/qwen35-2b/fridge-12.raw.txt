@@ -1,0 +1,242 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "pickles",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 180,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "pepper",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 180,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "chili sauce",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 180,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "hot sauce",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 180,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "vinegar",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 180,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "gallon",
+            "shelf_life_days": 30,
+            "cost": {"amount": 2.5, "currency": "GBP"}
+          },
+          {
+            "name": "yogurt",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "chicken",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "salad",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "soup",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "soup",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "soup",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "soup",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "soup",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "soup",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "soup",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "soup",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "soup",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "soup",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "soup",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "soup",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "soup",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "soup",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "soup",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "soup",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "soup",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "soup",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "soup",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "soup",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "soup",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "soup",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "soup",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 30,
+            "cost": {"

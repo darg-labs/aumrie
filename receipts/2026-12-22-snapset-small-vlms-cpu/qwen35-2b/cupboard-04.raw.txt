@@ -1,0 +1,111 @@
+{
+  "inventory": {
+    "location": "pantry",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "oregano",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.50, "currency": "GBP"},
+            "bbox": {"x0": 244, "y0": 287, "x1": 307, "y1": 498}
+          },
+          {
+            "name": "parsley",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.50, "currency": "GBP"},
+            "bbox": {
+              "x0": 310,
+              "y0": 287,
+              "x1": 373,
+              "y1": 498
+            }
+          },
+          {
+            "name": "sesame seeds",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.50, "currency": "GBP"},
+            "bbox": {
+              "x0": 376,
+              "y0": 287,
+              "x1": 439,
+              "y1": 498
+            }
+          },
+          {
+            "name": "paprika",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.50, "currency": "GBP"},
+            "bbox": {
+              "x0": 442,
+              "y0": 287,
+              "x1": 505,
+              "y1": 498
+            }
+          },
+          {
+            "name": "nutmeg",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.50, "currency": "GBP"},
+            "bbox": {
+              "x0": 508,
+              "y0": 287,
+              "x1": 571,
+              "y1": 498
+            }
+          },
+          {
+            "name": "ground ginger",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.50, "currency": "GBP"},
+            "bbox": {
+              "x0": 574,
+              "y0": 287,
+              "x1": 637,
+              "y1": 498
+            }
+          },
+          {
+            "name": "allspice",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.50, "currency": "GBP"},
+            "bbox": {
+              "x0": 640,
+              "y0": 287,
+              "x1": 703,
+              "y1": 498
+            }
+          },
+          {
+            "name": "thyme",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.50, "currency": "GBP"},
+            "bbox": {
+              "x0": 706,
+              "y0": 287,
+              "x1": 769,
+              "y1": 498
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

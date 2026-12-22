@@ -2,8 +2,13 @@
 
 Every number or capability this repository states about model behaviour is
 listed here, with the receipt that backs it. If it is not in this table, we do
-not claim it. There are **no accuracy claims yet**: nothing has been evaluated
-against ground truth (see "Where this is going" in the README).
+not claim it. Nothing has been evaluated against human-checked ground truth (see
+"Where this is going" in the README). The only accuracy-like numbers are item
+recall and precision for snapshot reads on `data/snapset/`. Those labels were made
+by an AI assistant looking at the images, with a single annotator, and no human
+has checked them. The set is small (38 storage photos), public, and **not** the
+sealed door-interaction set of `docs/eval-protocol.md`. There are no take/put,
+clip item-identification or inventory-correctness numbers.
 
 | Claim | Evidence | Command | Commit | Hardware | Model (SHA-256) |
 |---|---|---|---|---|---|
@@ -16,6 +21,10 @@ against ground truth (see "Where this is going" in the README).
 | The scene check took 72 to 95 s per photo on 4 threads (38 to 44 completion tokens); a full two-step auto snapshot took 227 to 471 s, a single-pass one 94 to 395 s | same receipt, results tables and `steps` | as above | `0289ada` | same | same |
 | `pip install -e ".[interaction,video]"` fails on a clean Ubuntu 22.04 / Python 3.10 machine (mmcv-full 1.5.0 cannot build in an isolated environment); the multi-step recipe in `docs/pose-path.md` installs it, with compiled mmcv ops, in 417 s | [`receipts/2026-12-22-interaction-install-cpu/`](receipts/2026-12-22-interaction-install-cpu/README.md), `install-interaction.sh`, `pip-freeze.txt` | `SUDO= bash install-interaction.sh` | `50c972b` + the pins in this change | fresh `ubuntu:22.04` container, 4 CPUs of an i9-12950HX, no GPU | none (no model weights involved) |
 | `aumrie slice` with the default pose models took 4.6 s per frame on CPU (896 frames in 4121 s); PoseC3D took about 19 s per clip | same receipt, section 3 | `aumrie slice <video> --pyskl-root <pyskl>`; `aumrie judge <dir> --pose` | same | same container, about 3 cores busy, shared host | Faster R-CNN `d022e22795c17ecd53915ea8231bac43dd7b62ae2b322f1d59bf5b66af217bf9`, HRNet-W32 `c78dce9314145e6fb162b091111a55df2c34bffbcd69399e9d766694bd3acdfb`, PoseC3D joint `26e5b5c88112cfd12287f92c6d21de9388de4b7d70636b0019fcfd7651e7d1fc` |
+| On data/snapset (labels by an AI, single annotator, unchecked; 38 storage photos; not the sealed set), item recall over storage photos was 0.25 (95% CI 0.15-0.37) for Qwen3.5-0.8B, 0.35 (0.27-0.44) for Gemma 4 E2B and 0.29 (0.19-0.41) for Qwen3.5-2B; item precision 0.36 (0.21-0.52), 0.38 (0.28-0.49) and 0.53 (0.41-0.63); the shuffled-label control gave 0.04-0.06 recall and 0.05-0.08 precision | [`receipts/2026-12-22-snapset-small-vlms-cpu/`](receipts/2026-12-22-snapset-small-vlms-cpu/README.md), `<model>.scores.json` | `aumrie snapshot data/snapset/images/<id>.jpg --out <dir>`; `python benchmarks/score_snapset.py <dir>` | `a8bb2f2` | i9-12950HX laptop CPU, 4 threads, no GPU, shared machine | Qwen3.5-0.8B-Q4_K_M `bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517`, mmproj-F16 `56e4c6cfe73b0c82e3e82bc518d7591997e61d81f723fc41a586f4fa69ea2453`; gemma-4-E2B-it-Q4_K_M `740185b21d22ceb83a11c3aa62ad5842ef32c70f6096d756bbee85a1e4ec34b8`, mmproj-F16 `140be8d7849741f88c50757d529b84373ee8e27052cc2236855b537f4a8215fa`; Qwen3.5-2B-Q4_K_M `aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223`, mmproj-F16 `7035e9cb8d7c6a9681d07eef9a364783e86ea4cd73faab2eabb4f43a101830c7` |
+| On the same set, auto mode routed 128 of 129 reads to the right kind (all 15 dish reads right; one fridge read as a dish by Qwen3.5-0.8B); location was right for 27, 29 and 32 of 38 storage photos (0.8B, Gemma, 2B) | same | same | `a8bb2f2` | same | same |
+| Reads hitting the 2048-token cap: 31 of 43 (Qwen3.5-0.8B), 0 (Gemma 4 E2B), 21 (Qwen3.5-2B); rows with a box: 0 of 1281, 229 of 246 (unverified), 134 of 686 | same | same | `a8bb2f2` | same | same |
+| Median wall time per photo in two-step auto mode: 85 s (0.8B, capped reads), 89 s (Gemma 4 E2B), 159 s (2B); maximum 577 s | same | same | `a8bb2f2` | same | same |
 
 Observed failures (missed door shelf in auto mode, repeated rows, a pantry
 called a fridge, cans read as a dish, a repetition loop) are listed in the

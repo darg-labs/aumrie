@@ -1,0 +1,29 @@
+{
+  "dish": {
+    "name": "rice and beans with mango and squash",
+    "shelf_life_days": 5,
+    "cooking_cost": {"amount": 12.5, "currency": "GBP"},
+    "ingredients": [
+      {
+        "name": "rice",
+        "amount": "{\"bbox\": [365, 530, 542, 795]},"
+      },
+      {
+        "name": "beans",
+        "amount": "{\"bbox\": [365, 530, 542, 795]},"
+      },
+      {
+        "name": "mango",
+        "amount": "{\"bbox\": [505, 465, 680, 663]},"
+      },
+      {
+        "name": "squash",
+        "amount": "{\"bbox\": [545, 640, 695, 792]},"
+      },
+      {
+        "name": "milk",
+        "amount": "{\"bbox\": [688, 292, 817, 555]},"
+      }
+    ]
+  }
+}

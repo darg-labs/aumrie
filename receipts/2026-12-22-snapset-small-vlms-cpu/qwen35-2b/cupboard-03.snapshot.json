@@ -1,0 +1,115 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "pantry",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "wine",
+              "quantity": 2.0,
+              "unit": "bottle",
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 15.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "rice",
+              "quantity": 1.0,
+              "unit": "kg",
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 12.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "pasta",
+              "quantity": 1.0,
+              "unit": "kg",
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "spices",
+              "quantity": 1.0,
+              "unit": "kg",
+              "shelf_life_days": 180.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"pantry\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"wine\",\n            \"quantity\": 2,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\"amount\": 15.0, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"rice\",\n            \"quantity\": 1,\n            \"unit\": \"kg\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\"amount\": 12.0, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"pasta\",\n            \"quantity\": 1,\n            \"unit\": \"kg\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\"amount\": 10.0, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"spices\",\n            \"quantity\": 1,\n            \"unit\": \"kg\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\"amount\": 10.0, \"currency\": \"GBP\"}\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "qwen35-2b",
+  "structured": "json_schema",
+  "elapsed_s": 91.811,
+  "usage": {
+    "completion_tokens": 349,
+    "prompt_tokens": 2015,
+    "total_tokens": 2364
+  },
+  "mode": "auto",
+  "image": "cupboard-03.jpg",
+  "scene": {
+    "seen": "A pantry shelf with glass jars and bottles containing dry goods and liquids.",
+    "kind": "storage",
+    "location": "pantry"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"A pantry shelf with glass jars and bottles containing dry goods and liquids.\",\n  \"kind\": \"storage\",\n  \"location\": \"pantry\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 35.652,
+      "usage": {
+        "completion_tokens": 41,
+        "prompt_tokens": 959,
+        "total_tokens": 1000,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"pantry\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"wine\",\n            \"quantity\": 2,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\"amount\": 15.0, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"rice\",\n            \"quantity\": 1,\n            \"unit\": \"kg\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\"amount\": 12.0, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"pasta\",\n            \"quantity\": 1,\n            \"unit\": \"kg\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\"amount\": 10.0, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"spices\",\n            \"quantity\": 1,\n            \"unit\": \"kg\",\n            \"shelf_life_days\": 180,\n            \"cost\": {\"amount\": 10.0, \"currency\": \"GBP\"}\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 56.159,
+      "usage": {
+        "completion_tokens": 308,
+        "prompt_tokens": 1056,
+        "total_tokens": 1364,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T12:36:47.648194Z"
+}

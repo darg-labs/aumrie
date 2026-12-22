@@ -1,0 +1,106 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "bottle",
+              "quantity": 1.0,
+              "unit": "bottle",
+              "shelf_life_days": 14.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 295,
+                "y0": 170,
+                "x1": 430,
+                "y1": 410
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "lemon",
+              "quantity": 7.0,
+              "unit": "count",
+              "shelf_life_days": 7.0,
+              "cost": {
+                "amount": 1.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 360,
+                "y0": 450,
+                "x1": 750,
+                "y1": 640
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"bottle\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 295,\n              \"y0\": 170,\n              \"x1\": 430,\n              \"y1\": 410\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"lemon\",\n            \"quantity\": 7,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 7,\n            \"cost\": {\n              \"amount\": 1.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 360,\n              \"y0\": 450,\n              \"x1\": 750,\n              \"y1\": 640\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "gemma4-e2b",
+  "structured": "json_schema",
+  "elapsed_s": 49.962,
+  "usage": {
+    "completion_tokens": 375,
+    "prompt_tokens": 1075,
+    "total_tokens": 1450
+  },
+  "mode": "auto",
+  "image": "fridge-15.jpg",
+  "scene": {
+    "seen": "Limes are stored on a wire rack inside a refrigerator.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"Limes are stored on a wire rack inside a refrigerator.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 15.018,
+      "usage": {
+        "completion_tokens": 44,
+        "prompt_tokens": 484,
+        "total_tokens": 528,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"bottle\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 14,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 295,\n              \"y0\": 170,\n              \"x1\": 430,\n              \"y1\": 410\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"lemon\",\n            \"quantity\": 7,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 7,\n            \"cost\": {\n              \"amount\": 1.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 360,\n              \"y0\": 450,\n              \"x1\": 750,\n              \"y1\": 640\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 34.944,
+      "usage": {
+        "completion_tokens": 331,
+        "prompt_tokens": 591,
+        "total_tokens": 922,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T12:07:08.045311Z"
+}

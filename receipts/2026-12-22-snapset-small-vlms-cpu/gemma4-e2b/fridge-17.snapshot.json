@@ -1,0 +1,247 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "oranges",
+              "quantity": 6.0,
+              "unit": "count",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 10,
+                "y0": 10,
+                "x1": 490,
+                "y1": 210
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "plastic container",
+              "quantity": 1.0,
+              "unit": "item",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 2.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 340,
+                "y0": 210,
+                "x1": 650,
+                "y1": 340
+              },
+              "confidence": null
+            },
+            {
+              "name": "bag of vegetables",
+              "quantity": 1.0,
+              "unit": "bag",
+              "shelf_life_days": 5.0,
+              "cost": {
+                "amount": 4.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 650,
+                "y0": 10,
+                "x1": 990,
+                "y1": 210
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "bottom shelf",
+          "items": [
+            {
+              "name": "apple",
+              "quantity": 3.0,
+              "unit": "count",
+              "shelf_life_days": 7.0,
+              "cost": {
+                "amount": 1.2,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 130,
+                "y0": 440,
+                "x1": 330,
+                "y1": 560
+              },
+              "confidence": null
+            },
+            {
+              "name": "apple",
+              "quantity": 3.0,
+              "unit": "count",
+              "shelf_life_days": 7.0,
+              "cost": {
+                "amount": 1.2,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 240,
+                "y0": 440,
+                "x1": 440,
+                "y1": 560
+              },
+              "confidence": null
+            },
+            {
+              "name": "apple",
+              "quantity": 3.0,
+              "unit": "count",
+              "shelf_life_days": 7.0,
+              "cost": {
+                "amount": 1.2,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 450,
+                "y0": 440,
+                "x1": 650,
+                "y1": 560
+              },
+              "confidence": null
+            },
+            {
+              "name": "apple",
+              "quantity": 3.0,
+              "unit": "count",
+              "shelf_life_days": 7.0,
+              "cost": {
+                "amount": 1.2,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 130,
+                "y0": 560,
+                "x1": 330,
+                "y1": 680
+              },
+              "confidence": null
+            },
+            {
+              "name": "apple",
+              "quantity": 3.0,
+              "unit": "count",
+              "shelf_life_days": 7.0,
+              "cost": {
+                "amount": 1.2,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 450,
+                "y0": 560,
+                "x1": 650,
+                "y1": 680
+              },
+              "confidence": null
+            },
+            {
+              "name": "apple",
+              "quantity": 3.0,
+              "unit": "count",
+              "shelf_life_days": 7.0,
+              "cost": {
+                "amount": 1.2,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 130,
+                "y0": 680,
+                "x1": 330,
+                "y1": 800
+              },
+              "confidence": null
+            },
+            {
+              "name": "apple",
+              "quantity": 3.0,
+              "unit": "count",
+              "shelf_life_days": 7.0,
+              "cost": {
+                "amount": 1.2,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 450,
+                "y0": 680,
+                "x1": 650,
+                "y1": 800
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"oranges\",\n            \"quantity\": 6,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 10,\n              \"y0\": 10,\n              \"x1\": 490,\n              \"y1\": 210\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"plastic container\",\n            \"quantity\": 1,\n            \"unit\": \"item\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\n              \"amount\": 2.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 340,\n              \"y0\": 210,\n              \"x1\": 650,\n              \"y1\": 340\n            }\n          },\n          {\n            \"name\": \"bag of vegetables\",\n            \"quantity\": 1,\n            \"unit\": \"bag\",\n            \"shelf_life_days\": 5,\n            \"cost\": {\n              \"amount\": 4.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 650,\n              \"y0\": 10,\n              \"x1\": 990,\n              \"y1\": 210\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"apple\",\n            \"quantity\": 3,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 7,\n            \"cost\": {\n              \"amount\": 1.20,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 130,\n              \"y0\": 440,\n              \"x1\": 330,\n              \"y1\": 560\n            }\n          },\n          {\n            \"name\": \"apple\",\n            \"quantity\": 3,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 7,\n            \"cost\": {\n              \"amount\": 1.20,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 240,\n              \"y0\": 440,\n              \"x1\": 440,\n              \"y1\": 560\n            }\n          },\n          {\n            \"name\": \"apple\",\n            \"quantity\": 3,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 7,\n            \"cost\": {\n              \"amount\": 1.20,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 450,\n              \"y0\": 440,\n              \"x1\": 650,\n              \"y1\": 560\n            }\n          },\n          {\n            \"name\": \"apple\",\n            \"quantity\": 3,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 7,\n            \"cost\": {\n              \"amount\": 1.20,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 130,\n              \"y0\": 560,\n              \"x1\": 330,\n              \"y1\": 680\n            }\n          },\n          {\n            \"name\": \"apple\",\n            \"quantity\": 3,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 7,\n            \"cost\": {\n              \"amount\": 1.20,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 450,\n              \"y0\": 560,\n              \"x1\": 650,\n              \"y1\": 680\n            }\n          },\n          {\n            \"name\": \"apple\",\n            \"quantity\": 3,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 7,\n            \"cost\": {\n              \"amount\": 1.20,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 130,\n              \"y0\": 680,\n              \"x1\": 330,\n              \"y1\": 800\n            }\n          },\n          {\n            \"name\": \"apple\",\n            \"quantity\": 3,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 7,\n            \"cost\": {\n              \"amount\": 1.20,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 450,\n              \"y0\": 680,\n              \"x1\": 650,\n              \"y1\": 800\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "gemma4-e2b",
+  "structured": "json_schema",
+  "elapsed_s": 126.008,
+  "usage": {
+    "completion_tokens": 1382,
+    "prompt_tokens": 1075,
+    "total_tokens": 2457
+  },
+  "mode": "auto",
+  "image": "fridge-17.jpg",
+  "scene": {
+    "seen": "The photo shows a refrigerator shelf with fresh fruit and vegetables stored in clear plastic containers.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"The photo shows a refrigerator shelf with fresh fruit and vegetables stored in clear plastic containers.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 15.607,
+      "usage": {
+        "completion_tokens": 49,
+        "prompt_tokens": 484,
+        "total_tokens": 533,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"oranges\",\n            \"quantity\": 6,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\n              \"amount\": 1.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 10,\n              \"y0\": 10,\n              \"x1\": 490,\n              \"y1\": 210\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"plastic container\",\n            \"quantity\": 1,\n            \"unit\": \"item\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\n              \"amount\": 2.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 340,\n              \"y0\": 210,\n              \"x1\": 650,\n              \"y1\": 340\n            }\n          },\n          {\n            \"name\": \"bag of vegetables\",\n            \"quantity\": 1,\n            \"unit\": \"bag\",\n            \"shelf_life_days\": 5,\n            \"cost\": {\n              \"amount\": 4.00,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 650,\n              \"y0\": 10,\n              \"x1\": 990,\n              \"y1\": 210\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"apple\",\n            \"quantity\": 3,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 7,\n            \"cost\": {\n              \"amount\": 1.20,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 130,\n              \"y0\": 440,\n              \"x1\": 330,\n              \"y1\": 560\n            }\n          },\n          {\n            \"name\": \"apple\",\n            \"quantity\": 3,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 7,\n            \"cost\": {\n              \"amount\": 1.20,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 240,\n              \"y0\": 440,\n              \"x1\": 440,\n              \"y1\": 560\n            }\n          },\n          {\n            \"name\": \"apple\",\n            \"quantity\": 3,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 7,\n            \"cost\": {\n              \"amount\": 1.20,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 450,\n              \"y0\": 440,\n              \"x1\": 650,\n              \"y1\": 560\n            }\n          },\n          {\n            \"name\": \"apple\",\n            \"quantity\": 3,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 7,\n            \"cost\": {\n              \"amount\": 1.20,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 130,\n              \"y0\": 560,\n              \"x1\": 330,\n              \"y1\": 680\n            }\n          },\n          {\n            \"name\": \"apple\",\n            \"quantity\": 3,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 7,\n            \"cost\": {\n              \"amount\": 1.20,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 450,\n              \"y0\": 560,\n              \"x1\": 650,\n              \"y1\": 680\n            }\n          },\n          {\n            \"name\": \"apple\",\n            \"quantity\": 3,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 7,\n            \"cost\": {\n              \"amount\": 1.20,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 130,\n              \"y0\": 680,\n              \"x1\": 330,\n              \"y1\": 800\n            }\n          },\n          {\n            \"name\": \"apple\",\n            \"quantity\": 3,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 7,\n            \"cost\": {\n              \"amount\": 1.20,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 450,\n              \"y0\": 680,\n              \"x1\": 650,\n              \"y1\": 800\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 110.401,
+      "usage": {
+        "completion_tokens": 1333,
+        "prompt_tokens": 591,
+        "total_tokens": 1924,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T12:11:01.844603Z"
+}

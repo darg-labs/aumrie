@@ -1,0 +1,186 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "bag",
+              "quantity": 1.0,
+              "unit": "unit",
+              "shelf_life_days": 10.0,
+              "cost": null,
+              "bbox": {
+                "x0": 0,
+                "y0": 150,
+                "x1": 480,
+                "y1": 300
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "green vegetables",
+              "quantity": 1.0,
+              "unit": "bunch",
+              "shelf_life_days": 3.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 10,
+                "y0": 310,
+                "x1": 470,
+                "y1": 450
+              },
+              "confidence": null
+            },
+            {
+              "name": "green vegetables",
+              "quantity": 1.0,
+              "unit": "bunch",
+              "shelf_life_days": 3.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 10,
+                "y0": 450,
+                "x1": 470,
+                "y1": 550
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "bottom shelf",
+          "items": [
+            {
+              "name": "canned goods",
+              "quantity": 3.0,
+              "unit": "cans",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 1.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 10,
+                "y0": 550,
+                "x1": 470,
+                "y1": 700
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "door",
+          "items": [
+            {
+              "name": "green drink",
+              "quantity": 1.0,
+              "unit": "can",
+              "shelf_life_days": 7.0,
+              "cost": {
+                "amount": 1.2,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 200,
+                "y0": 310,
+                "x1": 400,
+                "y1": 450
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "drawer",
+          "items": [
+            {
+              "name": "superfood item",
+              "quantity": 1.0,
+              "unit": "pack",
+              "shelf_life_days": 30.0,
+              "cost": {
+                "amount": 3.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 10,
+                "y0": 450,
+                "x1": 470,
+                "y1": 550
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"bag\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 10,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 0, \"y0\": 150, \"x1\": 480, \"y1\": 300}\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"green vegetables\",\n            \"quantity\": 1,\n            \"unit\": \"bunch\",\n            \"shelf_life_days\": 3,\n            \"cost\": {\"amount\": 1.50, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 10, \"y0\": 310, \"x1\": 470, \"y1\": 450}\n          },\n          {\n            \"name\": \"green vegetables\",\n            \"quantity\": 1,\n            \"unit\": \"bunch\",\n            \"shelf_life_days\": 3,\n            \"cost\": {\"amount\": 1.50, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 10, \"y0\": 450, \"x1\": 470, \"y1\": 550}\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"canned goods\",\n            \"quantity\": 3,\n            \"unit\": \"cans\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\"amount\": 1.00, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 10, \"y0\": 550, \"x1\": 470, \"y1\": 700}\n          }\n        ]\n      },\n      {\n        \"name\": \"door\",\n        \"items\": [\n          {\n            \"name\": \"green drink\",\n            \"quantity\": 1,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 7,\n            \"cost\": {\"amount\": 1.20, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 200, \"y0\": 310, \"x1\": 400, \"y1\": 450}\n          }\n        ]\n      },\n      {\n        \"name\": \"drawer\",\n        \"items\": [\n          {\n            \"name\": \"superfood item\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 3.50, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 10, \"y0\": 450, \"x1\": 470, \"y1\": 550}\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "gemma4-e2b",
+  "structured": "json_schema",
+  "elapsed_s": 71.138,
+  "usage": {
+    "completion_tokens": 816,
+    "prompt_tokens": 873,
+    "total_tokens": 1689
+  },
+  "mode": "auto",
+  "image": "fridge-21.jpg",
+  "scene": {
+    "seen": "Various canned and bottled goods are stored on shelves in a refrigerator.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"Various canned and bottled goods are stored on shelves in a refrigerator.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 9.761,
+      "usage": {
+        "completion_tokens": 45,
+        "prompt_tokens": 383,
+        "total_tokens": 428,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"bag\",\n            \"quantity\": 1,\n            \"unit\": \"unit\",\n            \"shelf_life_days\": 10,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 0, \"y0\": 150, \"x1\": 480, \"y1\": 300}\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"green vegetables\",\n            \"quantity\": 1,\n            \"unit\": \"bunch\",\n            \"shelf_life_days\": 3,\n            \"cost\": {\"amount\": 1.50, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 10, \"y0\": 310, \"x1\": 470, \"y1\": 450}\n          },\n          {\n            \"name\": \"green vegetables\",\n            \"quantity\": 1,\n            \"unit\": \"bunch\",\n            \"shelf_life_days\": 3,\n            \"cost\": {\"amount\": 1.50, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 10, \"y0\": 450, \"x1\": 470, \"y1\": 550}\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"canned goods\",\n            \"quantity\": 3,\n            \"unit\": \"cans\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\"amount\": 1.00, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 10, \"y0\": 550, \"x1\": 470, \"y1\": 700}\n          }\n        ]\n      },\n      {\n        \"name\": \"door\",\n        \"items\": [\n          {\n            \"name\": \"green drink\",\n            \"quantity\": 1,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 7,\n            \"cost\": {\"amount\": 1.20, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 200, \"y0\": 310, \"x1\": 400, \"y1\": 450}\n          }\n        ]\n      },\n      {\n        \"name\": \"drawer\",\n        \"items\": [\n          {\n            \"name\": \"superfood item\",\n            \"quantity\": 1,\n            \"unit\": \"pack\",\n            \"shelf_life_days\": 30,\n            \"cost\": {\"amount\": 3.50, \"currency\": \"GBP\"},\n            \"bbox\": {\"x0\": 10, \"y0\": 450, \"x1\": 470, \"y1\": 550}\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 61.377,
+      "usage": {
+        "completion_tokens": 771,
+        "prompt_tokens": 490,
+        "total_tokens": 1261,
+        "prompt_tokens_details": {
+          "cached_tokens": 74
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T12:15:48.408570Z"
+}

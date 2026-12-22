@@ -1,0 +1,140 @@
+{
+  "inventory": {
+    "location": "pantry",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "oregano",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 180,
+            "cost": {
+              "amount": 2.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 215,
+              "y0": 315,
+              "x1": 285,
+              "y1": 430
+            }
+          },
+          {
+            "name": "parsley",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 180,
+            "cost": {
+              "amount": 2.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 288,
+              "y0": 315,
+              "x1": 358,
+              "y1": 430
+            }
+          },
+          {
+            "name": "sesame",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 180,
+            "cost": {
+              "amount": 2.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 361,
+              "y0": 315,
+              "x1": 431,
+              "y1": 430
+            }
+          },
+          {
+            "name": "oregano",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 180,
+            "cost": {
+              "amount": 2.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 434,
+              "y0": 315,
+              "x1": 504,
+              "y1": 430
+            }
+          },
+          {
+            "name": "nutmeg",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 180,
+            "cost": {
+              "amount": 2.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 507,
+              "y0": 315,
+              "x1": 577,
+              "y1": 430
+            }
+          },
+          {
+            "name": "ground ginger",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 180,
+            "cost": {
+              "amount": 2.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 580,
+              "y0": 315,
+              "x1": 650,
+              "y1": 430
+            }
+          },
+          {
+            "name": "ground cinnamon",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 180,
+            "cost": {
+              "amount": 2.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 653,
+              "y0": 315,
+              "x1": 723,
+              "y1": 430
+            }
+          },
+          {
+            "name": "ginger",
+            "quantity": 1,
+            "unit": "jar",
+            "shelf_life_days": 180,
+            "cost": {
+              "amount": 2.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 726,
+              "y0": 315,
+              "x1": 796,
+              "y1": 430
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

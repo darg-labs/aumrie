@@ -1,0 +1,123 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "jarred goods",
+            "quantity": 4,
+            "unit": "units",
+            "shelf_life_days": 365,
+            "cost": null,
+            "bbox": {
+              "x0": 10,
+              "y0": 10,
+              "x1": 230,
+              "y1": 150
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "bottled drinks",
+            "quantity": 4,
+            "unit": "units",
+            "shelf_life_days": 14,
+            "cost": null,
+            "bbox": {
+              "x0": 240,
+              "y0": 160,
+              "x1": 400,
+              "y1": 350
+            }
+          },
+          {
+            "name": "canned goods",
+            "quantity": 3,
+            "unit": "cans",
+            "shelf_life_days": 365,
+            "cost": null,
+            "bbox": {
+              "x0": 350,
+              "y0": 350,
+              "x1": 650,
+              "y1": 550
+            }
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "carton",
+            "shelf_life_days": 7,
+            "cost": null,
+            "bbox": {
+              "x0": 0,
+              "y0": 650,
+              "x1": 230,
+              "y1": 850
+            }
+          },
+          {
+            "name": "yogurt",
+            "quantity": 1,
+            "unit": "tub",
+            "shelf_life_days": 7,
+            "cost": null,
+            "bbox": {
+              "x0": 10,
+              "y0": 850,
+              "x1": 230,
+              "y1": 990
+            }
+          }
+        ]
+      },
+      {
+        "name": "door",
+        "items": [
+          {
+            "name": "bottled liquids",
+            "quantity": 3,
+            "unit": "bottles",
+            "shelf_life_days": 14,
+            "cost": null,
+            "bbox": {
+              "x0": 0,
+              "y0": 350,
+              "x1": 230,
+              "y1": 550
+            }
+          }
+        ]
+      },
+      {
+        "name": "drawer",
+        "items": [
+          {
+            "name": "frozen food",
+            "quantity": 1,
+            "unit": "bag",
+            "shelf_life_days": 180,
+            "cost": null,
+            "bbox": {
+              "x0": 240,
+              "y0": 550,
+              "x1": 650,
+              "y1": 750
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

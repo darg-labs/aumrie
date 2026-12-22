@@ -1,0 +1,476 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            },
+            {
+              "name": "box",
+              "quantity": 1.0,
+              "unit": "box",
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 10.0,
+                "currency": "GBP"
+              },
+              "bbox": null,
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },",
+  "repairs": [
+    "closed truncated JSON",
+    "inferred kind=storage"
+  ],
+  "model": "qwen35-08b",
+  "structured": "json_schema",
+  "elapsed_s": 81.956,
+  "usage": {
+    "completion_tokens": 2092,
+    "prompt_tokens": 2079,
+    "total_tokens": 4171
+  },
+  "mode": "auto",
+  "image": "cupboard-01.jpg",
+  "scene": {
+    "seen": "A wooden cabinet filled with various food items including canned goods, boxes, and jars.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"A wooden cabinet filled with various food items including canned goods, boxes, and jars.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 11.958,
+      "usage": {
+        "completion_tokens": 44,
+        "prompt_tokens": 991,
+        "total_tokens": 1035,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },\n          {\n            \"name\": \"box\",\n            \"quantity\": 1,\n            \"unit\": \"box\",\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 10, \"currency\": \"GBP\"}\n          },",
+      "structured": "json_schema",
+      "elapsed_s": 69.998,
+      "usage": {
+        "completion_tokens": 2048,
+        "prompt_tokens": 1088,
+        "total_tokens": 3136,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T10:33:19.559337Z"
+}

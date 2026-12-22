@@ -1,0 +1,189 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "pantry",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "plastic bags",
+              "quantity": 3.0,
+              "unit": "count",
+              "shelf_life_days": 365.0,
+              "cost": null,
+              "bbox": {
+                "x0": 140,
+                "y0": 100,
+                "x1": 630,
+                "y1": 350
+              },
+              "confidence": null
+            },
+            {
+              "name": "tin",
+              "quantity": 1.0,
+              "unit": "item",
+              "shelf_life_days": 365.0,
+              "cost": null,
+              "bbox": {
+                "x0": 150,
+                "y0": 350,
+                "x1": 630,
+                "y1": 510
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "oil",
+              "quantity": 1.0,
+              "unit": "bottle",
+              "shelf_life_days": 365.0,
+              "cost": null,
+              "bbox": {
+                "x0": 150,
+                "y0": 510,
+                "x1": 250,
+                "y1": 770
+              },
+              "confidence": null
+            },
+            {
+              "name": "spice",
+              "quantity": 1.0,
+              "unit": "can",
+              "shelf_life_days": 365.0,
+              "cost": null,
+              "bbox": {
+                "x0": 250,
+                "y0": 510,
+                "x1": 350,
+                "y1": 770
+              },
+              "confidence": null
+            },
+            {
+              "name": "spice",
+              "quantity": 1.0,
+              "unit": "can",
+              "shelf_life_days": 365.0,
+              "cost": null,
+              "bbox": {
+                "x0": 350,
+                "y0": 510,
+                "x1": 450,
+                "y1": 770
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "bottom shelf",
+          "items": [
+            {
+              "name": "bottle",
+              "quantity": 1.0,
+              "unit": "bottle",
+              "shelf_life_days": 365.0,
+              "cost": null,
+              "bbox": {
+                "x0": 150,
+                "y0": 770,
+                "x1": 250,
+                "y1": 990
+              },
+              "confidence": null
+            },
+            {
+              "name": "spice",
+              "quantity": 1.0,
+              "unit": "can",
+              "shelf_life_days": 365.0,
+              "cost": null,
+              "bbox": {
+                "x0": 250,
+                "y0": 770,
+                "x1": 350,
+                "y1": 990
+              },
+              "confidence": null
+            },
+            {
+              "name": "bag",
+              "quantity": 1.0,
+              "unit": "bag",
+              "shelf_life_days": 365.0,
+              "cost": null,
+              "bbox": {
+                "x0": 350,
+                "y0": 770,
+                "x1": 630,
+                "y1": 990
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"pantry\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"plastic bags\",\n            \"quantity\": 3,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 140, \"y0\": 100, \"x1\": 630, \"y1\": 350}\n          },\n          {\n            \"name\": \"tin\",\n            \"quantity\": 1,\n            \"unit\": \"item\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 150, \"y0\": 350, \"x1\": 630, \"y1\": 510}\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"oil\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 150, \"y0\": 510, \"x1\": 250, \"y1\": 770}\n          },\n          {\n            \"name\": \"spice\",\n            \"quantity\": 1,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 250, \"y0\": 510, \"x1\": 350, \"y1\": 770}\n          },\n          {\n            \"name\": \"spice\",\n            \"quantity\": 1,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 350, \"y0\": 510, \"x1\": 450, \"y1\": 770}\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"bottle\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 150, \"y0\": 770, \"x1\": 250, \"y1\": 990}\n          },\n          {\n            \"name\": \"spice\",\n            \"quantity\": 1,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 250, \"y0\": 770, \"x1\": 350, \"y1\": 990}\n          },\n          {\n            \"name\": \"bag\",\n            \"quantity\": 1,\n            \"unit\": \"bag\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 350, \"y0\": 770, \"x1\": 630, \"y1\": 990}\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "gemma4-e2b",
+  "structured": "json_schema",
+  "elapsed_s": 79.98,
+  "usage": {
+    "completion_tokens": 897,
+    "prompt_tokens": 1063,
+    "total_tokens": 1960
+  },
+  "mode": "auto",
+  "image": "cupboard-02.jpg",
+  "scene": {
+    "seen": "Various canned goods, bottles, and packaged items are visible on a wooden shelf.",
+    "kind": "storage",
+    "location": "pantry"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"Various canned goods, bottles, and packaged items are visible on a wooden shelf.\",\n  \"kind\": \"storage\",\n  \"location\": \"pantry\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 13.253,
+      "usage": {
+        "completion_tokens": 48,
+        "prompt_tokens": 478,
+        "total_tokens": 526,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"pantry\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"plastic bags\",\n            \"quantity\": 3,\n            \"unit\": \"count\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 140, \"y0\": 100, \"x1\": 630, \"y1\": 350}\n          },\n          {\n            \"name\": \"tin\",\n            \"quantity\": 1,\n            \"unit\": \"item\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 150, \"y0\": 350, \"x1\": 630, \"y1\": 510}\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"oil\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 150, \"y0\": 510, \"x1\": 250, \"y1\": 770}\n          },\n          {\n            \"name\": \"spice\",\n            \"quantity\": 1,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 250, \"y0\": 510, \"x1\": 350, \"y1\": 770}\n          },\n          {\n            \"name\": \"spice\",\n            \"quantity\": 1,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 350, \"y0\": 510, \"x1\": 450, \"y1\": 770}\n          }\n        ]\n      },\n      {\n        \"name\": \"bottom shelf\",\n        \"items\": [\n          {\n            \"name\": \"bottle\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 150, \"y0\": 770, \"x1\": 250, \"y1\": 990}\n          },\n          {\n            \"name\": \"spice\",\n            \"quantity\": 1,\n            \"unit\": \"can\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 250, \"y0\": 770, \"x1\": 350, \"y1\": 990}\n          },\n          {\n            \"name\": \"bag\",\n            \"quantity\": 1,\n            \"unit\": \"bag\",\n            \"shelf_life_days\": 365,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 350, \"y0\": 770, \"x1\": 630, \"y1\": 990}\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 66.727,
+      "usage": {
+        "completion_tokens": 849,
+        "prompt_tokens": 585,
+        "total_tokens": 1434,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T11:29:15.155544Z"
+}

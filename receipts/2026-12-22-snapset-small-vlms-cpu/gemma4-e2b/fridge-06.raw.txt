@@ -1,0 +1,106 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "papaya",
+            "quantity": 1,
+            "shelf_life_days": 5,
+            "cost": {"amount": 1.50, "currency": "GBP"},
+            "bbox": {
+              "x0": 145,
+              "y0": 110,
+              "x1": 470,
+              "y1": 330
+            }
+          },
+          {
+            "name": "lime",
+            "quantity": 1,
+            "shelf_life_days": 5,
+            "cost": {"amount": 0.50, "currency": "GBP"},
+            "bbox": {
+              "x0": 460,
+              "y0": 230,
+              "x1": 650,
+              "y1": 330
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "cucumber",
+            "quantity": 2,
+            "shelf_life_days": 7,
+            "cost": {"amount": 1.00, "currency": "GBP"},
+            "bbox": {
+              "x0": 110,
+              "y0": 360,
+              "x1": 480,
+              "y1": 460
+            }
+          },
+          {
+            "name": "lime",
+            "quantity": 3,
+            "shelf_life_days": 5,
+            "cost": {"amount": 0.50, "currency": "GBP"},
+            "bbox": {
+              "x0": 450,
+              "y0": 350,
+              "x1": 650,
+              "y1": 460
+            }
+          },
+          {
+            "name": "bottle",
+            "quantity": 1,
+            "shelf_life_days": 30,
+            "cost": {"amount": 2.50, "currency": "GBP"},
+            "bbox": {
+              "x0": 130,
+              "y0": 470,
+              "x1": 650,
+              "y1": 570
+            }
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "herbs",
+            "quantity": 1,
+            "shelf_life_days": 10,
+            "cost": {"amount": 3.00, "currency": "GBP"},
+            "bbox": {
+              "x0": 110,
+              "y0": 580,
+              "x1": 650,
+              "y1": 780
+            }
+          },
+          {
+            "name": "tomatoes",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 4.00, "currency": "GBP"},
+            "bbox": {
+              "x0": 110,
+              "y0": 780,
+              "x1": 650,
+              "y1": 980
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

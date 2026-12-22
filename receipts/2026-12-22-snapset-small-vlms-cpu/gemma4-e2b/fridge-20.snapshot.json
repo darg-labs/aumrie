@@ -1,0 +1,100 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "yogurt",
+              "quantity": 1.0,
+              "unit": "tub",
+              "shelf_life_days": 5.0,
+              "cost": null,
+              "bbox": {
+                "x0": 315,
+                "y0": 215,
+                "x1": 715,
+                "y1": 540
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "jar",
+              "quantity": 1.0,
+              "unit": "container",
+              "shelf_life_days": 10.0,
+              "cost": null,
+              "bbox": {
+                "x0": 320,
+                "y0": 640,
+                "x1": 670,
+                "y1": 830
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"yogurt\",\n            \"quantity\": 1,\n            \"unit\": \"tub\",\n            \"shelf_life_days\": 5,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 315, \"y0\": 215, \"x1\": 715, \"y1\": 540}\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"jar\",\n            \"quantity\": 1,\n            \"unit\": \"container\",\n            \"shelf_life_days\": 10,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 320, \"y0\": 640, \"x1\": 670, \"y1\": 830}\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "gemma4-e2b",
+  "structured": "json_schema",
+  "elapsed_s": 46.558,
+  "usage": {
+    "completion_tokens": 317,
+    "prompt_tokens": 1075,
+    "total_tokens": 1392
+  },
+  "mode": "auto",
+  "image": "fridge-20.jpg",
+  "scene": {
+    "seen": "Various dairy products, including yogurt and cream, are visible on shelves.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"Various dairy products, including yogurt and cream, are visible on shelves.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 15.359,
+      "usage": {
+        "completion_tokens": 46,
+        "prompt_tokens": 484,
+        "total_tokens": 530,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"yogurt\",\n            \"quantity\": 1,\n            \"unit\": \"tub\",\n            \"shelf_life_days\": 5,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 315, \"y0\": 215, \"x1\": 715, \"y1\": 540}\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"jar\",\n            \"quantity\": 1,\n            \"unit\": \"container\",\n            \"shelf_life_days\": 10,\n            \"cost\": null,\n            \"bbox\": {\"x0\": 320, \"y0\": 640, \"x1\": 670, \"y1\": 830}\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 31.199,
+      "usage": {
+        "completion_tokens": 271,
+        "prompt_tokens": 591,
+        "total_tokens": 862,
+        "prompt_tokens_details": {
+          "cached_tokens": 68
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T12:14:37.005540Z"
+}

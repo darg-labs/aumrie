@@ -1,0 +1,37 @@
+{
+  "dish": {
+    "name": "Mexican meal",
+    "shelf_life_days": 5,
+    "cooking_cost": {"amount": 12.5, "currency": "GBP"},
+    "ingredients": [
+      {
+        "name": "rice",
+        "amount": "{\"type\": \"number\", \"value\": 1}"
+      },
+      {
+        "name": "beans",
+        "amount": "{\"type\": \"number\", \"value\": 1}"
+      },
+      {
+        "name": "meat",
+        "amount": "{\"type\": \"number\", \"value\": 1}"
+      },
+      {
+        "name": "cheese",
+        "amount": "{\"type\": \"number\", \"value\": 1}"
+      },
+      {
+        "name": "salad",
+        "amount": "{\"type\": \"number\", \"value\": 1}"
+      },
+      {
+        "name": "salsa",
+        "amount": "{\"type\": \"number\", \"value\": 1}"
+      },
+      {
+        "name": "tortillas",
+        "amount": "{\"type\": \"number\", \"value\": 1}"
+      }
+    ]
+  }
+}

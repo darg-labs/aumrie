@@ -1,0 +1,128 @@
+{
+  "inventory": {
+    "location": "pantry",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "herbs/greens",
+            "quantity": 1,
+            "unit": "bunch",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 1.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 310,
+              "y0": 110,
+              "x1": 680,
+              "y1": 230
+            }
+          }
+        ]
+      },
+      {
+        "name": "second shelf",
+        "items": [
+          {
+            "name": "jars/cans (various)",
+            "quantity": 10,
+            "unit": "count",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 5.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 310,
+              "y0": 230,
+              "x1": 680,
+              "y1": 350
+            }
+          }
+        ]
+      },
+      {
+        "name": "third shelf",
+        "items": [
+          {
+            "name": "canned goods/snacks",
+            "quantity": 15,
+            "unit": "count",
+            "shelf_life_days": 180,
+            "cost": {
+              "amount": 12.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 310,
+              "y0": 350,
+              "x1": 680,
+              "y1": 470
+            }
+          }
+        ]
+      },
+      {
+        "name": "fourth shelf",
+        "items": [
+          {
+            "name": "bottled drinks",
+            "quantity": 8,
+            "unit": "count",
+            "shelf_life_days": 90,
+            "cost": {
+              "amount": 15.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 310,
+              "y0": 470,
+              "x1": 680,
+              "y1": 580
+            }
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "bottled drinks/jars",
+            "quantity": 12,
+            "unit": "count",
+            "shelf_life_days": 120,
+            "cost": {
+              "amount": 18.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 310,
+              "y0": 580,
+              "x1": 680,
+              "y1": 700
+            }
+          },
+          {
+            "name": "battery/device",
+            "quantity": 1,
+            "unit": "item",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 25.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 210,
+              "y0": 800,
+              "x1": 350,
+              "y1": 920
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "eggplant",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 7.0,
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 65,
+                "y0": 100,
+                "x1": 370,
+                "y1": 680
+              },
+              "confidence": null
+            },
+            {
+              "name": "broccoli",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 4.0,
+              "cost": {
+                "amount": 1.0,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 370,
+                "y0": 0,
+                "x1": 700,
+                "y1": 450
+              },
+              "confidence": null
+            }
+          ]
+        },
+        {
+          "name": "middle shelf",
+          "items": [
+            {
+              "name": "cucumber",
+              "quantity": 1.0,
+              "unit": null,
+              "shelf_life_days": 5.0,
+              "cost": {
+                "amount": 1.2,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 70,
+                "y0": 280,
+                "x1": 680,
+                "y1": 990
+              },
+              "confidence": null
+            },
+            {
+              "name": "tomato",
+              "quantity": 5.0,
+              "unit": null,
+              "shelf_life_days": 10.0,
+              "cost": {
+                "amount": 0.8,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 530,
+                "y0": 140,
+                "x1": 850,
+                "y1": 500
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"eggplant\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 7,\n            \"cost\": {\"amount\": 1.50, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 65,\n              \"y0\": 100,\n              \"x1\": 370,\n              \"y1\": 680\n            }\n          },\n          {\n            \"name\": \"broccoli\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 4,\n            \"cost\": {\"amount\": 1.00, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 370,\n              \"y0\": 0,\n              \"x1\": 700,\n              \"y1\": 450\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"cucumber\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 5,\n            \"cost\": {\"amount\": 1.20, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 70,\n              \"y0\": 280,\n              \"x1\": 680,\n              \"y1\": 990\n            }\n          },\n          {\n            \"name\": \"tomato\",\n            \"quantity\": 5,\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 0.80, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 530,\n              \"y0\": 140,\n              \"x1\": 850,\n              \"y1\": 500\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "gemma4-e2b",
+  "structured": "json_schema",
+  "elapsed_s": 81.816,
+  "usage": {
+    "completion_tokens": 560,
+    "prompt_tokens": 1075,
+    "total_tokens": 1635
+  },
+  "mode": "auto",
+  "image": "fridge-08.jpg",
+  "scene": {
+    "seen": "Various vegetables, including eggplants, cucumbers, and tomatoes, are stored in a clear plastic container.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"Various vegetables, including eggplants, cucumbers, and tomatoes, are stored in a clear plastic container.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 18.139,
+      "usage": {
+        "completion_tokens": 52,
+        "prompt_tokens": 484,
+        "total_tokens": 536,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"eggplant\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 7,\n            \"cost\": {\"amount\": 1.50, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 65,\n              \"y0\": 100,\n              \"x1\": 370,\n              \"y1\": 680\n            }\n          },\n          {\n            \"name\": \"broccoli\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 4,\n            \"cost\": {\"amount\": 1.00, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 370,\n              \"y0\": 0,\n              \"x1\": 700,\n              \"y1\": 450\n            }\n          }\n        ]\n      },\n      {\n        \"name\": \"middle shelf\",\n        \"items\": [\n          {\n            \"name\": \"cucumber\",\n            \"quantity\": 1,\n            \"shelf_life_days\": 5,\n            \"cost\": {\"amount\": 1.20, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 70,\n              \"y0\": 280,\n              \"x1\": 680,\n              \"y1\": 990\n            }\n          },\n          {\n            \"name\": \"tomato\",\n            \"quantity\": 5,\n            \"shelf_life_days\": 10,\n            \"cost\": {\"amount\": 0.80, \"currency\": \"GBP\"},\n            \"bbox\": {\n              \"x0\": 530,\n              \"y0\": 140,\n              \"x1\": 850,\n              \"y1\": 500\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 63.677,
+      "usage": {
+        "completion_tokens": 508,
+        "prompt_tokens": 591,
+        "total_tokens": 1099,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T11:54:53.150141Z"
+}

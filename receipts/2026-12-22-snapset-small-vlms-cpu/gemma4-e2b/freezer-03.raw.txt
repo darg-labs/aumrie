@@ -1,0 +1,118 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "vegetables (peas)",
+            "quantity": 1,
+            "unit": "bunch",
+            "shelf_life_days": 5,
+            "cost": {
+              "amount": 1.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 110,
+              "y0": 350,
+              "x1": 340,
+              "y1": 510
+            }
+          },
+          {
+            "name": "bottles",
+            "quantity": 3,
+            "unit": "count",
+            "shelf_life_days": 365,
+            "cost": {
+              "amount": 2.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 140,
+              "y0": 270,
+              "x1": 300,
+              "y1": 380
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "canned goods",
+            "quantity": 2,
+            "unit": "can",
+            "shelf_life_days": 180,
+            "cost": {
+              "amount": 1.20,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 110,
+              "y0": 400,
+              "x1": 340,
+              "y1": 510
+            }
+          },
+          {
+            "name": "frozen food (meat/product)",
+            "quantity": 3,
+            "unit": "pack",
+            "shelf_life_days": 180,
+            "cost": {
+              "amount": 4.50,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 360,
+              "y0": 380,
+              "x1": 580,
+              "y1": 510
+            }
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "prepared food",
+            "quantity": 2,
+            "unit": "dish",
+            "shelf_life_days": 3,
+            "cost": {
+              "amount": 3.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 110,
+              "y0": 520,
+              "x1": 340,
+              "y1": 630
+            }
+          },
+          {
+            "name": "cheese",
+            "quantity": 1,
+            "unit": "block",
+            "shelf_life_days": 10,
+            "cost": {
+              "amount": 5.00,
+              "currency": "GBP"
+            },
+            "bbox": {
+              "x0": 110,
+              "y0": 630,
+              "x1": 340,
+              "y1": 740
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "snapshot": {
+    "kind": "storage",
+    "inventory": {
+      "location": "fridge",
+      "shelves": [
+        {
+          "name": "top shelf",
+          "items": [
+            {
+              "name": "liquid",
+              "quantity": 1.0,
+              "unit": "bottle",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 260,
+                "y0": 210,
+                "x1": 500,
+                "y1": 680
+              },
+              "confidence": null
+            },
+            {
+              "name": "liquid",
+              "quantity": 1.0,
+              "unit": "bottle",
+              "shelf_life_days": 365.0,
+              "cost": {
+                "amount": 2.5,
+                "currency": "GBP"
+              },
+              "bbox": {
+                "x0": 510,
+                "y0": 210,
+                "x1": 740,
+                "y1": 680
+              },
+              "confidence": null
+            }
+          ]
+        }
+      ]
+    },
+    "dish": null
+  },
+  "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"liquid\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 260,\n              \"y0\": 210,\n              \"x1\": 500,\n              \"y1\": 680\n            }\n          },\n          {\n            \"name\": \"liquid\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 510,\n              \"y0\": 210,\n              \"x1\": 740,\n              \"y1\": 680\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+  "repairs": [
+    "inferred kind=storage"
+  ],
+  "model": "gemma4-e2b",
+  "structured": "json_schema",
+  "elapsed_s": 50.708,
+  "usage": {
+    "completion_tokens": 357,
+    "prompt_tokens": 1075,
+    "total_tokens": 1432
+  },
+  "mode": "auto",
+  "image": "fridge-22.jpg",
+  "scene": {
+    "seen": "Two large white plastic bottles with red caps are visible in a fridge compartment.",
+    "kind": "storage",
+    "location": "fridge"
+  },
+  "routed_to": "storage",
+  "steps": [
+    {
+      "step": "scene",
+      "raw_text": "{\n  \"seen\": \"Two large white plastic bottles with red caps are visible in a fridge compartment.\",\n  \"kind\": \"storage\",\n  \"location\": \"fridge\"\n}",
+      "structured": "json_schema",
+      "elapsed_s": 14.232,
+      "usage": {
+        "completion_tokens": 47,
+        "prompt_tokens": 484,
+        "total_tokens": 531,
+        "prompt_tokens_details": {
+          "cached_tokens": 37
+        }
+      }
+    },
+    {
+      "step": "storage",
+      "raw_text": "{\n  \"inventory\": {\n    \"location\": \"fridge\",\n    \"shelves\": [\n      {\n        \"name\": \"top shelf\",\n        \"items\": [\n          {\n            \"name\": \"liquid\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 260,\n              \"y0\": 210,\n              \"x1\": 500,\n              \"y1\": 680\n            }\n          },\n          {\n            \"name\": \"liquid\",\n            \"quantity\": 1,\n            \"unit\": \"bottle\",\n            \"shelf_life_days\": 365,\n            \"cost\": {\n              \"amount\": 2.50,\n              \"currency\": \"GBP\"\n            },\n            \"bbox\": {\n              \"x0\": 510,\n              \"y0\": 210,\n              \"x1\": 740,\n              \"y1\": 680\n            }\n          }\n        ]\n      }\n    ]\n  }\n}",
+      "structured": "json_schema",
+      "elapsed_s": 36.476,
+      "usage": {
+        "completion_tokens": 310,
+        "prompt_tokens": 591,
+        "total_tokens": 901,
+        "prompt_tokens_details": {
+          "cached_tokens": 73
+        }
+      }
+    }
+  ],
+  "created_at": "2026-12-22T12:16:39.425523Z"
+}

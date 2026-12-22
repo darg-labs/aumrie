@@ -1,0 +1,242 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "Pepsi 12",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "Pepsi 12",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "Pepsi 12",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency": "GBP"}
+          },
+          {
+            "name": "pancakes",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 14,
+            "cost": {"amount": 12, "currency

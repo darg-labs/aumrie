@@ -1,0 +1,251 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "apple syrup",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "lemons",
+        "items": [
+          {
+            "name": "lemon",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lemon",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lemon",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lemon",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lemon",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lemon",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lemon",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lemon",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lemon",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lemon",
+            "quantity": 10,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "lime",
+        "items": [
+          {
+            "name": "lime",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lime",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lime",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lime",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lime",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lime",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lime",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lime",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lime",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lime",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "lime",
+        "items": [
+          {
+            "name": "lime",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lime",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lime",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lime",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lime",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lime",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lime",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lime",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lime",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lime",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "lime",
+        "items": [
+          {
+            "name": "lime",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lime",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lime",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lime",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lime",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+            "name": "lime",
+            "quantity": 1,
+            "shelf_life_days": 14,
+            "cost": {"amount": 10, "currency": "GBP"}
+          },
+          {
+           

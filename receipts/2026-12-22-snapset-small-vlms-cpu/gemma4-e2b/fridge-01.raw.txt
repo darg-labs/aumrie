@@ -1,0 +1,75 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "canned goods",
+            "quantity": 3,
+            "unit": "cans",
+            "shelf_life_days": 365,
+            "cost": null,
+            "bbox": {"x0": 350, "y0": 100, "x1": 650, "y1": 200}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "canned food",
+            "quantity": 4,
+            "unit": "cans",
+            "shelf_life_days": 365,
+            "cost": null,
+            "bbox": {"x0": 350, "y0": 220, "x1": 650, "y1": 350}
+          },
+          {
+            "name": "pot",
+            "quantity": 1,
+            "unit": "item",
+            "shelf_life_days": 30,
+            "cost": null,
+            "bbox": {"x0": 430, "y0": 350, "x1": 570, "y1": 450}
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "frozen food",
+            "quantity": 1,
+            "unit": "item",
+            "shelf_life_days": 365,
+            "cost": null,
+            "bbox": {"x0": 350, "y0": 450, "x1": 650, "y1": 550}
+          }
+        ]
+      },
+      {
+        "name": "door",
+        "items": [
+          {
+            "name": "plastic bags",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 365,
+            "cost": null,
+            "bbox": {"x0": 100, "y0": 100, "x1": 350, "y1": 200}
+          },
+          {
+            "name": "plastic bags",
+            "quantity": 1,
+            "unit": "pack",
+            "shelf_life_days": 365,
+            "cost": null,
+            "bbox": {"x0": 100, "y0": 200, "x1": 350, "y1": 300}
+          }
+        ]
+      }
+    ]
+  }
+}

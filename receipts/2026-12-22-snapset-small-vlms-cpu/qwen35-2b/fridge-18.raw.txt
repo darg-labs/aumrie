@@ -1,0 +1,193 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "oreo cookies",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "oreo cookies",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "oreo cookies",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "oreo cookies",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "oreo cookies",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "oreo cookies",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "oreo cookies",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "oreo cookies",
+            "quantity": 1,
+            "unit": "box",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "water bottle",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "water bottle",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "water bottle",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "water bottle",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "water bottle",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "water bottle",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "orange juice",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "orange juice",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "orange juice",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "orange juice",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "orange juice",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "orange juice",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "water bottle",
+            "quantity": 1,
+            "unit": "bottle",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "ice bin",
+            "quantity": 1,
+            "unit": "bin",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "ice bin",
+            "quantity": 1,
+            "unit": "bin",
+            "shelf_life_days": 10,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          }
+        ]
+      }
+    ]
+  }
+}

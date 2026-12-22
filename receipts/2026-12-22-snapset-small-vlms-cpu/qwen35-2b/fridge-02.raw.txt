@@ -1,0 +1,59 @@
+{
+  "inventory": {
+    "location": "fridge",
+    "shelves": [
+      {
+        "name": "top shelf",
+        "items": [
+          {
+            "name": "milk",
+            "quantity": 1,
+            "unit": "L",
+            "shelf_life_days": 30,
+            "cost": {"amount": 1.5, "currency": "GBP"}
+          },
+          {
+            "name": "eggs",
+            "quantity": 1,
+            "unit": "carton",
+            "shelf_life_days": 30,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "middle shelf",
+        "items": [
+          {
+            "name": "cod",
+            "quantity": 1,
+            "unit": "whole",
+            "shelf_life_days": 30,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          }
+        ]
+      },
+      {
+        "name": "bottom shelf",
+        "items": [
+          {
+            "name": "mayonnaise",
+            "quantity": 1,
+            "unit": "L",
+            "shelf_life_days": 30,
+            "cost": {
+              "amount": 1.5,
+              "currency": "GBP"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
