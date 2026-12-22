@@ -46,7 +46,7 @@ video = ["opencv-python-headless>=4.8"]
 interaction = [
   "pyskl @ git+https://github.com/kennymckormick/pyskl@f2bf3a6b08e2e8dec744692d64efdb187fd6719a",
   "mmcv-full==1.5.0",
-  "mmdet==2.23.0",
+  "mmdet==3.3.0",
   "mmpose==0.24.0",
   "torch>=1.5",
   "opencv-python-headless>=4.8",
