@@ -45,7 +45,7 @@ video = ["opencv-python-headless>=4.8"]
 # your local torch. Pinned to what the 2024 prototype ran.
 interaction = [
   "pyskl @ git+https://github.com/kennymckormick/pyskl@f2bf3a6b08e2e8dec744692d64efdb187fd6719a",
-  "mmcv-full==1.5.0",
+  "mmcv-full==1.7.2",
   "mmdet==2.23.0",
   "mmpose==0.24.0",
   "torch>=1.5",
