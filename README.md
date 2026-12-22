@@ -225,7 +225,7 @@ See [`ROADMAP.md`](ROADMAP.md) for the tickets.
 | `aumrie/detect/` | Open-vocabulary detection (OWLv2, Grounding DINO), SSD (torchvision), YOLO / YOLO-World (Ultralytics, AGPL extra), sharpest-crop selection, YOLO label helpers |
 | `aumrie/annotate/` | Auto-labelling: `openvocab` (VLM, then detector, then SAM) and `langsam` (legacy 2024 LangSAM + IoU propagation) |
 | `aumrie/augment/inpaint.py` | Stable Diffusion in-painting augmenter (GPU-only) |
-| `aumrie/cli.py` | `aumrie snapshot / schema / repair / inventory / slice / slice-poses / judge / annotate / detect / augment` |
+| `aumrie/cli.py` | `aumrie snapshot / schema / prompt / repair / inventory / slice / slice-poses / judge / annotate / detect / augment` |
 | `app/` | Flask app: upload, sync/thread/Celery processing, SSE feed, dish mode, live inventory page and JSON API; local or S3-compatible storage |
 | `notebooks/` | The three 2024 notebooks, outputs stripped and credentials removed. Kept for provenance only. |
 | `data/samples/` | Three CC0 / CC BY photos and [`SOURCES.md`](data/samples/SOURCES.md) |

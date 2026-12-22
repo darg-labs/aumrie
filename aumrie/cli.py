@@ -101,6 +101,33 @@ def cmd_schema(args) -> int:
     return 0
 
 
+def cmd_prompt(args) -> int:
+    from .inventory.schema import snapshot_json_schema
+    from .inventory.snapshot import SYSTEM, build_prompt
+
+    grounding = not args.no_grounding
+    user_prompt = build_prompt(
+        args.mode,
+        currency=args.currency,
+        grounding=grounding,
+        note=args.note,
+    )
+    if args.json:
+        payload = {
+            "mode": args.mode,
+            "system": SYSTEM,
+            "user": user_prompt,
+            "schema": snapshot_json_schema(args.mode, grounding=grounding),
+        }
+        print(json.dumps(payload, indent=2))
+    else:
+        print("# System prompt\n")
+        print(SYSTEM)
+        print("\n# User prompt\n")
+        print(user_prompt)
+    return 0
+
+
 def cmd_repair(args) -> int:
     from .inventory import RepairError, parse_snapshot
 
@@ -253,6 +280,14 @@ def build_parser() -> argparse.ArgumentParser:
     s.add_argument("--mode", choices=["auto", "storage", "dish"], default="auto")
     s.add_argument("--no-grounding", action="store_true")
     s.set_defaults(func=cmd_schema)
+
+    s = sub.add_parser("prompt", help="print the exact system and user prompt for a snapshot mode")
+    s.add_argument("--mode", choices=["auto", "storage", "dish"], default="auto")
+    s.add_argument("--currency", default="GBP")
+    s.add_argument("--no-grounding", action="store_true")
+    s.add_argument("--note", default=None)
+    s.add_argument("--json", action="store_true")
+    s.set_defaults(func=cmd_prompt)
 
     s = sub.add_parser("repair", help="validate/repair a saved raw model reply")
     s.add_argument("file")
