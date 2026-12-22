@@ -287,6 +287,12 @@ the diffusers in-painting example (Apache-2.0). See [`NOTICE`](NOTICE).
 
 Apache-2.0. See [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE). Copyright the Darg Labs contributors.
 
+The receipts under [`receipts/`](receipts) are Apache-2.0 too, except the overlay
+images, which are the sample photos with boxes drawn on them and keep each photo's
+licence (CC0 1.0 or CC BY 2.0, with attribution, in
+[`data/samples/SOURCES.md`](data/samples/SOURCES.md)). No model weights are
+distributed here; models are downloaded under their own licences.
+
 ---
 
 <sub>A Darg Labs project · Scotland, UK · <a href="https://github.com/darg-labs">github.com/darg-labs</a></sub>

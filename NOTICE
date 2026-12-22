@@ -64,6 +64,15 @@ Sample images
 The photos in data/samples/ come from Wikimedia Commons under CC0 1.0 and
 CC BY 2.0. Sources, authors and licences are listed in data/samples/SOURCES.md.
 
+The overlay images in receipts/ (*.overlay.jpg) are those photos with boxes
+drawn on them and keep the photo's licence. The fridge-cans overlays are
+adapted from "Cans of soda in a refrigerator" by FutUndBeidl
+(https://commons.wikimedia.org/wiki/File:Cans_of_soda_in_a_refrigerator_(14496480669).jpg),
+licensed under CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/),
+resized and with boxes added. The other receipt files are Apache-2.0.
+
+tests/fixtures/tiny_shelf.jpg is a synthetic image made for the tests.
+
 -------------------------------------------------------------------------------
 Models and optional dependencies
 -------------------------------------------------------------------------------

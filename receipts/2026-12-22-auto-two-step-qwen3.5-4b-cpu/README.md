@@ -106,3 +106,12 @@ Judged by eye; there is no ground truth.
   single-pass read did not. One run each, so this is an observation, not a
   difference.
 - Shelf life and costs are the model's guesses and were not checked.
+
+## Image licences
+
+The `*.overlay.jpg` files are the sample photos with boxes drawn on them, so each
+keeps its photo's licence ([`data/samples/SOURCES.md`](../../data/samples/SOURCES.md)).
+The `fridge-open-door` and `pantry-shelf` overlays are from photos by Bretwa under
+CC0 1.0. The `fridge-cans` overlays are adapted from "Cans of soda in a refrigerator"
+by FutUndBeidl, licensed under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/),
+resized and with boxes added. Everything else here is Apache-2.0, like the code.
