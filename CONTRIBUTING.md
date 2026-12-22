@@ -22,13 +22,24 @@ Ultralytics must do it lazily, inside the function that needs it. A test
 To try the snapshot reader against a real local model, see
 [`docs/local-vlm.md`](docs/local-vlm.md).
 
-## Find something to work on
+## Where to start
 
-- [`ROADMAP.md`](ROADMAP.md): Now / Next / Later, one issue per line.
-- [Good first issues in aumrie](https://github.com/darg-labs/aumrie/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
-- [The Darg Labs roadmap board](https://github.com/orgs/darg-labs/projects/1). aumrie
-  issues are in the **Perception** area and carry a `track:` label (mostly
-  `track: perception` and `track: benchmarks-and-data`).
+- **First contribution:** the [`good first issue`](https://github.com/darg-labs/aumrie/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
+  list. Each one names the module, function and test involved and needs no
+  GPU, model download or camera.
+- **Something bigger:** [`help wanted`](https://github.com/darg-labs/aumrie/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22), for example
+  camera and edge-board ports, ONNX export, privacy filters and a ROS 2
+  bridge.
+- **By track** (every issue has exactly one `track:` label):
+  [`track: perception`](https://github.com/darg-labs/aumrie/issues?q=is%3Aissue+is%3Aopen+label%3A%22track%3A+perception%22) (cameras, VLMs, detectors,
+  edge boards),
+  [`track: benchmarks-and-data`](https://github.com/darg-labs/aumrie/issues?q=is%3Aissue+is%3Aopen+label%3A%22track%3A+benchmarks-and-data%22)
+  (receipts, the sealed evaluation set, synthetic benchmarks) and
+  [`track: robotics-integration`](https://github.com/darg-labs/aumrie/issues?q=is%3Aissue+is%3Aopen+label%3A%22track%3A+robotics-integration%22)
+  (ROS 2, LeRobot).
+- [`ROADMAP.md`](ROADMAP.md) lists every issue by horizon (Now / Next / Later),
+  and the [Darg Labs roadmap board](https://github.com/orgs/darg-labs/projects/1)
+  has them with size and priority (area: Perception).
 
 **Claim an issue** by commenting on it. A maintainer will assign it to you. If
 you stop, say so in a comment so someone else can pick it up.
