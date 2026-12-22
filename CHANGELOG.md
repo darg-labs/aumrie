@@ -1,0 +1,90 @@
+# Changelog
+
+All notable changes to aumrie are recorded here. The format follows
+[Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/), and versions
+follow [PEP 440](https://peps.python.org/pep-0440/). Every number quoted here
+is listed in [`CLAIMS.md`](CLAIMS.md) with its receipt.
+
+## [Unreleased]
+
+Nothing yet.
+
+## [0.1.0.dev0] - 2026-12-22
+
+The first tagged development snapshot of the rebuilt 2024 prototype. It is a
+pre-release: nothing has been evaluated against ground truth yet (see
+"Known limitations" below).
+
+### Added
+
+- **Snapshot mode**: one shelf photo in, a typed, schema-checked inventory out
+  (shelf, item, quantity, shelf life, cost, an optional 0-1000 box per item),
+  read by a local vision-language model through any OpenAI-compatible server
+  (`aumrie snapshot`). Auto, storage and dish modes. `--fake` runs it end to
+  end with a canned reply, with no model or network. `aumrie overlay` draws a
+  snapshot's boxes on its photo.
+- **Two-step auto mode** (default): a scene check under a small schema
+  (`seen`, `kind`, `location`), then the storage or dish read with its own
+  schema. The single-request read is kept (`--single-pass`,
+  `SnapshotReader(two_step=False)`, `AUMRIE_AUTO_TWO_STEP=0`) and is the
+  fallback when the scene reply cannot be parsed.
+- **Constrained decoding with a recorded repair step**: the JSON schema for
+  `response_format` is generated from the pydantic models; replies that still
+  fail are repaired (code fences, `<think>` blocks, truncated JSON, the 2024
+  YAML format, "7 days", "$3.50", 0-1 boxes) and every repair is recorded.
+- **Take/put event log** (JSONL) and its application to an inventory, with
+  warnings on mismatches (`aumrie inventory`).
+- **Interaction path**: the 2024 take/put slicing state machine on COCO-17
+  keypoints (`legacy=True` reproduces it exactly), skeleton tracking, a shared
+  clip format, and pose, VLM and combined judgement rows so that the three
+  can be compared on identical clips (`aumrie slice`, `slice-poses`, `judge`).
+- **Evaluation-set manifest** format and validator (`aumrie manifest-check`)
+  and the written protocol for a sealed door-interaction set:
+  [`docs/eval-protocol.md`](docs/eval-protocol.md). No clips have been
+  recorded yet.
+- **Detection and annotation** as opt-in extras: open-vocabulary detection
+  (OWLv2, Grounding DINO), SAM segmentation, the legacy LangSAM route, SSD
+  (torchvision) and YOLO / YOLO-World (AGPL extra), sharpest-crop selection
+  and YOLO label helpers.
+- **Stable Diffusion in-painting augmenter** (GPU-only; `--allow-cpu` to
+  override).
+- **Flask web app**: photo upload, a feed over server-sent events, dish mode,
+  a live inventory page and a JSON API, processed synchronously, in a thread
+  or with Celery; local or S3-compatible storage.
+- **The first receipt**: Qwen3.5-4B (Q4_K_M) in llama.cpp on a laptop CPU read
+  three openly licensed sample photos. All 6 requests decoded under the
+  schema, 61 of 62 item rows carried a box, and one snapshot took 171 to 545 s
+  ([`receipts/2026-12-21-snapshot-qwen3.5-4b-cpu/`](receipts/2026-12-21-snapshot-qwen3.5-4b-cpu/README.md)).
+  This is a smoke test, not an evaluation.
+- CI: ruff and pytest on Python 3.10, 3.11 and 3.12 with the core and light
+  extras, and a check that the heavy extras stay out of the core install.
+- README banner and social preview card, `CLAIMS.md`, `ROADMAP.md`,
+  contributing, security and code-of-conduct files.
+
+### Fixed
+
+- **Pantry read as a fridge**: `location` was optional in the decoding schema
+  and was silently defaulted. It is now required in every decoding schema and
+  asked for by the prompts; a reply that still omits it gets a recorded
+  repair instead of a silent default
+  ([#7](https://github.com/darg-labs/aumrie/issues/7)).
+- **Packaged food read as a dish** in auto mode: fixed by the scene-first
+  two-step read above, with schema descriptions for `kind`
+  ([#7](https://github.com/darg-labs/aumrie/issues/7)). Regression tests replay
+  the receipt's real replies through a fake model.
+
+### Known limitations
+
+- No labelled test set and no take/put, item-identification or
+  inventory-correctness numbers.
+- Take/put thresholds are the 2024 values tuned by eye on one door camera; the
+  pose path's labels map NTU-120 classes to take/put as a placeholder.
+- The VLM clip path has only run on test fixtures with a fake client.
+- No deblurring code ([#18](https://github.com/darg-labs/aumrie/issues/18)).
+- The heavy extras are import-safe but not exercised in CI.
+- CPU latency is minutes per snapshot with a 4B model; smaller models are
+  listed but unmeasured ([#5](https://github.com/darg-labs/aumrie/issues/5)).
+- The web app has no authentication; keep it on localhost.
+
+[Unreleased]: https://github.com/darg-labs/aumrie/compare/v0.1.0.dev0...HEAD
+[0.1.0.dev0]: https://github.com/darg-labs/aumrie/releases/tag/v0.1.0.dev0

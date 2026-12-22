@@ -4,6 +4,8 @@
 
 [![CI](https://github.com/darg-labs/aumrie/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/darg-labs/aumrie/actions/workflows/ci.yml)
 [![Licence: Apache-2.0](https://img.shields.io/badge/licence-Apache--2.0-blue.svg?style=flat-square)](LICENSE)
+[![Latest release](https://img.shields.io/github/v/release/darg-labs/aumrie?include_prereleases&sort=semver&style=flat-square)](https://github.com/darg-labs/aumrie/releases)
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/darg-labs/aumrie/badge)](https://scorecard.dev/viewer/?uri=github.com/darg-labs/aumrie)
 [![Python 3.10–3.12](https://img.shields.io/badge/python-3.10%E2%80%933.12-3776ab.svg?style=flat-square)](.github/workflows/ci.yml)
 
 [Quickstart](#quickstart-snapshot-mode) ·
