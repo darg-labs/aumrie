@@ -21,12 +21,9 @@ updates:
         update-types: [minor, patch]
     # The legacy OpenMMLab stack is pinned on purpose: mmcv-full, mmdet and
     # mmpose must move together, and only after the pose path is re-tested.
-    # torch, torchvision and yapf are pinned in [interaction] to the versions
-    # verified with it (docs/pose-path.md).
+    # yapf is capped in [interaction] because later versions break mmcv 1.5.
     ignore:
       - dependency-name: "mmcv-full"
       - dependency-name: "mmdet"
       - dependency-name: "mmpose"
-      - dependency-name: "torch"
-      - dependency-name: "torchvision"
       - dependency-name: "yapf"

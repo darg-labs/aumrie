@@ -40,6 +40,21 @@ aumrie is pre-alpha research software with no tagged releases. Fixes land on
   anyone who hasn't agreed to it. The planned evaluation set has its own consent
   and licensing protocol (see `ROADMAP.md`).
 
+## The legacy pose extra uses an old torch
+
+The `[interaction]` extra needs mmcv-full 1.5.0, which builds only against
+torch 1.x. The verified recipe ([`docs/pose-path.md`](docs/pose-path.md)) uses
+torch 1.11.0, which has published vulnerabilities, including unsafe
+deserialisation in `torch.load`. If you install this extra:
+
+- load only the pinned OpenMMLab checkpoints, and check their SHA-256 against
+  [the install receipt](receipts/2026-12-22-interaction-install-cpu/README.md);
+- never load a checkpoint or pickle file from an untrusted source;
+- keep the pose path off any network-facing service.
+
+The core install and the other extras do not use torch 1.x. Replacing this stack
+is [#15](https://github.com/darg-labs/aumrie/issues/15).
+
 ## Scope
 
 In scope: code, configuration, CI workflows and dependency pins in this

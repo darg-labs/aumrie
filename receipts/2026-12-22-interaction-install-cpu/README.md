@@ -15,7 +15,7 @@ trained on fridge doors.
 | Python | 3.10.12 (Ubuntu's system `python3.10`), in a fresh venv made by uv 0.12.5 |
 | Compiler | gcc 11.4.0 (Ubuntu 22.04 `build-essential`) |
 | CPU | Intel Core i9-12950HX laptop CPU, container capped at 4 CPUs, no GPU; shared machine, host load average 13 to 20 |
-| aumrie | the tree at commit `50c972b`, plus this change's `pyproject.toml` pins |
+| aumrie | the tree at commit `50c972b` plus the `[interaction]` pins first committed in `a8bb2f2`; re-run after `torch` and `yapf` were loosened to `torch>=1.5`, `yapf<0.40.2` (see section 2) |
 
 ## 1. Docs-literal install: fails
 
@@ -55,6 +55,16 @@ works with yapf 0.40.1. The full `uv pip freeze` from that container is
 | numpy / yapf / setuptools | 1.26.4 / 0.40.1 / 69.5.1 |
 | chumpy / xtcocotools / decord | 0.70 / 1.14.3 / 0.6.0 |
 | opencv-python, -headless, -contrib | 4.11.0.86 each (they share `cv2`) |
+
+**Re-run after loosening the extra's pins.** The first version of this change
+pinned `torch==1.11.0`, `torchvision==0.12.0` and `yapf==0.40.1` in
+`pyproject.toml`. That was more than the install needs, so the extra now asks
+only for `torch>=1.5`, `torchvision`, `numpy<2` and `yapf<0.40.2`; the script's
+constraints file still pins the verified versions. The script was run again,
+unchanged, in a third fresh Ubuntu 22.04 container against the loosened
+`pyproject.toml`. It exited 0 in 352 s, printed `mmcv 1.5.0 ops OK`, and its
+`uv pip freeze` was byte-identical to [`pip-freeze.txt`](pip-freeze.txt).
+torch 1.11.0 has published CVEs; see [`SECURITY.md`](../../SECURITY.md).
 
 ## 3. One slicing run: works, slowly
 

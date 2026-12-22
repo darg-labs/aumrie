@@ -7,42 +7,7 @@ is listed in [`CLAIMS.md`](CLAIMS.md) with its receipt.
 
 ## [Unreleased]
 
-### Added
-
-- **Receipt for the #7 fix**: auto mode re-run on the three sample photos with
-  the same Qwen3.5-4B files, 4 CPU threads. Two-step auto now reads the fridge
-  of cans as storage/fridge and the pantry as storage/pantry; the single-request
-  route with the new schema was also right on all three, and the scene check
-  costs 72 to 95 s per photo
-  ([`receipts/2026-12-22-auto-two-step-qwen3.5-4b-cpu/`](receipts/2026-12-22-auto-two-step-qwen3.5-4b-cpu/README.md)).
-  Three photos, the ones that showed the bug: not an evaluation.
-- **A verified install recipe for the `[interaction]` pose extra** on a clean
-  Ubuntu 22.04 / Python 3.10 CPU machine: [`docs/pose-path.md`](docs/pose-path.md)
-  and [`receipts/2026-12-22-interaction-install-cpu/`](receipts/2026-12-22-interaction-install-cpu/README.md),
-  with the full `pip freeze` and one slicing run (4.6 s per frame on CPU)
-  ([#14](https://github.com/darg-labs/aumrie/issues/14)).
-
-- **A small labelled photo set and a benchmark of three small VLMs on CPU**
-  ([#5](https://github.com/darg-labs/aumrie/issues/5)).
-  - The set: [`data/snapset/`](data/snapset/README.md), 43 Commons photos
-    (CC0, public domain, CC BY, CC BY-SA), each with its attribution.
-  - The scorer: [`benchmarks/score_snapset.py`](benchmarks/score_snapset.py),
-    item recall and precision with bootstrap intervals and a shuffled-label
-    control.
-  - The receipt:
-    [`receipts/2026-12-22-snapset-small-vlms-cpu/`](receipts/2026-12-22-snapset-small-vlms-cpu/README.md).
-    Item recall was 0.25 / 0.35 / 0.29 for Qwen3.5-0.8B / Gemma 4 E2B /
-    Qwen3.5-2B, against about 0.05 by chance. Both Qwen models often looped to
-    the token cap.
-  - The labels were made by an AI with a single annotator and are unchecked.
-    This is not the sealed set.
-
-### Changed
-
-- `[interaction]` now pins the versions verified there: `torch==1.11.0`,
-  `torchvision==0.12.0` (mmcv imports it, nothing declared it), `numpy<2` and
-  `yapf==0.40.1` (later yapf breaks mmcv 1.5's `Config`). The one-line extra
-  install still does not work; follow the recipe.
+Nothing yet.
 
 ## [0.1.0.dev0] - 2026-12-22
 
@@ -91,6 +56,35 @@ pre-release: nothing has been evaluated against ground truth yet (see
   schema, 61 of 62 item rows carried a box, and one snapshot took 171 to 545 s
   ([`receipts/2026-12-21-snapshot-qwen3.5-4b-cpu/`](receipts/2026-12-21-snapshot-qwen3.5-4b-cpu/README.md)).
   This is a smoke test, not an evaluation.
+- **Receipt for the #7 fix**: auto mode re-run on the three sample photos with
+  the same Qwen3.5-4B files, 4 CPU threads. Two-step auto now reads the fridge
+  of cans as storage/fridge and the pantry as storage/pantry; the single-request
+  route with the new schema was also right on all three, and the scene check
+  costs 72 to 95 s per photo
+  ([`receipts/2026-12-22-auto-two-step-qwen3.5-4b-cpu/`](receipts/2026-12-22-auto-two-step-qwen3.5-4b-cpu/README.md)).
+  Three photos, the ones that showed the bug: not an evaluation.
+- **A verified install recipe for the `[interaction]` pose extra** on a clean
+  Ubuntu 22.04 / Python 3.10 CPU machine: [`docs/pose-path.md`](docs/pose-path.md)
+  and [`receipts/2026-12-22-interaction-install-cpu/`](receipts/2026-12-22-interaction-install-cpu/README.md),
+  with the full `pip freeze` and one slicing run (4.6 s per frame on CPU)
+  ([#14](https://github.com/darg-labs/aumrie/issues/14)).
+  The one-line extra install does not work. The extra now declares what the
+  install needs: `torchvision`, `numpy<2` and `yapf<0.40.2`. The verified torch
+  1.11.0 has known CVEs (see `SECURITY.md`).
+- **A small labelled photo set and a benchmark of three small VLMs on CPU**
+  ([#5](https://github.com/darg-labs/aumrie/issues/5)).
+  - The set: [`data/snapset/`](data/snapset/README.md), 43 Commons photos
+    (CC0, public domain, CC BY, CC BY-SA), each with its attribution.
+  - The scorer: [`benchmarks/score_snapset.py`](benchmarks/score_snapset.py),
+    item recall and precision with bootstrap intervals and a shuffled-label
+    control.
+  - The receipt:
+    [`receipts/2026-12-22-snapset-small-vlms-cpu/`](receipts/2026-12-22-snapset-small-vlms-cpu/README.md).
+    Item recall was 0.25 / 0.35 / 0.29 for Qwen3.5-0.8B / Gemma 4 E2B /
+    Qwen3.5-2B, against about 0.05 by chance. Both Qwen models often looped to
+    the token cap.
+  - The labels were made by an AI with a single annotator and are unchecked.
+    This is not the sealed set.
 - CI: ruff and pytest on Python 3.10, 3.11 and 3.12 with the core and light
   extras, and a check that the heavy extras stay out of the core install.
 - README banner and social preview card, `CLAIMS.md`, `ROADMAP.md`,
@@ -110,15 +104,22 @@ pre-release: nothing has been evaluated against ground truth yet (see
 
 ### Known limitations
 
-- No labelled test set and no take/put, item-identification or
-  inventory-correctness numbers.
+- No human-checked ground truth, and no take/put, clip item-identification or
+  inventory-correctness numbers. The only item-level numbers are for snapshot
+  reads on `data/snapset/`, whose labels an AI made (single annotator); that set
+  is small, public and not the sealed set.
 - Take/put thresholds are the 2024 values tuned by eye on one door camera; the
   pose path's labels map NTU-120 classes to take/put as a placeholder.
 - The VLM clip path has only run on test fixtures with a fake client.
 - No deblurring code ([#18](https://github.com/darg-labs/aumrie/issues/18)).
-- The heavy extras are import-safe but not exercised in CI.
-- CPU latency is minutes per snapshot with a 4B model; smaller models are
-  listed but unmeasured ([#5](https://github.com/darg-labs/aumrie/issues/5)).
+- The heavy extras are import-safe but not exercised in CI. Their installs are
+  not verified on a clean machine, except `[interaction]`.
+- CPU latency is minutes per snapshot with a 4B model, and a median of 85 to
+  159 s with 0.8B to 2B models on 4 threads; both Qwen models often loop to the
+  token cap ([#5](https://github.com/darg-labs/aumrie/issues/5),
+  [#41](https://github.com/darg-labs/aumrie/issues/41)).
+- The pose path runs at about 4.6 s per frame on CPU and needs a multi-step
+  install with torch 1.11 ([`docs/pose-path.md`](docs/pose-path.md)).
 - The web app has no authentication; keep it on localhost.
 
 [Unreleased]: https://github.com/darg-labs/aumrie/compare/v0.1.0.dev0...HEAD

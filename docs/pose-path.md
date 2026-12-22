@@ -70,6 +70,11 @@ Versions that worked (full `pip freeze` in the receipt):
 Other torch versions are untested. mmcv-full 1.5.0 predates torch 1.12, and
 torch 2.x is not expected to work with it.
 
+**Security:** torch 1.11.0 has published vulnerabilities, including unsafe
+deserialisation in `torch.load`. Load only the pinned OpenMMLab checkpoints (SHA-256
+in the receipt), and never load an untrusted checkpoint. See
+[`SECURITY.md`](../SECURITY.md).
+
 ## Running it
 
 `aumrie slice` needs a pyskl checkout at the pinned commit for its configs and
