@@ -1,0 +1,1 @@
+../../../docs/pose-path.md

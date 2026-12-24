@@ -1,0 +1,113 @@
+site_name: aumrie
+site_description: A test bed for current open vision-language models in a real physical space, a fridge or pantry door (an early prototype, not yet evaluated).
+site_url: https://darg-labs.github.io/aumrie/
+site_author: the Darg Labs contributors
+copyright: A Darg Labs project · Scotland, UK
+
+repo_name: darg-labs/aumrie
+repo_url: https://github.com/darg-labs/aumrie
+# Pages are symlinks to files elsewhere in the repository; hooks.py points
+# each page's edit button at the real file.
+edit_uri: edit/main/
+
+# Rewrites links in the symlinked repository files (see hooks.py).
+hooks:
+  - hooks.py
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+    - toc.follow
+  icon:
+    repo: fontawesome/brands/github
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - attr_list
+  - md_in_html
+  - tables
+  - def_list
+  - toc:
+      permalink: true
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths:
+            - ..
+          options:
+            show_source: false
+            show_root_heading: true
+            show_root_full_path: true
+            heading_level: 2
+            members_order: source
+            docstring_style: google
+            # Some docstrings document two parameters on one line
+            # ("width, height:"); render them as written.
+            docstring_options:
+              warn_unknown_params: false
+              warn_missing_types: false
+            show_signature_annotations: true
+            separate_signature: true
+
+nav:
+  - Home: index.md
+  - Claims / Results: claims.md
+  - Guides:
+      - Local VLM: guides/local-vlm.md
+      - The pose path: guides/pose-path.md
+      - Evaluation protocol: guides/eval-protocol.md
+  - API reference:
+      - reference/index.md
+      - Inventory: reference/inventory.md
+      - VLM client: reference/vlm.md
+      - Interaction: reference/interaction.md
+      - Detection: reference/detect.md
+      - Annotation and augmentation: reference/annotate.md
+      - Command line: reference/cli.md
+  - Project:
+      - Roadmap: project/roadmap.md
+      - Changelog: project/changelog.md
+      - Contributing: project/contributing.md
+      - Security: project/security.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/darg-labs/aumrie
+  generator: false

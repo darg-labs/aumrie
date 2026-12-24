@@ -3,11 +3,13 @@
 **aumrie is a test bed for current open vision-language models in a real physical space: a fridge or pantry door.**
 
 [![CI](https://github.com/darg-labs/aumrie/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/darg-labs/aumrie/actions/workflows/ci.yml)
+[![docs](https://github.com/darg-labs/aumrie/actions/workflows/docs.yml/badge.svg)](https://darg-labs.github.io/aumrie/)
 [![Licence: Apache-2.0](https://img.shields.io/badge/licence-Apache--2.0-blue.svg?style=flat-square)](LICENSE)
 [![Latest release](https://img.shields.io/github/v/release/darg-labs/aumrie?include_prereleases&sort=semver&style=flat-square)](https://github.com/darg-labs/aumrie/releases)
 [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/darg-labs/aumrie/badge)](https://scorecard.dev/viewer/?uri=github.com/darg-labs/aumrie)
 [![Python 3.10–3.13](https://img.shields.io/badge/python-3.10%E2%80%933.13-3776ab.svg?style=flat-square)](.github/workflows/ci.yml)
 
+[Docs](https://darg-labs.github.io/aumrie/) ·
 [Quickstart](#quickstart-snapshot-mode) ·
 [Results](#what-has-actually-been-run) ·
 [What doesn't work yet](#what-doesnt-work-yet) ·
