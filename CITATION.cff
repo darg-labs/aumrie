@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use aumrie, please cite it as below."
+title: "aumrie: kitchen and pantry perception with local open vision-language models"
+type: software
+authors:
+  - name: "the Darg Labs contributors"
+version: "0.1.0.dev1"
+date-released: "2026-12-24"
+repository-code: "https://github.com/darg-labs/aumrie"
+url: "https://darg-labs.github.io/aumrie/"
+license: Apache-2.0
+abstract: >-
+  aumrie is a test bed for current open vision-language models in a real
+  physical space: a fridge or pantry door. It is an early prototype that has
+  not yet been evaluated against human-checked ground truth.
+keywords:
+  - vision-language model
+  - human-object interaction
+  - pose estimation
+  - open-vocabulary detection
+  - structured output
+  - edge AI
+  - physical AI

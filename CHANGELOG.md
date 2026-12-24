@@ -12,6 +12,7 @@ is listed in [`CLAIMS.md`](CLAIMS.md) with its receipt.
 - A documentation site at <https://darg-labs.github.io/aumrie/>: the README,
   guides, claims, roadmap and changelog, plus a Python API reference generated
   from the docstrings (MkDocs Material, `--strict`, deployed by `docs.yml`).
+- `CITATION.cff` for the latest pre-release.
 
 ## [0.1.0.dev1] - 2026-12-24
 
