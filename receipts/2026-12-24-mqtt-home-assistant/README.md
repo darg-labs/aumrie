@@ -11,7 +11,7 @@ and the events from `tests/fixtures/events.jsonl`.
 | | |
 |---|---|
 | Command | `AUMRIE=.venv/bin/aumrie HA_PORT=18923 MQTT_PORT=18831 bash examples/mqtt-home-assistant/run.sh` |
-| aumrie | the commit that adds `aumrie mqtt` (parent `c0eec9f`), Python 3.12, paho-mqtt 2.2.0 |
+| aumrie | `5c05ce2` (run on the same code before a rebase onto `1055092`, which changed only docs), Python 3.12, paho-mqtt 2.2.0 |
 | Home Assistant | 2026.12.3, `ghcr.io/home-assistant/home-assistant@sha256:fa89e5dd48140095bf5294949a4c8fdf5fd1bcf25bd2ef5b94638a68a140bbae`, fresh config, MQTT integration added through its config flow (MQTT 5, no auth) |
 | Broker | Eclipse Mosquitto 2, `eclipse-mosquitto@sha256:fa12172a051310efe5bcb7a6a11b77bd5faacb82cbacd7742aa758bf024fd8e4`, `/mosquitto-no-auth.conf` |
 | Machine | Linux laptop, Docker, CPU only |
