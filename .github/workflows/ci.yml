@@ -37,6 +37,8 @@ jobs:
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           python-version: ${{ matrix.python-version }}
+          # setup-uv v6+ no longer creates a venv by default.
+          activate-environment: true
       # setup-uv creates and activates .venv for this Python version.
       # Core + light extras only: no mmcv, torch, transformers or ultralytics.
       - name: Install
