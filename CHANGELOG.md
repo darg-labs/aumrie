@@ -13,6 +13,7 @@ is listed in [`CLAIMS.md`](CLAIMS.md) with its receipt.
   guides, claims, roadmap and changelog, plus a Python API reference generated
   from the docstrings (MkDocs Material, `--strict`, deployed by `docs.yml`).
 - `CITATION.cff` for the latest pre-release.
+- A "More from Darg Labs" section at the end of the README.
 
 ## [0.1.0.dev1] - 2026-12-24
 

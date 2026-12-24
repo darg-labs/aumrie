@@ -324,6 +324,14 @@ licence (CC0 1.0 or CC BY 2.0, with attribution, in
 [`data/samples/SOURCES.md`](data/samples/SOURCES.md)). No model weights are
 distributed here; models are downloaded under their own licences.
 
+## More from Darg Labs
+
+- [graith](https://github.com/darg-labs/graith) ([docs](https://darg-labs.github.io/graith/)): packages for robot skills: a policy, its safety envelope and its evaluation receipts in one bundle.
+- [ettle](https://github.com/darg-labs/ettle) ([docs](https://darg-labs.github.io/ettle/)): the project and system-integration hub for robotics programmes (CLI + MCP).
+- [worldir](https://github.com/darg-labs/worldir) ([docs](https://darg-labs.github.io/worldir/)): compiles CAD (STEP) into a typed engineering IR that robots and AI agents can reason about.
+- [haud](https://github.com/darg-labs/haud) ([docs](https://darg-labs.github.io/haud/)): a safety shield for robot policies: answer-set rules checked before every action.
+- Questions, ideas and show-and-tell: [Darg Labs discussions](https://github.com/orgs/darg-labs/discussions)
+
 ---
 
 <sub>A Darg Labs project · Scotland, UK · <a href="https://github.com/darg-labs">github.com/darg-labs</a></sub>
