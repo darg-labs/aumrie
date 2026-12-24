@@ -1,10 +1,13 @@
 """MkDocs hook: serve files from the repository as pages of the docs site.
 
-``documentation/docs/`` holds symlinks to files that live elsewhere in the
-repository (README.md, CLAIMS.md, docs/*.md, ...), so each page has one
-source. Links in those files are written relative to where the file really
-lives, for reading on GitHub. This hook resolves every relative link against
-the file's real location:
+``extra.repo_pages`` in mkdocs.yml maps a site path to a file (or folder)
+elsewhere in the repository, for example ``index.md: README.md``. Each one is
+added to the site straight from its real location, so every page has one
+source and nothing is copied or symlinked into ``documentation/docs/``.
+
+Links in those files are written relative to where the file really lives, for
+reading on GitHub. This hook resolves every relative link against the file's
+real location:
 
 - a link to a file that is also part of the site becomes a link to that page;
 - any other link becomes an absolute GitHub URL (``blob/main/`` for files,
@@ -20,6 +23,8 @@ from __future__ import annotations
 import os
 import posixpath
 import re
+
+from mkdocs.structure.files import File
 
 _state: dict = {"root": "", "repo": "", "site": {}}
 
@@ -41,11 +46,20 @@ def on_config(config):
 
 
 def on_files(files, config):
-    site = {}
-    for f in files:
-        if f.abs_src_path:
-            site[os.path.realpath(f.abs_src_path)] = f.src_uri
-    _state["site"] = site
+    root = _state["root"]
+    for src_uri, rel in (config["extra"].get("repo_pages") or {}).items():
+        path = os.path.join(root, rel)
+        if os.path.isdir(path):
+            for dirpath, _, names in os.walk(path):
+                for name in sorted(names):
+                    full = os.path.join(dirpath, name)
+                    uri = posixpath.join(src_uri, os.path.relpath(full, path).replace(os.sep, "/"))
+                    files.append(File.generated(config, uri, abs_src_path=full))
+        elif os.path.isfile(path):
+            files.append(File.generated(config, src_uri, abs_src_path=path))
+        else:
+            raise FileNotFoundError(f"extra.repo_pages: {rel} does not exist")
+    _state["site"] = {os.path.realpath(f.abs_src_path): f.src_uri for f in files if f.abs_src_path}
     return files
 
 

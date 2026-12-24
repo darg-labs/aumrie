@@ -6,11 +6,11 @@ copyright: A Darg Labs project · Scotland, UK
 
 repo_name: darg-labs/aumrie
 repo_url: https://github.com/darg-labs/aumrie
-# Pages are symlinks to files elsewhere in the repository; hooks.py points
-# each page's edit button at the real file.
+# Most pages are repository files served in place (extra.repo_pages);
+# hooks.py points each page's edit button at the real file.
 edit_uri: edit/main/
 
-# Rewrites links in the symlinked repository files (see hooks.py).
+# Serves extra.repo_pages and rewrites their relative links (see hooks.py).
 hooks:
   - hooks.py
 
@@ -104,9 +104,23 @@ nav:
       - Roadmap: project/roadmap.md
       - Changelog: project/changelog.md
       - Contributing: project/contributing.md
+      - Code of conduct: project/code-of-conduct.md
       - Security: project/security.md
 
 extra:
+  # Site path -> repository file or folder, served in place by hooks.py.
+  repo_pages:
+    index.md: README.md
+    assets: docs/assets
+    claims.md: CLAIMS.md
+    guides/local-vlm.md: docs/local-vlm.md
+    guides/pose-path.md: docs/pose-path.md
+    guides/eval-protocol.md: docs/eval-protocol.md
+    project/roadmap.md: ROADMAP.md
+    project/changelog.md: CHANGELOG.md
+    project/contributing.md: CONTRIBUTING.md
+    project/code-of-conduct.md: CODE_OF_CONDUCT.md
+    project/security.md: SECURITY.md
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/darg-labs/aumrie
