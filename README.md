@@ -15,6 +15,8 @@
 [Contributing](#contributing) ·
 [Discussions](https://github.com/orgs/darg-labs/discussions)
 
+**Integrations:** llama.cpp (`llama-server`) or any OpenAI-compatible VLM endpoint, with JSON-schema constrained output. **Contribute:** [perception engineer track](https://github.com/orgs/darg-labs/discussions/12) · [good first issues](https://github.com/darg-labs/aumrie/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) · [all tracks](https://github.com/orgs/darg-labs/discussions/9)
+
 *Aumrie* (Scots): a cupboard or pantry.
 
 A camera watches the door. A cheap, always-on pose trigger spots each take or
