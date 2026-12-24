@@ -142,22 +142,75 @@ def cmd_repair(args) -> int:
     return 0
 
 
-def cmd_inventory(args) -> int:
-    from .inventory import EventLog, Inventory, SnapshotRecord
+def _load_baseline(path: str):
+    """A snapshot record or a bare inventory JSON -> Inventory (None for a dish)."""
+    from .inventory import Inventory, SnapshotRecord
 
-    data = json.loads(Path(args.snapshot).read_text())
+    data = json.loads(Path(path).read_text())
     if "snapshot" in data:
-        rec = SnapshotRecord.model_validate(data)
-        if rec.snapshot.inventory is None:
-            print("snapshot is a dish, not storage", file=sys.stderr)
-            return 1
-        base = rec.snapshot.inventory
-    else:
-        base = Inventory.model_validate(data)
+        return SnapshotRecord.model_validate(data).snapshot.inventory
+    return Inventory.model_validate(data)
+
+
+def cmd_inventory(args) -> int:
+    from .inventory import EventLog
+
+    base = _load_baseline(args.snapshot)
+    if base is None:
+        print("snapshot is a dish, not storage", file=sys.stderr)
+        return 1
     res = EventLog(args.events).replay(base)
     for w in res.warnings:
         print(f"# warning: {w}", file=sys.stderr)
     print(res.inventory.model_dump_json(indent=2, exclude_none=True))
+    return 0
+
+
+def cmd_mqtt(args) -> int:
+    """Publish the live inventory and take/put events over MQTT (extra: [mqtt])."""
+    import os
+
+    from .inventory import Inventory
+    from .mqtt import MqttPublisher, Topics, follow
+
+    base = _load_baseline(args.snapshot) if args.snapshot else Inventory()
+    if base is None:
+        print("snapshot is a dish, not storage", file=sys.stderr)
+        return 1
+    pub = MqttPublisher(
+        host=args.host,
+        port=args.port,
+        topics=Topics(
+            node_id=args.node_id, base=args.base_topic, discovery_prefix=args.discovery_prefix
+        ),
+        username=args.username or os.environ.get("AUMRIE_MQTT_USERNAME"),
+        password=os.environ.get("AUMRIE_MQTT_PASSWORD"),
+        tls=args.tls,
+        discovery=not args.no_discovery,
+        per_item=not args.no_item_sensors,
+        expiring_days=args.expiring_days,
+    )
+
+    def warn(w: str) -> None:
+        print(f"# warning: {w}", file=sys.stderr)
+
+    with pub:
+        try:
+            inv = follow(
+                pub,
+                args.events,
+                base,
+                replay=args.replay_events,
+                interval=args.interval,
+                should_stop=lambda: not args.follow,
+                on_warning=warn,
+            )
+        except KeyboardInterrupt:
+            return 0
+    print(
+        f"published inventory ({inv.total_items():g} items) to {pub.topics.inventory}",
+        file=sys.stderr,
+    )
     return 0
 
 
@@ -305,6 +358,37 @@ def build_parser() -> argparse.ArgumentParser:
     s.add_argument("--snapshot", required=True, help="snapshot.json or inventory JSON")
     s.add_argument("--events", required=True, help="events.jsonl")
     s.set_defaults(func=cmd_inventory)
+
+    s = sub.add_parser(
+        "mqtt",
+        help="publish the live inventory and take/put events over MQTT ([mqtt])",
+        description="Publish the live inventory (snapshot + event log) and take/put events "
+        "to an MQTT broker, with Home Assistant discovery. Credentials: --username or "
+        "AUMRIE_MQTT_USERNAME, and AUMRIE_MQTT_PASSWORD.",
+    )
+    s.add_argument("--snapshot", help="baseline snapshot.json or inventory JSON (default: empty)")
+    s.add_argument("--events", required=True, help="events.jsonl (may not exist yet)")
+    s.add_argument("--host", default="localhost")
+    s.add_argument("--port", type=int, default=1883)
+    s.add_argument("--tls", action="store_true", help="connect with TLS (system CA store)")
+    s.add_argument("--username")
+    s.add_argument("--node-id", default="kitchen", help="names topics and the HA device")
+    s.add_argument("--base-topic", help="default: aumrie/<node-id>")
+    s.add_argument("--discovery-prefix", default="homeassistant")
+    s.add_argument("--no-discovery", action="store_true", help="skip Home Assistant discovery")
+    s.add_argument("--no-item-sensors", action="store_true", help="no per-item HA sensors")
+    s.add_argument(
+        "--expiring-days",
+        type=float,
+        default=2.0,
+        help="estimated shelf life at or below which an item counts as expiring soon",
+    )
+    s.add_argument(
+        "--replay-events", action="store_true", help="also publish events already in the log"
+    )
+    s.add_argument("--follow", action="store_true", help="keep running and tail the event log")
+    s.add_argument("--interval", type=float, default=1.0, help="poll interval with --follow (s)")
+    s.set_defaults(func=cmd_mqtt)
 
     def slice_opts(s):
         s.add_argument("--zone", help="x0,y0,x1,y1 normalised door rectangle (default: 2024 rule)")

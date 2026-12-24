@@ -39,6 +39,8 @@ app = ["flask>=3.0,<4"]
 queue = ["celery[redis]>=5.3,<6", "redis>=5"]
 # Optional S3-compatible object storage for uploads.
 s3 = ["boto3>=1.34"]
+# MQTT output with Home Assistant discovery (`aumrie mqtt`, aumrie.mqtt).
+mqtt = ["paho-mqtt>=2.0,<3"]
 # Video decode/encode for frame extraction, clip writing and keyframe sampling.
 video = ["opencv-python-headless>=4.8"]
 # Pose path: person detection + pose estimation + PoseC3D, from pyskl (OpenMMLab).

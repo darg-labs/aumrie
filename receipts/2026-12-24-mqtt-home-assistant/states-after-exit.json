@@ -1,0 +1,79 @@
+[
+  {
+    "entity_id": "event.aumrie_kitchen_door_interaction",
+    "state": "unavailable",
+    "attributes": {
+      "event_types": [
+        "take",
+        "put"
+      ],
+      "icon": "mdi:fridge-outline",
+      "friendly_name": "aumrie kitchen Door interaction"
+    }
+  },
+  {
+    "entity_id": "sensor.aumrie_kitchen_distinct_items",
+    "state": "unavailable",
+    "attributes": {
+      "state_class": "measurement",
+      "icon": "mdi:format-list-bulleted",
+      "friendly_name": "aumrie kitchen Distinct items"
+    }
+  },
+  {
+    "entity_id": "sensor.aumrie_kitchen_eggs",
+    "state": "unavailable",
+    "attributes": {
+      "state_class": "measurement",
+      "icon": "mdi:food",
+      "friendly_name": "aumrie kitchen eggs"
+    }
+  },
+  {
+    "entity_id": "sensor.aumrie_kitchen_expiring_soon",
+    "state": "unavailable",
+    "attributes": {
+      "state_class": "measurement",
+      "icon": "mdi:timer-sand",
+      "friendly_name": "aumrie kitchen Expiring soon"
+    }
+  },
+  {
+    "entity_id": "sensor.aumrie_kitchen_items",
+    "state": "unavailable",
+    "attributes": {
+      "state_class": "measurement",
+      "icon": "mdi:food-variant",
+      "friendly_name": "aumrie kitchen Items"
+    }
+  },
+  {
+    "entity_id": "sensor.aumrie_kitchen_milk",
+    "state": "unavailable",
+    "attributes": {
+      "state_class": "measurement",
+      "icon": "mdi:food",
+      "friendly_name": "aumrie kitchen milk"
+    }
+  },
+  {
+    "entity_id": "sensor.aumrie_kitchen_orange_juice",
+    "state": "unavailable",
+    "attributes": {
+      "state_class": "measurement",
+      "unit_of_measurement": "bottle",
+      "icon": "mdi:food",
+      "friendly_name": "aumrie kitchen orange juice"
+    }
+  },
+  {
+    "entity_id": "sensor.aumrie_kitchen_yoghurt",
+    "state": "unavailable",
+    "attributes": {
+      "state_class": "measurement",
+      "unit_of_measurement": "pots",
+      "icon": "mdi:food",
+      "friendly_name": "aumrie kitchen yoghurt"
+    }
+  }
+]

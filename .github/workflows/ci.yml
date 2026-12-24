@@ -53,3 +53,23 @@ jobs:
           PY
       - name: pytest
         run: .venv/bin/python -m pytest -q
+
+  mqtt:
+    needs: lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          python-version: "3.12"
+          activate-environment: true
+      - name: Start Eclipse Mosquitto
+        run: |
+          docker run -d --name mosquitto -p 1883:1883 eclipse-mosquitto:2 mosquitto -c /mosquitto-no-auth.conf
+          for i in $(seq 1 30); do (echo > /dev/tcp/127.0.0.1/1883) 2>/dev/null && break; sleep 1; done
+      - name: Install with the mqtt extra
+        run: uv pip install -e ".[mqtt,dev]"
+      - name: pytest (MQTT tests against the broker)
+        env:
+          AUMRIE_MQTT_TEST_BROKER: "127.0.0.1:1883"
+        run: .venv/bin/python -m pytest -q tests/test_mqtt.py -rs

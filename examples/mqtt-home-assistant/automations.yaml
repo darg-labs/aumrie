@@ -1,0 +1,32 @@
+# Home Assistant automations for aumrie's MQTT entities (node id "kitchen").
+# Paste into automations.yaml, or create them in the UI from these. They pass
+# `python -m homeassistant --script check_config` on Home Assistant 2026.12.3
+# (schema only; the templates were not triggered).
+- alias: "Milk taken out and none left"
+  triggers:
+    - trigger: state
+      entity_id: event.aumrie_kitchen_door_interaction
+  conditions:
+    - condition: template
+      value_template: >
+        {{ trigger.to_state.attributes.event_type == 'take'
+           and trigger.to_state.attributes.item_key == 'milk' }}
+    - condition: numeric_state
+      entity_id: sensor.aumrie_kitchen_milk
+      below: 1
+  actions:
+    - action: persistent_notification.create
+      data:
+        title: "Out of milk"
+        message: "The last milk was taken from the {{ trigger.to_state.attributes.shelf | default('fridge') }}."
+
+- alias: "Something in the fridge is close to the end of its shelf life"
+  triggers:
+    - trigger: numeric_state
+      entity_id: sensor.aumrie_kitchen_expiring_soon
+      above: 0
+  actions:
+    - action: persistent_notification.create
+      data:
+        title: "Use soon"
+        message: "{{ state_attr('sensor.aumrie_kitchen_expiring_soon', 'items') | join(', ') }}"

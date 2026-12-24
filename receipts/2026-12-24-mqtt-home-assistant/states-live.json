@@ -1,0 +1,161 @@
+[
+  {
+    "entity_id": "event.aumrie_kitchen_door_interaction",
+    "state": "2026-12-24T10:56:37.901+00:00",
+    "attributes": {
+      "event_types": [
+        "take",
+        "put"
+      ],
+      "event_type": "take",
+      "item": "orange juice",
+      "item_key": "orange_juice",
+      "quantity": 1,
+      "ts": "2026-12-01T09:00:00+00:00",
+      "source": "pose",
+      "clip_id": "door-002",
+      "icon": "mdi:fridge-outline",
+      "friendly_name": "aumrie kitchen Door interaction"
+    }
+  },
+  {
+    "entity_id": "sensor.aumrie_kitchen_distinct_items",
+    "state": "4",
+    "attributes": {
+      "state_class": "measurement",
+      "icon": "mdi:format-list-bulleted",
+      "friendly_name": "aumrie kitchen Distinct items"
+    }
+  },
+  {
+    "entity_id": "sensor.aumrie_kitchen_eggs",
+    "state": "1.0",
+    "attributes": {
+      "state_class": "measurement",
+      "name": "eggs",
+      "quantity": 1.0,
+      "shelf_life_days": 21.0,
+      "shelves": [
+        "door"
+      ],
+      "icon": "mdi:food",
+      "friendly_name": "aumrie kitchen eggs"
+    }
+  },
+  {
+    "entity_id": "sensor.aumrie_kitchen_expiring_soon",
+    "state": "0",
+    "attributes": {
+      "state_class": "measurement",
+      "items": [],
+      "within_days": 2.0,
+      "icon": "mdi:timer-sand",
+      "friendly_name": "aumrie kitchen Expiring soon"
+    }
+  },
+  {
+    "entity_id": "sensor.aumrie_kitchen_items",
+    "state": "7.0",
+    "attributes": {
+      "state_class": "measurement",
+      "location": "fridge",
+      "shelves": [
+        {
+          "items": [
+            {
+              "confidence": 0.8,
+              "cost": {
+                "amount": 2.0,
+                "currency": "GBP"
+              },
+              "name": "yoghurt",
+              "quantity": 4.0,
+              "shelf_life_days": 10.0,
+              "unit": "pots"
+            }
+          ],
+          "name": "top shelf"
+        },
+        {
+          "items": [
+            {
+              "confidence": 0.9,
+              "cost": {
+                "amount": 0.3,
+                "currency": "GBP"
+              },
+              "name": "eggs",
+              "quantity": 1.0,
+              "shelf_life_days": 21.0
+            },
+            {
+              "cost": {
+                "amount": 1.5,
+                "currency": "GBP"
+              },
+              "name": "orange juice",
+              "quantity": 1.0,
+              "shelf_life_days": 7.0,
+              "unit": "bottle"
+            },
+            {
+              "name": "milk",
+              "quantity": 1.0
+            }
+          ],
+          "name": "door"
+        }
+      ],
+      "icon": "mdi:food-variant",
+      "friendly_name": "aumrie kitchen Items"
+    }
+  },
+  {
+    "entity_id": "sensor.aumrie_kitchen_milk",
+    "state": "1.0",
+    "attributes": {
+      "state_class": "measurement",
+      "name": "milk",
+      "quantity": 1.0,
+      "shelves": [
+        "door"
+      ],
+      "icon": "mdi:food",
+      "friendly_name": "aumrie kitchen milk"
+    }
+  },
+  {
+    "entity_id": "sensor.aumrie_kitchen_orange_juice",
+    "state": "1.0",
+    "attributes": {
+      "state_class": "measurement",
+      "name": "orange juice",
+      "quantity": 1.0,
+      "shelf_life_days": 7.0,
+      "shelves": [
+        "door"
+      ],
+      "unit": "bottle",
+      "unit_of_measurement": "bottle",
+      "icon": "mdi:food",
+      "friendly_name": "aumrie kitchen orange juice"
+    }
+  },
+  {
+    "entity_id": "sensor.aumrie_kitchen_yoghurt",
+    "state": "4.0",
+    "attributes": {
+      "state_class": "measurement",
+      "name": "yoghurt",
+      "quantity": 4.0,
+      "shelf_life_days": 10.0,
+      "shelves": [
+        "top shelf"
+      ],
+      "unit": "pots",
+      "unit_of_measurement": "pots",
+      "icon": "mdi:food",
+      "friendly_name": "aumrie kitchen yoghurt"
+    }
+  }
+]

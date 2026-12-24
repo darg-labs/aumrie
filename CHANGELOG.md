@@ -14,6 +14,15 @@ is listed in [`CLAIMS.md`](CLAIMS.md) with its receipt.
   from the docstrings (MkDocs Material, `--strict`, deployed by `docs.yml`).
 - `CITATION.cff` for the latest pre-release.
 - A "More from Darg Labs" section at the end of the README.
+- `aumrie mqtt` and `aumrie.mqtt` (extra `[mqtt]`, paho-mqtt 2.x): publish the
+  live inventory (retained) and each take/put event to an MQTT broker, with
+  Home Assistant MQTT discovery (a door `event` entity, total / distinct /
+  expiring-soon sensors and one sensor per item), a last will for
+  availability, and `--follow` to tail the event log. Tested against Eclipse
+  Mosquitto in CI; checked once against a fresh Home Assistant 2026.12.3
+  ([receipt](receipts/2026-12-24-mqtt-home-assistant/README.md)). Docs:
+  [`docs/mqtt-home-assistant.md`](docs/mqtt-home-assistant.md); example:
+  [`examples/mqtt-home-assistant/`](examples/mqtt-home-assistant).
 
 ## [0.1.0.dev1] - 2026-12-24
 

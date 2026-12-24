@@ -17,7 +17,7 @@
 [Contributing](#contributing) ·
 [Discussions](https://github.com/orgs/darg-labs/discussions)
 
-**Integrations:** llama.cpp (`llama-server`) or any OpenAI-compatible VLM endpoint, with JSON-schema constrained output. **Contribute:** [perception engineer track](https://github.com/orgs/darg-labs/discussions/12) · [good first issues](https://github.com/darg-labs/aumrie/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) · [all tracks](https://github.com/orgs/darg-labs/discussions/9)
+**Integrations:** llama.cpp (`llama-server`) or any OpenAI-compatible VLM endpoint, with JSON-schema constrained output · [MQTT and Home Assistant](docs/mqtt-home-assistant.md) (take/put events and the live inventory, with MQTT discovery). **Contribute:** [perception engineer track](https://github.com/orgs/darg-labs/discussions/12) · [good first issues](https://github.com/darg-labs/aumrie/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) · [all tracks](https://github.com/orgs/darg-labs/discussions/9)
 
 *Aumrie* (Scots): a cupboard or pantry.
 
@@ -258,12 +258,14 @@ See [`ROADMAP.md`](ROADMAP.md) for the tickets.
 | `aumrie/detect/` | Open-vocabulary detection (OWLv2, Grounding DINO), SSD (torchvision), YOLO / YOLO-World (Ultralytics, AGPL extra), sharpest-crop selection, YOLO label helpers |
 | `aumrie/annotate/` | Auto-labelling: `openvocab` (VLM, then detector, then SAM) and `langsam` (legacy 2024 LangSAM + IoU propagation) |
 | `aumrie/augment/inpaint.py` | Stable Diffusion in-painting augmenter (GPU-only) |
-| `aumrie/cli.py` | `aumrie snapshot / schema / prompt / repair / inventory / slice / slice-poses / judge / annotate / detect / augment` |
+| `aumrie/mqtt.py` | MQTT output: live inventory and take/put events, Home Assistant discovery ([docs](docs/mqtt-home-assistant.md)) |
+| `aumrie/cli.py` | `aumrie snapshot / schema / prompt / repair / inventory / mqtt / slice / slice-poses / judge / annotate / detect / augment` |
 | `app/` | Flask app: upload, sync/thread/Celery processing, SSE feed, dish mode, live inventory page and JSON API; local or S3-compatible storage |
 | `notebooks/` | The three 2024 notebooks, outputs stripped and credentials removed. Kept for provenance only. |
 | `data/samples/` | Three CC0 / CC BY photos and [`SOURCES.md`](data/samples/SOURCES.md) |
 | `data/snapset/` | 43 openly licensed photos with item labels made by an AI (single annotator, unchecked), for snapshot benchmarks; attribution in its [`README.md`](data/snapset/README.md) |
 | `benchmarks/score_snapset.py` | Scores snapshot reads against `data/snapset/` (item recall and precision, bootstrap intervals, shuffled-label control) |
+| `examples/mqtt-home-assistant/` | End-to-end MQTT + Home Assistant run with Docker, and example automations |
 | `receipts/` | Raw model outputs plus validated results for every number we quote |
 | `tests/` | Schema, repair, events, slicing on synthetic pose tracks, VLM client (mocked HTTP), clip path, app routes, CLI |
 
@@ -281,6 +283,7 @@ licensed pure-Python or wheel packages. Everything heavy is an opt-in extra:
 | `queue` | Celery, redis-py (async mode, as in 2024) | BSD-3-Clause, MIT |
 | `s3` | boto3 (any S3-compatible store) | Apache-2.0 |
 | `video` | opencv-python-headless | Apache-2.0 |
+| `mqtt` | paho-mqtt 2.x (`aumrie mqtt`, Home Assistant discovery) | EPL-2.0 / EDL-1.0 (BSD-3-Clause) dual licence |
 | `interaction` | pyskl (pinned commit), mmcv-full 1.5.0, mmdet 2.23.0, mmpose 0.24.0, torch | Apache-2.0 (OpenMMLab), BSD-3 (torch). Legacy stack, and mmcv-full builds from source. Checkpoints are OpenMMLab's public downloads. |
 | `annotate` | torch, transformers; OWLv2, Grounding DINO tiny and SAM ViT-B weights (pinned revisions) | Apache-2.0 code and weights |
 | `annotate-legacy` | lang-sam (pinned commit) | Apache-2.0 |
