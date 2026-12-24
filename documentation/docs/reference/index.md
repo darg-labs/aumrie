@@ -11,6 +11,7 @@ against human-checked ground truth (see [Claims](../../../CLAIMS.md)).
 |---|---|
 | [Inventory](inventory.md) | `aumrie.inventory`: typed schema, snapshot reader, repair step, take/put event log |
 | [VLM client](vlm.md) | `aumrie.vlm`: the OpenAI-compatible client and the fake client used in tests |
+| [MQTT output](mqtt.md) | `aumrie.mqtt`: inventory and take/put events over MQTT, Home Assistant discovery |
 | [Interaction](interaction.md) | `aumrie.interaction`: slicing, tracking, clips, judgements, the VLM clip reader, the evaluation manifest |
 | [Detection](detect.md) | `aumrie.detect`: open-vocabulary, SSD and YOLO backends, sharpest-crop selection, label helpers |
 | [Annotation and augmentation](annotate.md) | `aumrie.annotate` and `aumrie.augment` |

@@ -92,10 +92,12 @@ nav:
       - Local VLM: guides/local-vlm.md
       - The pose path: guides/pose-path.md
       - Evaluation protocol: guides/eval-protocol.md
+      - MQTT and Home Assistant: guides/mqtt-home-assistant.md
   - API reference:
       - reference/index.md
       - Inventory: reference/inventory.md
       - VLM client: reference/vlm.md
+      - MQTT output: reference/mqtt.md
       - Interaction: reference/interaction.md
       - Detection: reference/detect.md
       - Annotation and augmentation: reference/annotate.md
@@ -116,6 +118,7 @@ extra:
     guides/local-vlm.md: docs/local-vlm.md
     guides/pose-path.md: docs/pose-path.md
     guides/eval-protocol.md: docs/eval-protocol.md
+    guides/mqtt-home-assistant.md: docs/mqtt-home-assistant.md
     project/roadmap.md: ROADMAP.md
     project/changelog.md: CHANGELOG.md
     project/contributing.md: CONTRIBUTING.md
