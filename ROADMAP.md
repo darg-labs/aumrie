@@ -33,6 +33,8 @@ Nothing goes on this page without an issue. To pick something up, comment on the
 - Add a maintained CPU pose backend alongside the legacy mmcv-full 1.5 stack ([#15](https://github.com/darg-labs/aumrie/issues/15)).
 - Fit the slicer's thresholds and door zone on dev clips instead of the 2024 hand-tuned values ([#16](https://github.com/darg-labs/aumrie/issues/16)).
 - Add a live camera source (USB, RTSP) feeding the pose trigger and slicer ([#33](https://github.com/darg-labs/aumrie/issues/33)).
+- Check the MQTT discovery configs against a pinned Home Assistant container in CI ([#49](https://github.com/darg-labs/aumrie/issues/49)).
+- Remove the Home Assistant entities a node announced (`aumrie mqtt --remove`) ([#50](https://github.com/darg-labs/aumrie/issues/50)).
 - Blur faces in clips and keyframes using the pose keypoints, as a first privacy layer ([#36](https://github.com/darg-labs/aumrie/issues/36)).
 - Export the SSDlite item detector to ONNX and run it with ONNX Runtime on CPU ([#35](https://github.com/darg-labs/aumrie/issues/35)).
 - Find what stops repetition loops in schema-constrained snapshot reads ([#41](https://github.com/darg-labs/aumrie/issues/41)).
