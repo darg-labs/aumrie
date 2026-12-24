@@ -9,6 +9,25 @@ is listed in [`CLAIMS.md`](CLAIMS.md) with its receipt.
 
 Nothing yet.
 
+## [0.1.0.dev1] - 2026-12-24
+
+A second development snapshot. It is still a pre-release: nothing has been
+evaluated against ground truth yet (see "Known limitations" under 0.1.0.dev0).
+
+### Added
+
+- `aumrie prompt`: prints the exact system and user prompt sent for a snapshot
+  mode (`--mode auto|storage|dish`, `--currency`, `--no-grounding`, `--note`),
+  or with `--json` the prompts together with the response schema, so a read
+  can be reproduced or audited without running a model
+  (#25; [#46](https://github.com/darg-labs/aumrie/pull/46), thanks @olaf6630).
+
+### Changed
+
+- Python 3.13 is tested in CI and listed in the package classifiers
+  (#31; [#45](https://github.com/darg-labs/aumrie/pull/45), thanks @olaf6630).
+  CI uses newer GitHub Actions (#20).
+
 ## [0.1.0.dev0] - 2026-12-22
 
 The first tagged development snapshot of the rebuilt 2024 prototype. It is a
@@ -122,5 +141,6 @@ pre-release: nothing has been evaluated against ground truth yet (see
   install with torch 1.11 ([`docs/pose-path.md`](docs/pose-path.md)).
 - The web app has no authentication; keep it on localhost.
 
-[Unreleased]: https://github.com/darg-labs/aumrie/compare/v0.1.0.dev0...HEAD
+[Unreleased]: https://github.com/darg-labs/aumrie/compare/v0.1.0.dev1...HEAD
+[0.1.0.dev1]: https://github.com/darg-labs/aumrie/compare/v0.1.0.dev0...v0.1.0.dev1
 [0.1.0.dev0]: https://github.com/darg-labs/aumrie/releases/tag/v0.1.0.dev0
