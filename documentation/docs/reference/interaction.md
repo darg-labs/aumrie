@@ -1,6 +1,6 @@
 # Interaction
 
-Take/put interaction detection: the pose path and the VLM path read the same clip format and write the same judgement rows. Neither has been measured on real door footage yet; see [The pose path](../guides/pose-path.md) and [Evaluation protocol](../guides/eval-protocol.md).
+Take/put interaction detection: the pose path and the VLM path read the same clip format and write the same judgement rows. Neither has been measured on real door footage yet; see [The pose path](../../../docs/pose-path.md) and [Evaluation protocol](../../../docs/eval-protocol.md).
 
 ::: aumrie.interaction.slicing
 

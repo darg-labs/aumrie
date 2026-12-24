@@ -5,7 +5,7 @@ package by static analysis, so nothing here needs the heavy extras installed.
 
 aumrie is an early prototype that is being rebuilt. The API is not stable and
 may change between development snapshots; nothing in it has been evaluated
-against human-checked ground truth (see [Claims](../claims.md)).
+against human-checked ground truth (see [Claims](../../../CLAIMS.md)).
 
 | Page | Modules |
 |---|---|
