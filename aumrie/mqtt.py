@@ -252,6 +252,33 @@ def _item_keys(inv: Inventory) -> list[tuple[str, str, str | None]]:
     return list(seen.values())
 
 
+def discovery_removal_topics(topics: Topics, item_names=(), *, node: bool = False) -> list[str]:
+    """Retained discovery topics to clear to remove a node's entities.
+
+    Item sensors are announced from the inventory, so removal cannot discover
+    them from the broker. Their names must be supplied; each name is reduced
+    with the same ``slug`` used when the sensor was announced. With ``node``
+    the door event and summary sensors are included as well.
+    """
+    out: list[str] = []
+    if node:
+        out.extend(
+            [
+                topics.config("event", "door"),
+                topics.config("sensor", "total_items"),
+                topics.config("sensor", "distinct_items"),
+                topics.config("sensor", "expiring_soon"),
+            ]
+        )
+    for name in item_names:
+        if not re.search(r"[a-z0-9]", name.lower()):
+            raise ValueError(f"item name {name!r} has no letters or digits")
+        topic = topics.config("sensor", f"item_{slug(name)}")
+        if topic not in out:
+            out.append(topic)
+    return out
+
+
 @dataclass
 class MqttPublisher:
     """Publishes aumrie state to an MQTT broker.
@@ -274,6 +301,7 @@ class MqttPublisher:
     qos: int = 1
     _base_announced: bool = False
     _items_announced: set[str] = field(default_factory=set)
+    _removed: bool = False
     _owns_client: bool = False
 
     def connect(self, timeout: float = 10.0) -> MqttPublisher:
@@ -305,7 +333,8 @@ class MqttPublisher:
     def close(self) -> None:
         if self.client is None:
             return
-        self._send(self.topics.status, "offline", retain=True)
+        if not self._removed:
+            self._send(self.topics.status, "offline", retain=True)
         if self._owns_client:
             self.client.disconnect()
             self.client.loop_stop()
@@ -338,7 +367,30 @@ class MqttPublisher:
         self._base_announced = True
         self._items_announced.update(k[0] for k in new_keys)
 
+    def remove(self, item_names=(), *, node: bool = False) -> list[str]:
+        """Clear retained discovery configs so Home Assistant drops the entities.
+
+        An empty retained payload is how MQTT discovery removes an entity.
+        With ``node`` the summary entities and the retained status and
+        inventory topics are cleared too, and closing no longer publishes
+        ``offline`` over the cleared status. Item sensors must be named,
+        because their topics cannot be discovered from the broker. Returns
+        the topics cleared.
+        """
+        cleared = discovery_removal_topics(self.topics, item_names, node=node)
+        if node:
+            cleared.extend([self.topics.status, self.topics.inventory])
+        for topic in cleared:
+            self._send(topic, "", retain=True)
+        for name in item_names:
+            self._items_announced.discard(slug(name))
+        if node:
+            self._base_announced = False
+            self._removed = True
+        return cleared
+
     def publish_inventory(self, inv: Inventory) -> dict[str, Any]:
+        self._removed = False
         self.publish_discovery(inv)
         body = inventory_payload(
             inv, expiring_days=self.expiring_days, known=sorted(self._items_announced)

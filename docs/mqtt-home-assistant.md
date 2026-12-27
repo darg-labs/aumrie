@@ -39,9 +39,22 @@ not re-fired; `--replay-events` fires them too.
 | `--discovery-prefix` | `homeassistant` | Home Assistant's default |
 | `--no-discovery` | | plain MQTT, no Home Assistant configs |
 | `--no-item-sensors` | | only the summary sensors and the door event |
+| `--remove` | off | remove this node's entities and retained status and inventory, then exit |
+| `--remove-item NAME` | | remove one item sensor by item name; repeatable |
 | `--expiring-days` | `2` | estimated shelf life at or below which an item counts as expiring soon |
 | `--follow`, `--interval` | off, `1` s | tail the event log |
 | `--replay-events` | off | also fire events already in the log |
+
+## Removing entities
+
+Renaming a node or retiring one leaves its retained discovery configs on the broker, so Home Assistant keeps showing entities that will never update. The removal options clear those retained configs with empty payloads, which is how MQTT discovery removes an entity. Item sensors were announced from the inventory and cannot be discovered from the broker, so name each item sensor that should go. Use the same connection options and node id that announced them.
+
+```bash
+aumrie mqtt --host 192.168.1.10 --remove-item "oat milk"
+aumrie mqtt --host 192.168.1.10 --remove --remove-item "oat milk" --remove-item eggs
+```
+
+The second command also clears the door event, the summary sensors and the retained status and inventory topics, and it prints every topic it clears. Removal cannot be combined with publishing options such as `--snapshot`, `--events` or `--follow`, and `--events` is not needed for it.
 
 ## Topics
 
@@ -115,7 +128,7 @@ with MqttPublisher(host="localhost", topics=Topics(node_id="pantry")) as pub:
     pub.publish_event(InventoryEvent(action="take", item="rice"))
 ```
 
-The payload builders (`inventory_payload`, `event_payload`, `discovery_configs`)
+The payload builders (`inventory_payload`, `event_payload`, `discovery_configs`, `discovery_removal_topics`)
 are pure functions and need no broker or paho.
 
 ## How it is tested

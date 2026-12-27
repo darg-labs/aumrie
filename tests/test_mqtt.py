@@ -23,6 +23,7 @@ from aumrie.mqtt import (
     MqttPublisher,
     Topics,
     discovery_configs,
+    discovery_removal_topics,
     event_payload,
     follow,
     inventory_payload,
@@ -267,3 +268,63 @@ def test_cli_against_broker(tmp_path):
         clean.publish(topic, b"", qos=1, retain=True).wait_for_publish(5)
     clean.loop_stop()
     clean.disconnect()
+
+
+def test_discovery_removal_topics_names_items_the_way_announcements_do():
+    topics = Topics()
+    assert discovery_removal_topics(topics, ["Oat Milk", "Eggs", "oat milk"]) == [
+        "homeassistant/sensor/aumrie_kitchen/item_oat_milk/config",
+        "homeassistant/sensor/aumrie_kitchen/item_egg/config",
+    ]
+    assert discovery_removal_topics(topics, node=True) == [
+        "homeassistant/event/aumrie_kitchen/door/config",
+        "homeassistant/sensor/aumrie_kitchen/total_items/config",
+        "homeassistant/sensor/aumrie_kitchen/distinct_items/config",
+        "homeassistant/sensor/aumrie_kitchen/expiring_soon/config",
+    ]
+
+
+def test_remove_node_clears_discovery_and_retained_state_without_offline():
+    fake = FakeClient()
+    with MqttPublisher(client=fake) as pub:
+        cleared = pub.remove(["milk"], node=True)
+    sent = {(topic, payload, retain) for topic, payload, qos, retain in fake.sent}
+    for topic in cleared:
+        assert (topic, "", True) in sent
+    assert "aumrie/kitchen/status" in cleared
+    assert "aumrie/kitchen/inventory" in cleared
+    status = [payload for topic, payload, _, _ in fake.sent if topic == "aumrie/kitchen/status"]
+    assert status == ["online", ""]
+
+
+def test_remove_item_only_clears_that_sensor_and_still_goes_offline():
+    fake = FakeClient()
+    with MqttPublisher(client=fake) as pub:
+        cleared = pub.remove(["Oat Milk"])
+    assert cleared == ["homeassistant/sensor/aumrie_kitchen/item_oat_milk/config"]
+    assert (cleared[0], "", 1, True) in fake.sent
+    status = [payload for topic, payload, _, _ in fake.sent if topic == "aumrie/kitchen/status"]
+    assert status == ["online", "offline"]
+
+
+def test_remove_rejects_a_name_with_no_letters_or_digits():
+    fake = FakeClient()
+    pub = MqttPublisher(client=fake)
+    try:
+        pub.remove(["!!!"])
+    except ValueError as e:
+        assert "no letters or digits" in str(e)
+    else:
+        raise AssertionError("expected ValueError")
+    assert fake.sent == []
+
+
+def test_cli_remove_flags_parse_without_events():
+    from aumrie.cli import build_parser
+
+    args = build_parser().parse_args(
+        ["mqtt", "--remove", "--remove-item", "oat milk", "--remove-item", "eggs"]
+    )
+    assert args.remove is True
+    assert args.remove_item == ["oat milk", "eggs"]
+    assert args.events is None

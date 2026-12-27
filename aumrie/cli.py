@@ -173,6 +173,26 @@ def cmd_mqtt(args) -> int:
     from .inventory import Inventory
     from .mqtt import MqttPublisher, Topics, follow
 
+    removing = args.remove or bool(args.remove_item)
+    if removing and (
+        args.snapshot
+        or args.events
+        or args.follow
+        or args.replay_events
+        or args.no_discovery
+        or args.no_item_sensors
+    ):
+        print(
+            "error: --remove/--remove-item cannot be combined with --snapshot, --events, "
+            "--follow, --replay-events, --no-discovery or --no-item-sensors",
+            file=sys.stderr,
+        )
+        return 2
+    if not removing and not args.events:
+        print(
+            "error: --events is required unless --remove or --remove-item is given", file=sys.stderr
+        )
+        return 2
     base = _load_baseline(args.snapshot) if args.snapshot else Inventory()
     if base is None:
         print("snapshot is a dish, not storage", file=sys.stderr)
@@ -195,6 +215,15 @@ def cmd_mqtt(args) -> int:
         print(f"# warning: {w}", file=sys.stderr)
 
     with pub:
+        if removing:
+            try:
+                cleared = pub.remove(args.remove_item, node=args.remove)
+            except ValueError as e:
+                print(f"error: {e}", file=sys.stderr)
+                return 2
+            for topic in cleared:
+                print(f"cleared {topic}")
+            return 0
         try:
             inv = follow(
                 pub,
@@ -367,7 +396,7 @@ def build_parser() -> argparse.ArgumentParser:
         "AUMRIE_MQTT_USERNAME, and AUMRIE_MQTT_PASSWORD.",
     )
     s.add_argument("--snapshot", help="baseline snapshot.json or inventory JSON (default: empty)")
-    s.add_argument("--events", required=True, help="events.jsonl (may not exist yet)")
+    s.add_argument("--events", help="events.jsonl (may not exist yet; not needed with --remove)")
     s.add_argument("--host", default="localhost")
     s.add_argument("--port", type=int, default=1883)
     s.add_argument("--tls", action="store_true", help="connect with TLS (system CA store)")
@@ -377,6 +406,18 @@ def build_parser() -> argparse.ArgumentParser:
     s.add_argument("--discovery-prefix", default="homeassistant")
     s.add_argument("--no-discovery", action="store_true", help="skip Home Assistant discovery")
     s.add_argument("--no-item-sensors", action="store_true", help="no per-item HA sensors")
+    s.add_argument(
+        "--remove",
+        action="store_true",
+        help="remove this node's HA entities and clear its retained status/inventory, then exit",
+    )
+    s.add_argument(
+        "--remove-item",
+        action="append",
+        default=[],
+        metavar="NAME",
+        help="remove one item sensor by name (repeatable; combine with --remove)",
+    )
     s.add_argument(
         "--expiring-days",
         type=float,
