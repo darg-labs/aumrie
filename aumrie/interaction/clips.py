@@ -29,6 +29,7 @@ from .slicing import PoseFrame, Segment
 class ClipRecord(BaseModel):
     clip_id: str
     source_video: str | None = None
+    rotate: int = Field(default=0, description="clockwise rotation in degrees before resizing")
     start_frame: int
     end_frame: int  # exclusive
     fps: float = 24.0
@@ -78,6 +79,7 @@ def write_clip(
     source_video: str | None = None,
     n_keyframes: int = 4,
     write_mp4: bool = True,
+    rotate: int = 0,
 ) -> ClipRecord:
     """Write one clip directory from full-video frames/poses and a segment."""
     from PIL import Image
@@ -87,6 +89,7 @@ def write_clip(
     rec = ClipRecord(
         clip_id=clip_id,
         source_video=source_video,
+        rotate=rotate,
         start_frame=segment.start,
         end_frame=segment.end,
         fps=fps,

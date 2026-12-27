@@ -268,6 +268,7 @@ def cmd_slice(args) -> int:
             poses=poses,
             config=_slice_config(args),
             short_side=args.short_side,
+            rotate=args.rotate,
             n_keyframes=args.keyframes,
         )
         print(f"{video}: {len(clips)} interaction clips")
@@ -411,6 +412,13 @@ def build_parser() -> argparse.ArgumentParser:
     s.add_argument("--pyskl-root", default=".", help="checkout of pyskl for configs/label maps")
     s.add_argument("--device", default="cpu")
     s.add_argument("--short-side", type=int, default=480)
+    s.add_argument(
+        "--rotate",
+        type=int,
+        choices=(0, 90, 180, 270),
+        default=0,
+        help="rotate clockwise in degrees before resizing (default: 0)",
+    )
     s.add_argument("--keyframes", type=int, default=4)
     slice_opts(s)
     s.set_defaults(func=cmd_slice)

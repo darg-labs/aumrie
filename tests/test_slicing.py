@@ -1,6 +1,7 @@
 """Interaction slicing on synthetic pose tracks (no video, no mmcv)."""
 
 import json
+import subprocess
 import sys
 
 import numpy as np
@@ -115,7 +116,8 @@ def test_frame_helpers():
 
 
 def test_core_import_does_not_pull_heavy_deps():
-    import aumrie.interaction  # noqa: F401
-
+    # Other tests may already have decoded video with OpenCV.
+    code = "import sys, aumrie.interaction; print(' '.join(sys.modules))"
+    modules = subprocess.check_output([sys.executable, "-c", code], text=True).split()
     for heavy in ("mmcv", "torch", "cv2", "pyskl", "mmdet", "mmpose"):
-        assert heavy not in sys.modules
+        assert heavy not in modules
