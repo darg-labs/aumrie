@@ -52,6 +52,12 @@ rotated camera. For any new door, pass an explicit normalised rectangle with
 - A frame counts as in-zone when a visible wrist (keypoint score `>`
   `wrist_visible`) lies inside `[x0, x1] × [y0, y1]`.
 
+`aumrie slice` needs the `[video]` extra to read `door.mp4`. For pose
+estimation, follow the [pose backend setup](https://github.com/darg-labs/aumrie/blob/d3ddc241108454a5e3ac1ecbda7c0838a053a284/docs/pose-path.md)
+for `[interaction]`, or pass `--poses poses.json` to use saved keypoints
+for that video. `aumrie slice-poses` reads only the keypoints and needs
+neither extra.
+
 Example slicing a video or saved keypoints with a custom door rectangle:
 
 ```sh
