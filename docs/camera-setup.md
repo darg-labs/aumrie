@@ -24,9 +24,11 @@ empty door if you need to illustrate a setup.
 - **Avoid strong backlighting** (such as pointing toward a window or bright
   kitchen fixture). Even, diffuse lighting helps both pose estimation and the
   later VLM clip/snapshot reads.
-- **Use a fixed mount and orientation.** If a camera is mounted sideways or
-  upside-down, pre-rotate the video before passing it to `aumrie slice` so that
-  upright people have consistent `x` and `y` coordinates for `--zone`.
+- **Use a fixed mount and orientation.** For a sideways or upside-down camera,
+  pass `--rotate 90`, `--rotate 180` or `--rotate 270` to `aumrie slice`.
+  This turns frames clockwise before resizing. Choose `--zone` and supply
+  `--poses` in the resulting upright frame. The `rotate` field in `clip.json`
+  records the angle in degrees, with zero as the default.
 
 ## Resolution and frame rate
 

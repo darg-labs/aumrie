@@ -23,17 +23,18 @@ def slice_video(
     short_side: int = 480,
     n_keyframes: int = 4,
     write_mp4: bool = True,
+    rotate: int = 0,
 ) -> list[ClipRecord]:
     """Slice one video into interaction clips under ``out_dir/<video_stem>/<n>/``.
 
-    Supply precomputed ``poses`` (per-frame persons, pixel coords at the resized
+    Supply precomputed ``poses`` (per-frame persons, pixel coords at the rotated and resized
     frame size) to skip pose estimation; otherwise ``backend`` (a ``PoseBackend``)
     is used.
     """
     from .frames import extract_frames
 
     video = Path(video)
-    frames, fps = extract_frames(video, short_side=short_side)
+    frames, fps = extract_frames(video, short_side=short_side, rotate=rotate)
     if not frames:
         return []
     h, w = frames[0].shape[:2]
@@ -61,6 +62,7 @@ def slice_video(
             source_video=video.name,
             n_keyframes=n_keyframes,
             write_mp4=write_mp4,
+            rotate=rotate,
         )
         for n, seg in enumerate(segments)
     ]

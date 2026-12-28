@@ -40,13 +40,21 @@ def extract_frames(
     short_side: int = 480,
     frames_dir: str | Path | None = None,
     max_frames: int | None = None,
+    rotate: int = 0,
 ) -> tuple[list[np.ndarray], float]:
-    """Decode a video into RGB frames resized to ``short_side``.
+    """Decode RGB frames, rotating clockwise before resizing to ``short_side``.
 
     If ``frames_dir`` is given, frames are also written there as ``img_000001.jpg``...
     (the naming used by the 2024 prototype). Returns ``(frames, fps)``.
     """
+    if rotate not in (0, 90, 180, 270):
+        raise ValueError("rotate must be 0, 90, 180 or 270 degrees clockwise")
     cv2 = _cv2()
+    rotation = {
+        90: cv2.ROTATE_90_CLOCKWISE,
+        180: cv2.ROTATE_180,
+        270: cv2.ROTATE_90_COUNTERCLOCKWISE,
+    }.get(rotate)
     vid = cv2.VideoCapture(str(video_path))
     if not vid.isOpened():
         raise FileNotFoundError(f"cannot open video {video_path}")
@@ -60,6 +68,8 @@ def extract_frames(
         ok, frame = vid.read()
         if not ok:
             break
+        if rotation is not None:
+            frame = cv2.rotate(frame, rotation)
         if new_size is None:
             h, w = frame.shape[:2]
             new_size = rescale_size((w, h), short_side)
